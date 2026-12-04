@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="3580" viewBox="0 0 3000 3580">
+<rect x="0" y="0" width="3000" height="3580" rx="0" fill="#242424" fill-opacity="1" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="3000" height="360" rx="36" fill="#F7F9F8" fill-opacity="1" stroke="#E1E7E4" stroke-width="1" />
+<text x="72" y="112" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="54" font-weight="800" text-anchor="start">Lenovo App Store Color System</text>
+<text x="72" y="182" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="400" text-anchor="start">基于主色 #02C376 的中性色配色法：以内容为中心，用绿色承载安装、更新、安全与完成等关键状态。</text>
+<text x="72" y="258" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" text-anchor="start">设计原则</text>
+<text x="72" y="306" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">1. 中性色做界面底盘，减少内容干扰</text>
+<text x="72" y="337.24" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">2. 品牌绿不大面积铺底，只进入关键行为和积极状态</text>
+<text x="72" y="368.48" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">3. 深色模式提高对比，保留绿色的发光感与安全感</text>
+<text x="72" y="399.72" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">4. AI/玻璃容器使用深色半透明体系，绿色仅作状态锚点</text>
+<circle cx="2490" cy="162" r="80" fill="#02C376" stroke="rgba(0,0,0,.08)"/>
+<text x="2490" y="292" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" text-anchor="middle">Core Green</text>
+<text x="2490" y="328" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="0" y="430" width="3000" height="310" rx="30" fill="#fff" fill-opacity="1" stroke="#E1E7E4" stroke-width="1" />
+<text x="56" y="522" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" text-anchor="start">Brand Color Overview</text>
+<circle cx="115" cy="607" r="59" fill="#E9FFF5" stroke="rgba(0,0,0,.08)"/>
+<text x="115" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Brand/50</text>
+<text x="115" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#E9FFF5</text>
+<circle cx="385" cy="607" r="59" fill="#CFFBE7" stroke="rgba(0,0,0,.08)"/>
+<text x="385" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Brand/100</text>
+<text x="385" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#CFFBE7</text>
+<circle cx="655" cy="607" r="59" fill="#6AE8B6" stroke="rgba(0,0,0,.08)"/>
+<text x="655" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Brand/300</text>
+<text x="655" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#6AE8B6</text>
+<circle cx="925" cy="607" r="59" fill="#02C376" stroke="rgba(0,0,0,.08)"/>
+<text x="925" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Brand/500</text>
+<text x="925" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<circle cx="1195" cy="607" r="59" fill="#0E8759" stroke="rgba(0,0,0,.08)"/>
+<text x="1195" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Brand/700</text>
+<text x="1195" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#0E8759</text>
+<circle cx="1465" cy="607" r="59" fill="#084B36" stroke="rgba(0,0,0,.08)"/>
+<text x="1465" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Brand/900</text>
+<text x="1465" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#084B36</text>
+<circle cx="1735" cy="607" r="59" fill="#FFFFFF" stroke="rgba(0,0,0,.08)"/>
+<text x="1735" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Neutral/0</text>
+<text x="1735" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#FFFFFF</text>
+<circle cx="2005" cy="607" r="59" fill="#EEF2F0" stroke="rgba(0,0,0,.08)"/>
+<text x="2005" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Neutral/100</text>
+<text x="2005" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#EEF2F0</text>
+<circle cx="2275" cy="607" r="59" fill="#111815" stroke="rgba(0,0,0,.08)"/>
+<text x="2275" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Neutral/900</text>
+<text x="2275" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#111815</text>
+<circle cx="2545" cy="607" r="59" fill="#050706" stroke="rgba(0,0,0,.08)"/>
+<text x="2545" y="695" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" text-anchor="middle">AI/Container</text>
+<text x="2545" y="721" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#050706</text>
+<rect x="0" y="820" width="3000" height="760" rx="30" fill="#fff" fill-opacity="1" stroke="#E1E7E4" stroke-width="1" />
+<text x="56" y="912" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800" text-anchor="start">Color System_Light</text>
+<text x="56" y="954" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">浅色模式使用高明度中性色作为内容底盘，绿色只进入主要按钮、安装状态、成功反馈和安全提示。</text>
+<text x="56" y="1053" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start">Brand</text>
+<rect x="226" y="998" width="144" height="96" rx="8" fill="#E9FFF5" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="298" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/50</text>
+<text x="298" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#E9FFF5</text>
+<rect x="386" y="998" width="144" height="96" rx="8" fill="#CFFBE7" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="458" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/100</text>
+<text x="458" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#CFFBE7</text>
+<rect x="546" y="998" width="144" height="96" rx="8" fill="#9EF4D0" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="618" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/200</text>
+<text x="618" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#9EF4D0</text>
+<rect x="706" y="998" width="144" height="96" rx="8" fill="#6AE8B6" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="778" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/300</text>
+<text x="778" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#6AE8B6</text>
+<rect x="866" y="998" width="144" height="96" rx="8" fill="#38DA9C" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="938" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/400</text>
+<text x="938" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#38DA9C</text>
+<rect x="1026" y="998" width="144" height="96" rx="8" fill="#02C376" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1098" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/500</text>
+<text x="1098" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="1186" y="998" width="144" height="96" rx="8" fill="#11A96C" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1258" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/600</text>
+<text x="1258" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#11A96C</text>
+<rect x="1346" y="998" width="144" height="96" rx="8" fill="#0E8759" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1418" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/700</text>
+<text x="1418" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#0E8759</text>
+<rect x="1506" y="998" width="144" height="96" rx="8" fill="#0B6747" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1578" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/800</text>
+<text x="1578" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#0B6747</text>
+<rect x="1666" y="998" width="144" height="96" rx="8" fill="#084B36" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1738" y="1124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/900</text>
+<text x="1738" y="1150" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#084B36</text>
+<text x="56" y="1261" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start">Neutral</text>
+<rect x="226" y="1206" width="144" height="96" rx="8" fill="#FFFFFF" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="298" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/0</text>
+<text x="298" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#FFFFFF</text>
+<rect x="386" y="1206" width="144" height="96" rx="8" fill="#F7F9F8" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="458" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/50</text>
+<text x="458" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#F7F9F8</text>
+<rect x="546" y="1206" width="144" height="96" rx="8" fill="#EEF2F0" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="618" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/100</text>
+<text x="618" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#EEF2F0</text>
+<rect x="706" y="1206" width="144" height="96" rx="8" fill="#E1E7E4" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="778" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/200</text>
+<text x="778" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#E1E7E4</text>
+<rect x="866" y="1206" width="144" height="96" rx="8" fill="#C8D1CD" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="938" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/300</text>
+<text x="938" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#C8D1CD</text>
+<rect x="1026" y="1206" width="144" height="96" rx="8" fill="#9AA7A1" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1098" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/400</text>
+<text x="1098" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#9AA7A1</text>
+<rect x="1186" y="1206" width="144" height="96" rx="8" fill="#6F7C76" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1258" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/500</text>
+<text x="1258" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#6F7C76</text>
+<rect x="1346" y="1206" width="144" height="96" rx="8" fill="#515B56" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1418" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/600</text>
+<text x="1418" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#515B56</text>
+<rect x="1506" y="1206" width="144" height="96" rx="8" fill="#38413D" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1578" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/700</text>
+<text x="1578" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#38413D</text>
+<rect x="1666" y="1206" width="144" height="96" rx="8" fill="#232B27" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1738" y="1332" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/800</text>
+<text x="1738" y="1358" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#232B27</text>
+<text x="56" y="1469" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start">Semantic</text>
+<rect x="226" y="1414" width="144" height="96" rx="8" fill="#02C376" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="298" y="1540" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Success</text>
+<text x="298" y="1566" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="386" y="1414" width="144" height="96" rx="8" fill="#FFB020" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="458" y="1540" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Warning</text>
+<text x="458" y="1566" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#FFB020</text>
+<rect x="546" y="1414" width="144" height="96" rx="8" fill="#FF4D4F" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="618" y="1540" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Error</text>
+<text x="618" y="1566" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#FF4D4F</text>
+<rect x="706" y="1414" width="144" height="96" rx="8" fill="#3388FF" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="778" y="1540" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Info</text>
+<text x="778" y="1566" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#3388FF</text>
+<rect x="866" y="1414" width="144" height="96" rx="8" fill="#8B5CF6" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="938" y="1540" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">AI Purple</text>
+<text x="938" y="1566" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#8B5CF6</text>
+<rect x="1026" y="1414" width="144" height="96" rx="8" fill="#02C376" fill-opacity="1" stroke="rgba(0,0,0,.08)" stroke-width="1" />
+<text x="1098" y="1540" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Install</text>
+<text x="1098" y="1566" fill="#6F7C76" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="0" y="1660" width="3000" height="760" rx="30" fill="#050706" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="56" y="1752" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800" text-anchor="start">Color System_Dark</text>
+<text x="56" y="1794" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">深色模式不是简单反相，而是降低黑底刺激、提高文字对比，并让绿色在关键行为上具有轻发光感。</text>
+<text x="56" y="1893" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start">Brand</text>
+<rect x="226" y="1838" width="144" height="96" rx="8" fill="#CFFBE7" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="298" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/100</text>
+<text x="298" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#CFFBE7</text>
+<rect x="386" y="1838" width="144" height="96" rx="8" fill="#9EF4D0" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="458" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/200</text>
+<text x="458" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#9EF4D0</text>
+<rect x="546" y="1838" width="144" height="96" rx="8" fill="#6AE8B6" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="618" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/300</text>
+<text x="618" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#6AE8B6</text>
+<rect x="706" y="1838" width="144" height="96" rx="8" fill="#38DA9C" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="778" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/400</text>
+<text x="778" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#38DA9C</text>
+<rect x="866" y="1838" width="144" height="96" rx="8" fill="#02C376" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="938" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/500</text>
+<text x="938" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="1026" y="1838" width="144" height="96" rx="8" fill="#11A96C" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1098" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/600</text>
+<text x="1098" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#11A96C</text>
+<rect x="1186" y="1838" width="144" height="96" rx="8" fill="#0E8759" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1258" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/700</text>
+<text x="1258" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#0E8759</text>
+<rect x="1346" y="1838" width="144" height="96" rx="8" fill="#0B6747" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1418" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/800</text>
+<text x="1418" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#0B6747</text>
+<rect x="1506" y="1838" width="144" height="96" rx="8" fill="#084B36" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1578" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/900</text>
+<text x="1578" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#084B36</text>
+<rect x="1666" y="1838" width="144" height="96" rx="8" fill="#03291E" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1738" y="1964" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Green/950</text>
+<text x="1738" y="1990" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#03291E</text>
+<text x="56" y="2101" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start">Neutral</text>
+<rect x="226" y="2046" width="144" height="96" rx="8" fill="#EEF2F0" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="298" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/100</text>
+<text x="298" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#EEF2F0</text>
+<rect x="386" y="2046" width="144" height="96" rx="8" fill="#E1E7E4" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="458" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/200</text>
+<text x="458" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#E1E7E4</text>
+<rect x="546" y="2046" width="144" height="96" rx="8" fill="#C8D1CD" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="618" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/300</text>
+<text x="618" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#C8D1CD</text>
+<rect x="706" y="2046" width="144" height="96" rx="8" fill="#9AA7A1" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="778" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/400</text>
+<text x="778" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#9AA7A1</text>
+<rect x="866" y="2046" width="144" height="96" rx="8" fill="#6F7C76" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="938" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/500</text>
+<text x="938" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#6F7C76</text>
+<rect x="1026" y="2046" width="144" height="96" rx="8" fill="#515B56" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1098" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/600</text>
+<text x="1098" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#515B56</text>
+<rect x="1186" y="2046" width="144" height="96" rx="8" fill="#38413D" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1258" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/700</text>
+<text x="1258" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#38413D</text>
+<rect x="1346" y="2046" width="144" height="96" rx="8" fill="#232B27" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1418" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/800</text>
+<text x="1418" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#232B27</text>
+<rect x="1506" y="2046" width="144" height="96" rx="8" fill="#111815" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1578" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/900</text>
+<text x="1578" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#111815</text>
+<rect x="1666" y="2046" width="144" height="96" rx="8" fill="#070B09" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1738" y="2172" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Neutral/950</text>
+<text x="1738" y="2198" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#070B09</text>
+<text x="56" y="2309" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start">Semantic</text>
+<rect x="226" y="2254" width="144" height="96" rx="8" fill="#31D996" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="298" y="2380" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Success+</text>
+<text x="298" y="2406" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#31D996</text>
+<rect x="386" y="2254" width="144" height="96" rx="8" fill="#FFC861" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="458" y="2380" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Warning+</text>
+<text x="458" y="2406" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#FFC861</text>
+<rect x="546" y="2254" width="144" height="96" rx="8" fill="#FF7A7C" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="618" y="2380" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Error+</text>
+<text x="618" y="2406" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#FF7A7C</text>
+<rect x="706" y="2254" width="144" height="96" rx="8" fill="#68A7FF" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="778" y="2380" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Info+</text>
+<text x="778" y="2406" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#68A7FF</text>
+<rect x="866" y="2254" width="144" height="96" rx="8" fill="#A78BFA" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="938" y="2380" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">AI Purple+</text>
+<text x="938" y="2406" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#A78BFA</text>
+<rect x="1026" y="2254" width="144" height="96" rx="8" fill="#02C376" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1098" y="2380" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Install Glow</text>
+<text x="1098" y="2406" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="0" y="2500" width="1440" height="900" rx="30" fill="#fff" fill-opacity="1" stroke="#E1E7E4" stroke-width="1" />
+<text x="56" y="2592" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800" text-anchor="start">Semantic Tokens</text>
+<text x="56" y="2656" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/bg/canvas</text>
+<text x="440" y="2656" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#FFFFFF / #0B0F0D</text>
+<text x="730" y="2656" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">页面底色，保持内容可读和系统原生感</text>
+<rect x="56" y="2691" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="2734" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/bg/surface</text>
+<text x="440" y="2734" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#F7F9F8 / #111815</text>
+<text x="730" y="2734" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">卡片、列表、搜索容器的基础表面</text>
+<rect x="56" y="2769" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="2812" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/text/primary</text>
+<text x="440" y="2812" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#111815 / #F3F8F5</text>
+<text x="730" y="2812" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">标题、关键内容、应用名称</text>
+<rect x="56" y="2847" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="2890" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/text/secondary</text>
+<text x="440" y="2890" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#515B56 / #B8C7BF</text>
+<text x="730" y="2890" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">描述、版本、次要信息</text>
+<rect x="56" y="2925" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="2968" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/border/default</text>
+<text x="440" y="2968" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#E1E7E4 / #2C3934</text>
+<text x="730" y="2968" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">分割线、卡片边界、输入框边界</text>
+<rect x="56" y="3003" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="3046" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/brand/primary</text>
+<text x="440" y="3046" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#02C376 / #31D996</text>
+<text x="730" y="3046" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">安装、更新、完成、正向安全状态</text>
+<rect x="56" y="3081" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="3124" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/state/warning</text>
+<text x="440" y="3124" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#FFB020 / #FFC861</text>
+<text x="730" y="3124" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">风险提示、权限敏感项提醒</text>
+<rect x="56" y="3159" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="3202" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/state/error</text>
+<text x="440" y="3202" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#FF4D4F / #FF7A7C</text>
+<text x="730" y="3202" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">失败、拦截、错误状态</text>
+<rect x="56" y="3237" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<text x="56" y="3280" fill="#111815" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">color/ai/container</text>
+<text x="440" y="3280" fill="#0E8759" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">#111815 / #050706</text>
+<text x="730" y="3280" fill="#515B56" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start">AI 解释、系统级智能浮层、深色玻璃容器</text>
+<rect x="56" y="3315" width="1320" height="1" rx="0" fill="#E1E7E4" fill-opacity="1" stroke="none" stroke-width="1" />
+<rect x="1560" y="2500" width="1440" height="900" rx="30" fill="#111815" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="1616" y="2592" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800" text-anchor="start">AI / Glass Container</text>
+<text x="1616" y="2634" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">AI 容器建议使用深色半透明体系：黑色负责压低背景干扰，绿色只作为状态锚点，避免把 AI 做成大面积品牌绿。</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#063E2E"/><stop offset="1" stop-color="#050706"/></linearGradient></defs>
+<rect x="1616" y="2690" width="650" height="360" rx="36" fill="url(#g)" fill-opacity="1" stroke="rgba(255,255,255,.14)" stroke-width="1" />
+<rect x="1678" y="2762" width="526" height="180" rx="40" fill="#050706" fill-opacity="0.72" stroke="rgba(255,255,255,.18)" stroke-width="1" />
+<text x="1720" y="2826" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="800" text-anchor="start">AI 推荐说明</text>
+<text x="1720" y="2865.76" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="800" text-anchor="start">该应用近期更新稳定，权限风险较低。</text>
+<circle cx="1729" cy="2907" r="9" fill="#02C376" stroke="rgba(0,0,0,.08)"/>
+<text x="1762" y="2913" fill="#CFFBE7" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start">安全可安装</text>
+<rect x="2350" y="2714" width="150" height="100" rx="8" fill="#050706" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="2425" y="2844" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">ai/container</text>
+<text x="2425" y="2870" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#050706</text>
+<rect x="2540" y="2714" width="150" height="100" rx="8" fill="#111815" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="2615" y="2844" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">ai/surface</text>
+<text x="2615" y="2870" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#111815</text>
+<rect x="2730" y="2714" width="150" height="100" rx="8" fill="#2C3934" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="2805" y="2844" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">ai/border</text>
+<text x="2805" y="2870" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#2C3934</text>
+<rect x="2350" y="2924" width="150" height="100" rx="8" fill="#F3F8F5" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="2425" y="3054" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">ai/text</text>
+<text x="2425" y="3080" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#F3F8F5</text>
+<rect x="2540" y="2924" width="150" height="100" rx="8" fill="#02C376" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="2615" y="3054" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">ai/accent</text>
+<text x="2615" y="3080" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#02C376</text>
+<rect x="2730" y="2924" width="150" height="100" rx="8" fill="#31D996" fill-opacity="1" stroke="rgba(255,255,255,.12)" stroke-width="1" />
+<text x="2805" y="3054" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" text-anchor="middle">ai/aura</text>
+<text x="2805" y="3080" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" text-anchor="middle">#31D996</text>
+<text x="1616" y="3146" fill="#F3F8F5" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" text-anchor="start">使用边界</text>
+<text x="1616" y="3200" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">适合：AI 总结、下载状态、风险解释、完成反馈</text>
+<text x="1616" y="3231.24" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">不适合：普通内容卡片、运营 Banner、大面积页面背景</text>
+<text x="1616" y="3262.48" fill="#B8C7BF" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start">关键点：深色容器提高可读性，绿色只表达积极状态和品牌锚点。</text>
+</svg>

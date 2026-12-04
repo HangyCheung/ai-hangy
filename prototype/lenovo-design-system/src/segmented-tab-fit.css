@@ -1,0 +1,17 @@
+/* 分段页签优先均分，长标题至少保留完整文案及内距。 */
+.tabs-demo-segmented-track[data-fit-labels] > .tabs-demo-item {
+  min-width: max-content;
+}
+.tabs-demo-segmented-track[data-fit-labels] > .tabs-demo-segmented-indicator {
+  --tabs-segmented-unmeasured-width: calc(
+    (100% - var(--android-p-list-item-1) * 2 - var(--android-g-list-item-1) * (var(--tabs-segmented-count) - 1))
+    / var(--tabs-segmented-count)
+  );
+  left: var(--tabs-segmented-active-left, calc(
+    var(--android-p-list-item-1) + var(--tabs-segmented-index)
+    * (var(--tabs-segmented-unmeasured-width) + var(--android-g-list-item-1))
+  ));
+  width: var(--tabs-segmented-active-width, var(--tabs-segmented-unmeasured-width));
+  transform: none;
+  transition-property: left, width;
+}

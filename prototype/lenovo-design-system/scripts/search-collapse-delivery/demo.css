@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  min-height: 100vh;
+  padding: var(--android-size-16);
+  background: var(--color-ui-basic-bg-base-1);
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-system);
+}
+header { display: flex; gap: var(--android-size-16); }
+article { overflow-x: auto; }
+h2 { font-size: var(--android-size-title-16); }
+.demo-board {
+  position: relative;
+  inline-size: 1280px;
+  block-size: 770px;
+  overflow: hidden;
+  background: var(--color-ui-basic-bg-base-2);
+}
+.demo-board .dp-frame { position: absolute; inset: 0; }
+.demo-board .dp-frame > .titlebar-demo-row { justify-content: flex-end; }
+.demo-board .titlebar-demo-search {
+  flex: 0 0 calc(var(--dp-search-float-width) - 2 * (var(--android-size-40) + var(--android-g-list-item-3)));
+}
+.demo-board .search-demo-field {
+  width: calc(var(--dp-search-float-width) - var(--android-size-40) - var(--android-g-list-item-3));
+}
+.demo-board .dp-content, .demo-board .dp-frame::after {
+  position: absolute;
+  top: calc(var(--android-size-56) + var(--android-size-8));
+  right: var(--dp-search-float-inset);
+  bottom: var(--dp-search-float-inset);
+  width: var(--dp-search-float-width);
+  border-radius: var(--android-r-l1);
+}
+.demo-board .dp-frame::after {
+  content: "";
+  box-shadow: var(--effect-shadow-card);
+  pointer-events: none;
+}
+.demo-board .dp-content {
+  z-index: 1;
+  padding: var(--android-size-16);
+  background: var(--color-ui-basic-bg-base-3);
+}

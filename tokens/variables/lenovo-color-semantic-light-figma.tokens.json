@@ -1,0 +1,1402 @@
+{
+  "bg-base-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Page base background."
+  },
+  "bg-base-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9686274509803922,
+        0.9725490196078431,
+        0.9764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#F7F8F9"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Container background."
+  },
+  "bg-base-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9372549019607843,
+        0.9372549019607843,
+        0.9372549019607843
+      ],
+      "alpha": 1,
+      "hex": "#EFEFEF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Elevated or secondary container background."
+  },
+  "text-0": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3215686274509804,
+        0.3215686274509804,
+        0.3215686274509804
+      ],
+      "alpha": 1,
+      "hex": "#525252"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Primary title/body text."
+  },
+  "text-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.4392156862745098,
+        0.4392156862745098,
+        0.4392156862745098
+      ],
+      "alpha": 1,
+      "hex": "#707070"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-7",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Secondary title/body text."
+  },
+  "text-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "alpha": 1,
+      "hex": "#999999"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Auxiliary text."
+  },
+  "text-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7843137254901961,
+        0.7843137254901961,
+        0.7843137254901961
+      ],
+      "alpha": 1,
+      "hex": "#C8C8C8"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Hint text."
+  },
+  "text-4": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8862745098039215,
+        0.8862745098039215,
+        0.8862745098039215
+      ],
+      "alpha": 1,
+      "hex": "#E2E2E2"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-4",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Disabled text."
+  },
+  "line-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9372549019607843,
+        0.9372549019607843,
+        0.9372549019607843
+      ],
+      "alpha": 1,
+      "hex": "#EFEFEF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Weak separator."
+  },
+  "line-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8862745098039215,
+        0.8862745098039215,
+        0.8862745098039215
+      ],
+      "alpha": 1,
+      "hex": "#E2E2E2"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-4",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Default separator."
+  },
+  "line-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7843137254901961,
+        0.7843137254901961,
+        0.7843137254901961
+      ],
+      "alpha": 1,
+      "hex": "#C8C8C8"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Strong separator."
+  },
+  "fill-element-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9686274509803922,
+        0.9725490196078431,
+        0.9764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#F7F8F9"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Weak element fill."
+  },
+  "fill-element-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9372549019607843,
+        0.9372549019607843,
+        0.9372549019607843
+      ],
+      "alpha": 1,
+      "hex": "#EFEFEF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Default element fill."
+  },
+  "fill-element-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8862745098039215,
+        0.8862745098039215,
+        0.8862745098039215
+      ],
+      "alpha": 1,
+      "hex": "#E2E2E2"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-4",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Strong element fill."
+  },
+  "fill-on-accent": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "brand-green-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Accent fill."
+  },
+  "fill-on-light-card": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Card fill."
+  },
+  "fill-on-light-element": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9686274509803922,
+        0.9725490196078431,
+        0.9764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#F7F8F9"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Element fill."
+  },
+  "on-light-on-accent": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "brand-green-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Action on light surface."
+  },
+  "on-light-contrast-bg-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "High contrast background level 1."
+  },
+  "on-light-contrast-bg-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9686274509803922,
+        0.9725490196078431,
+        0.9764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#F7F8F9"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "High contrast background level 2."
+  },
+  "on-light-contrast-text-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3215686274509804,
+        0.3215686274509804,
+        0.3215686274509804
+      ],
+      "alpha": 1,
+      "hex": "#525252"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "High contrast text."
+  },
+  "image-overlay-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.392156862745098,
+        0.4274509803921568,
+        0.4745098039215686
+      ],
+      "alpha": 1,
+      "hex": "#646D79"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "graphite-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Regular image overlay."
+  },
+  "image-overlay-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.4901960784313725,
+        0.5294117647058824,
+        0.592156862745098
+      ],
+      "alpha": 1,
+      "hex": "#7D8797"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "graphite-7",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thin image overlay."
+  },
+  "image-overlay-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.392156862745098,
+        0.4274509803921568,
+        0.4745098039215686
+      ],
+      "alpha": 1,
+      "hex": "#646D79"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "graphite-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thick image overlay."
+  },
+  "image-overlay-gradient": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.392156862745098,
+        0.4274509803921568,
+        0.4745098039215686
+      ],
+      "alpha": 1,
+      "hex": "#646D79"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "graphite-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient image overlay."
+  },
+  "image-overlay-gradient-top": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.392156862745098,
+        0.4274509803921568,
+        0.4745098039215686
+      ],
+      "alpha": 1,
+      "hex": "#646D79"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "graphite-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Top gradient image overlay."
+  },
+  "gradient-immersive-s1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7254901960784313,
+        0.9411764705882353,
+        0.8470588235294118
+      ],
+      "alpha": 1,
+      "hex": "#B9F0D8"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Immersive green stop 1."
+  },
+  "gradient-immersive-s2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1843137254901961,
+        0.8235294117647058,
+        0.5529411764705883
+      ],
+      "alpha": 1,
+      "hex": "#2FD28D"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Immersive green stop 2."
+  },
+  "gradient-immersive-s3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7607843137254902,
+        0.8627450980392157,
+        0.9882352941176471
+      ],
+      "alpha": 1,
+      "hex": "#C2DCFC"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Immersive blue stop 3."
+  },
+  "accent-1-bg-light-large-area": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9411764705882353,
+        0.9882352941176471,
+        0.9686274509803922
+      ],
+      "alpha": 1,
+      "hex": "#F0FCF7"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Large area accent background."
+  },
+  "accent-2-bg-light": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8666666666666667,
+        0.9725490196078431,
+        0.9254901960784314
+      ],
+      "alpha": 1,
+      "hex": "#DDF8EC"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Light accent background."
+  },
+  "accent-3-bg-light-small-area": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7254901960784313,
+        0.9411764705882353,
+        0.8470588235294118
+      ],
+      "alpha": 1,
+      "hex": "#B9F0D8"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Small area accent background."
+  },
+  "accent-4-bg-light": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.47058823529411764,
+        0.8901960784313725,
+        0.7058823529411765
+      ],
+      "alpha": 1,
+      "hex": "#78E3B4"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-4",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Accent disabled/soft fill."
+  },
+  "accent-5-bg": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1843137254901961,
+        0.8235294117647058,
+        0.5529411764705883
+      ],
+      "alpha": 1,
+      "hex": "#2FD28D"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Accent variant."
+  },
+  "accent-6-bg": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Accent base/action."
+  },
+  "accent-7-fg": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0,
+        0.6078431372549019,
+        0.3803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#009B61"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-7",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Accent active text."
+  },
+  "on-accent-default": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Text/icon on accent."
+  },
+  "on-lightcolor": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3215686274509804,
+        0.3215686274509804,
+        0.3215686274509804
+      ],
+      "alpha": 1,
+      "hex": "#525252"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-8",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Text/icon on light color."
+  },
+  "on-accent-text-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Primary text on accent."
+  },
+  "on-accent-text-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9686274509803922,
+        0.9725490196078431,
+        0.9764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#F7F8F9"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Secondary text on accent."
+  },
+  "on-accent-icon-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Primary icon on accent."
+  },
+  "on-accent-fill-element-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1,
+      "hex": "#FFFFFF"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "neutral-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Fill element on accent."
+  },
+  "blue-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7607843137254902,
+        0.8627450980392157,
+        0.9882352941176471
+      ],
+      "alpha": 1,
+      "hex": "#C2DCFC"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thin blue blend."
+  },
+  "blue-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.2313725490196079,
+        0.5529411764705883,
+        0.9568627450980393
+      ],
+      "alpha": 1,
+      "hex": "#3B8DF4"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Regular blue blend."
+  },
+  "blue-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0705882352941176,
+        0.3843137254901961,
+        0.7764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#1262C6"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-7",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thick blue blend."
+  },
+  "red-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.788235294117647,
+        0.796078431372549
+      ],
+      "alpha": 1,
+      "hex": "#FFC9CB"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "red-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thin red blend."
+  },
+  "red-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.3176470588235294,
+        0.3411764705882353
+      ],
+      "alpha": 1,
+      "hex": "#FF5157"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "red-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Regular red blend."
+  },
+  "red-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8196078431372549,
+        0.1529411764705882,
+        0.1764705882352941
+      ],
+      "alpha": 1,
+      "hex": "#D1272D"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "red-7",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thick red blend."
+  },
+  "green-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7254901960784313,
+        0.9411764705882353,
+        0.8470588235294118
+      ],
+      "alpha": 1,
+      "hex": "#B9F0D8"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-3",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thin green blend."
+  },
+  "green-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1843137254901961,
+        0.8235294117647058,
+        0.5529411764705883
+      ],
+      "alpha": 1,
+      "hex": "#2FD28D"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Regular green blend."
+  },
+  "green-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0,
+        0.6078431372549019,
+        0.3803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#009B61"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "green-7",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Thick green blend."
+  },
+  "yellow-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.803921568627451,
+        0.1607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#FFCD29"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "yellow-5",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Regular yellow blend."
+  },
+  "gradient-red": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.1882352941176471,
+        0.2156862745098039
+      ],
+      "alpha": 1,
+      "hex": "#FF3037"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_red",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for red."
+  },
+  "gradient-orange": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.5215686274509804,
+        0.0588235294117647
+      ],
+      "alpha": 1,
+      "hex": "#FF850F"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_orange",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for orange."
+  },
+  "gradient-green": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_green",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for green."
+  },
+  "gradient-yellow": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.7686274509803922,
+        0
+      ],
+      "alpha": 1,
+      "hex": "#FFC400"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_yellow",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for yellow."
+  },
+  "gradient-blue": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0862745098039216,
+        0.4666666666666667,
+        0.9490196078431372
+      ],
+      "alpha": 1,
+      "hex": "#1677F2"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_blue",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for blue."
+  },
+  "gradient-teal": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0862745098039216,
+        0.7803921568627451,
+        0.7568627450980392
+      ],
+      "alpha": 1,
+      "hex": "#16C7C1"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_teal",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for teal."
+  },
+  "gradient-purple": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.611764705882353,
+        0.2941176470588235,
+        0.9607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#9C4BF5"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_purple",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for purple."
+  },
+  "gradient-vividred": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9686274509803922,
+        0.1450980392156863,
+        0.3803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#F72561"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_vividred",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for vividred."
+  },
+  "gradient-graphite": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.596078431372549,
+        0.6470588235294118,
+        0.7215686274509804
+      ],
+      "alpha": 1,
+      "hex": "#98A5B8"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "gradient_graphite",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "Gradient alias for graphite."
+  },
+  "ai-gradient-1-6": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0862745098039216,
+        0.4666666666666667,
+        0.9490196078431372
+      ],
+      "alpha": 1,
+      "hex": "#1677F2"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI gradient color 1 base."
+  },
+  "ai-gradient-1-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8705882352941177,
+        0.9254901960784314,
+        0.9921568627450981
+      ],
+      "alpha": 1,
+      "hex": "#DEECFD"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI gradient color 1 soft."
+  },
+  "ai-gradient-1-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9450980392156862,
+        0.9686274509803922,
+        0.996078431372549
+      ],
+      "alpha": 1,
+      "hex": "#F1F7FE"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "blue-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI gradient color 1 background."
+  },
+  "ai-gradient-2-6": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.1882352941176471,
+        0.2156862745098039
+      ],
+      "alpha": 1,
+      "hex": "#FF3037"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "red-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI gradient color 2 base."
+  },
+  "ai-gradient-2-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.8862745098039215,
+        0.8901960784313725
+      ],
+      "alpha": 1,
+      "hex": "#FFE2E3"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "red-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI gradient color 2 soft."
+  },
+  "ai-gradient-2-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.9529411764705882,
+        0.9529411764705882
+      ],
+      "alpha": 1,
+      "hex": "#FFF3F3"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "red-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI gradient color 2 background."
+  },
+  "ai-gradient-radial-6": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.611764705882353,
+        0.2941176470588235,
+        0.9607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#9C4BF5"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "purple-6",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI radial base."
+  },
+  "ai-gradient-radial-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9450980392156862,
+        0.9019607843137255,
+        0.996078431372549
+      ],
+      "alpha": 1,
+      "hex": "#F1E6FE"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "purple-2",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI radial soft."
+  },
+  "ai-gradient-radial-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.9764705882352941,
+        0.9568627450980393,
+        0.996078431372549
+      ],
+      "alpha": 1,
+      "hex": "#F9F4FE"
+    },
+    "$extensions": {
+      "com.figma.aliasData": {
+        "targetVariableName": "purple-1",
+        "targetVariableSetName": "color"
+      }
+    },
+    "$description": "AI radial background."
+  }
+}

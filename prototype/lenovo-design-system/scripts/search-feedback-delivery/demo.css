@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{margin:0}
+main{font-family:var(--font-system);color:var(--color-ui-basic-text-1);background:var(--color-ui-basic-bg-base-1);min-height:100vh}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--android-size-16);padding:var(--android-size-16)}
+.toolbar select,.toolbar button{font:inherit;color:inherit;background:var(--color-ui-basic-fill-element-2);border:0;border-radius:var(--android-r-m1);padding:var(--android-size-8)}
+.boards{display:flex;gap:var(--android-size-24);padding:var(--android-size-16);overflow:auto;align-items:start}
+.board{flex:none}
+.board h2{font-size:var(--android-size-16);margin:0 0 var(--android-size-8)}
+.stage{position:relative;isolation:isolate;overflow:hidden;width:var(--w);height:var(--h);background:var(--color-ui-basic-bg-base-1)}
+.popup-preview-backdrop{background:var(--color-ui-advanced-scrim-sheet)}
+[data-theme="dark"] .popup-preview-backdrop{background:rgb(from var(--color-ui-advanced-scrim-dialog-alert) r g b / 70%)}
+.dp-write-review-keyboard{width:100%;object-fit:fill}
+.closed{padding:var(--android-size-24);text-align:center;color:var(--color-ui-basic-text-2)}

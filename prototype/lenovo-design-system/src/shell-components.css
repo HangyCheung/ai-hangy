@@ -1,0 +1,540 @@
+/* 壳层组件 · 真机预览侧的唯一样式出处
+ *
+ * 这里放的是「站点组件」本身的样式，不是真机预览自己发明的样式：
+ *   - 类名、DOM 结构、声明值逐条对齐 scripts/build-tokens.mjs 里对应组件的
+ *     *DemoCss（title-bar-secondary / tabs / bottom-navigation / bottom-action-bar /
+ *     system），改动组件 Demo 时必须同步改本文件，否则真机预览会与组件页不一致；
+ *   - 真机预览的壳层（src/shell-components.jsx）直接 import 本文件，
+ *     所以真机预览里只有一个壳层实现，不会出现第二份。
+ *
+ * 规则里的取值一律来自 design token（generated/tokens.css）。
+ * 注：@shell-section 标记只是分段用的注释，当前没有任何构建脚本按它切片。
+ */
+
+/* @shell-section search */
+:root { --search-field-resting-width: 288px; }
+.search-demo-field { display: flex; width: var(--search-field-resting-width); height: var(--android-h-m3); align-items: center; overflow: hidden; border: var(--android-stroke-width, 0.6px) solid var(--color-ui-basic-line-4); border-radius: var(--android-r-full); background: var(--color-ui-basic-bg-base-3); box-shadow: var(--effect-shadow-floating); color: var(--color-ui-basic-text-1); cursor: pointer; padding: 0; text-align: left; }
+.search-demo-field.resting { background: linear-gradient(180deg, var(--color-ui-advanced-gradient-floating-overlay-s1), var(--color-ui-advanced-gradient-floating-overlay-s2)); color: var(--color-ui-basic-text-2); }
+.search-demo-field.resting .search-demo-value, .search-demo-field.active1 .search-demo-value { color: var(--color-ui-basic-text-2); }
+.search-demo-field.active2 .search-demo-value, .search-demo-field.value .search-demo-value { color: var(--color-ui-basic-text-1); }
+.search-demo-icon, .search-demo-clear { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; }
+.search-demo-glyph { display: block; color: var(--color-ui-basic-text-1); }
+/* 搜索图标原稿是写死的黑色填充，用 mask 取 currentColor，深浅色都由变量决定。 */
+.search-demo-glyph.search { width: 22px; height: 22px; background: currentColor; -webkit-mask: var(--icon-url) center / contain no-repeat; mask: var(--icon-url) center / contain no-repeat; }
+.search-demo-field.resting .search-demo-glyph.search { color: var(--color-ui-basic-text-1); }
+.search-demo-glyph.close { width: 18px; height: 18px; color: var(--color-ui-basic-text-4); }
+.search-demo-content { position: relative; display: flex; min-width: 0; flex: 1 1 auto; height: 100%; align-items: center; gap: 2px; font-size: var(--android-size-16); line-height: var(--android-lineheight-22); }
+.search-demo-clear { margin-left: auto; }
+.search-demo-field-slot { position: relative; display: inline-flex; }
+.search-demo-field-clear { position: absolute; top: 50%; right: 0; display: grid; width: var(--android-size-40); height: var(--android-size-40); place-items: center; transform: translateY(-50%); border: 0; background: transparent; color: var(--color-ui-basic-text-4); cursor: pointer; padding: 0; }
+.search-demo-field-clear-glyph { display: block; width: var(--android-size-18); height: var(--android-size-18); background: currentColor; -webkit-mask: var(--icon-url) center / contain no-repeat; mask: var(--icon-url) center / contain no-repeat; }
+.search-demo-cursor { width: 2px; height: 20px; flex: 0 0 2px; border-radius: var(--android-r-full); background: linear-gradient(to bottom, var(--color-functional-blue-6), var(--color-functional-green-6)); opacity: 0; animation: search-demo-cursor-fade 1.2s ease-in-out infinite; }
+.search-demo-field.active1 .search-demo-cursor { position: absolute; left: 0; z-index: 1; }
+.search-demo-field.active2 .search-demo-cursor { display: none; }
+.search-demo-field.resting .search-demo-cursor, .search-demo-field.value .search-demo-cursor { display: none; }
+@keyframes search-demo-cursor-fade { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+.search-demo-value { min-width: 0; overflow: hidden; flex: 0 1 auto; white-space: nowrap; text-overflow: ellipsis; caret-color: transparent; }
+/* 搜索浮窗的输入态：字段里换真实 input，光标由原生 caret 闪烁，
+   清除按钮只在 has-value 时出现，输入内容不会盖到按钮下面。 */
+.search-demo-field.active1, .search-demo-field.value { cursor: text; }
+.search-demo-input { width: 100%; min-width: 0; flex: 1 1 auto; border: 0; outline: 0; background: transparent; color: var(--color-ui-basic-text-1); font-family: inherit; font-size: var(--android-size-16); line-height: var(--android-lineheight-22); caret-color: var(--color-functional-green-6); padding: 0; }
+/* 搜索输入框不显示浏览器 / 全局 focus-visible 的实线焦点环：
+   圆角搜索框本身就是焦点反馈，输入区里再出现一个长方形框会破坏外形。 */
+.search-demo-input:focus,
+.search-demo-input:focus-visible,
+.titlebar-demo-search .search-demo-input:focus-visible {
+  outline: 0 !important;
+  outline-offset: 0 !important;
+  box-shadow: none !important;
+}
+.search-demo-input::placeholder { color: var(--color-ui-basic-text-2); opacity: 1; }
+.search-demo-input::-webkit-search-cancel-button, .search-demo-input::-webkit-search-decoration { display: none; }
+.search-demo-field.has-value .search-demo-input { padding-right: var(--android-size-32); }
+/* 搜索引导词：默认态三词上下轮播；有输入词时由组件固定为输入值，不参与轮播。 */
+.search-placeholder { display: block; animation: search-placeholder-in 250ms cubic-bezier(0.2, 0, 0, 1) both; }
+.search-placeholder.is-fixed { animation: none; }
+@keyframes search-placeholder-in { from { opacity: 0; transform: translateY(100%); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .search-placeholder { animation: none; } }
+/* @shell-end */
+
+/* @shell-section title-bar */
+.titlebar-demo-row { display: flex; width: 100%; max-width: 100%; height: 56px; align-items: center; gap: var(--android-g-list-item-3); padding: var(--android-p-list-item-2) var(--android-spacing-app-group-padding-phone); }
+/* 搜索三态顶栏（Figma · Title Search Field l1）：相邻组件间距取 responsive/list_item_gap，
+   Phone 8 / Pad 16。其余顶栏变体（搜索栏 / 默认栏）仍按自身规格，不受这条影响。 */
+.titlebar-demo-row.titlebar-search-flow { gap: var(--android-spacing-list-item-gap-phone); }
+.titlebar-demo-row.titlebar-search-flow.pad { gap: var(--android-spacing-list-item-gap-pad); }
+.titlebar-demo-row.centered { position: relative; justify-content: space-between; }
+/* 个人页（我的）顶栏：没有返回、没有居中标题，只有右侧浮动图标组。 */
+.titlebar-demo-row.actions-only { justify-content: flex-end; }
+.titlebar-demo-side, .titlebar-demo-actions { display: flex; flex: 0 0 auto; gap: var(--android-g-list-item-3); }
+.titlebar-demo-title { position: absolute; left: 50%; transform: translateX(-50%); color: var(--color-ui-basic-text-1); font: 600 16px/22px var(--font-hyqihei); white-space: nowrap; }
+.titlebar-demo-floating { display: grid; width: var(--android-size-40); height: var(--android-size-40); flex: 0 0 var(--android-size-40); place-items: center; border: var(--android-stroke-width, 0.6px) solid var(--color-ui-basic-line-4); border-radius: var(--android-r-full); background: linear-gradient(180deg, var(--color-ui-advanced-gradient-floating-overlay-s1), var(--color-ui-advanced-gradient-floating-overlay-s2)); box-shadow: var(--effect-shadow-floating); color: var(--color-ui-basic-text-1); padding: 0; cursor: pointer; }
+.titlebar-demo-floating.is-active { color: var(--color-ui-basic-text-2); }
+/* 浮钮跟随系统主题（沉浸式详情）：帧根节点锁了 data-theme=dark，
+   浮钮的底色 / 描边 / 图标色会一直取暗色 token。这里在按钮上把用到的 4 个
+   变量按浅色重定义，只覆盖颜色，尺寸、圆角、阴影与布局一个不动。
+   深浅两套值都直接抄自 generated/tokens.css 的同名 token，不新造色值。 */
+.titlebar-demo-side.is-system-theme .titlebar-demo-floating,
+.titlebar-demo-actions.is-system-theme .titlebar-demo-floating {
+  --color-ui-advanced-gradient-floating-overlay-s1: #FFFFFFFA;
+  --color-ui-advanced-gradient-floating-overlay-s2: #FFFFFFD9;
+  --color-ui-basic-line-4: #FFFFFF;
+  --color-ui-basic-text-1: #000000E5;
+  --color-ui-basic-text-2: #00000073;
+}
+.titlebar-demo-download-state .titlebar-demo-floating { position: relative; pointer-events: none; }
+.titlebar-demo-download-appicon { display: block; width: var(--android-size-24); height: var(--android-size-24); border-radius: var(--android-r-s); object-fit: cover; }
+.titlebar-demo-download-center-icon { width: var(--android-size-24); height: var(--android-size-24); }
+.titlebar-demo-download-state.is-loading { color: var(--color-functional-green-6); }
+.titlebar-demo-download-state.is-loading .titlebar-demo-icon { color: var(--color-functional-green-6); }
+.titlebar-demo-download-badge { position: absolute; top: -1px; right: -1px; display: grid; width: 18px; height: 18px; place-items: center; border-radius: var(--android-r-full); background: var(--color-functional-red-6); color: var(--color-on-accent-default); font: var(--android-style-type-subtitle2-bold-font-weight) 12px/18px var(--android-font-d-din-exp); }
+.titlebar-demo-download-loading-ring, .titlebar-demo-download-pulse { position: absolute; inset: 0; width: 40px; height: 40px; }
+.titlebar-demo-download-loading-ring { animation: titlebar-demo-download-ring-spin 1s linear infinite; }
+.titlebar-demo-download-pulse { border: var(--android-stroke-width, 0.6px) solid var(--color-functional-green-1); border-radius: var(--android-r-full); background: radial-gradient(circle, transparent 42%, var(--color-functional-green-1) 100%); animation: titlebar-demo-download-pulse 1.4s ease-out infinite; }
+.titlebar-demo-download-check { position: relative; z-index: 1; animation: titlebar-demo-download-check-draw 700ms ease-out both; }
+@keyframes titlebar-demo-download-ring-spin { to { transform: rotate(360deg); } }
+@keyframes titlebar-demo-download-pulse { 0% { transform: scale(.42); opacity: .8; } 100% { transform: scale(1.12); opacity: 0; } }
+@keyframes titlebar-demo-download-check-draw { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+.titlebar-demo-floating.is-hover { color: var(--color-ui-basic-text-2); }
+/* 按压态与 ButtonFloating 同一条规格（floating/pressed = ui-basic/text-2）：
+   只改图标颜色，背景渐变、描边、阴影保持默认。标题栏 / 浮层的所有图标按钮共用。 */
+.titlebar-demo-floating { transition: color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.titlebar-demo-floating.is-pressed,
+.titlebar-demo-floating:active { color: var(--color-ui-basic-text-2); }
+.titlebar-demo-floating.is-disabled { border-color: var(--color-ui-basic-line-3); background: var(--color-ui-basic-fill-element-1); color: var(--color-ui-basic-text-4); opacity: .6; }
+.titlebar-demo-icon { display: block; width: var(--android-size-26); height: var(--android-size-26); background: currentColor; -webkit-mask: var(--icon-url) center / contain no-repeat; mask: var(--icon-url) center / contain no-repeat; }
+.titlebar-demo-search { display: flex; min-width: 0; height: var(--android-h-m3); flex: 1; align-items: center; overflow: hidden; border: var(--android-stroke-width, 0.6px) solid var(--color-ui-basic-line-4); border-radius: var(--android-r-full); background: linear-gradient(180deg, var(--color-ui-advanced-gradient-floating-overlay-s1), var(--color-ui-advanced-gradient-floating-overlay-s2)); box-shadow: var(--effect-shadow-floating); color: var(--color-ui-basic-text-2); padding: 0; cursor: pointer; text-align: left; }
+.titlebar-demo-search-slot { display: grid; width: var(--android-size-40); height: var(--android-size-40); flex: 0 0 var(--android-size-40); place-items: center; }
+.titlebar-demo-search-slot .titlebar-demo-icon { width: var(--android-size-22); height: var(--android-size-22); }
+.titlebar-demo-search-glyph { width: var(--android-size-22); height: var(--android-size-22); color: var(--color-ui-basic-text-1); }
+/* 搜索入口（Phone 搜索栏 / Pad SearchField）按压：沿用 ButtonFloating 的
+   floating/pressed 颜色，只把搜索图标收到 text-2，字段本身不变。 */
+.titlebar-demo-search-glyph,
+.search-demo-glyph.search { transition: color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.titlebar-demo-search:active .titlebar-demo-search-glyph,
+.search-demo-field[role="button"]:active .search-demo-glyph.search { color: var(--color-ui-basic-text-2); }
+.titlebar-demo-search-text { overflow: hidden; min-width: 0; flex: 1; font: 400 16px/22px var(--font-hyqihei); white-space: nowrap; text-overflow: ellipsis; }
+/* Phone 搜索栏的输入态：同一条壳层里换成真实 input，右侧清空按钮叠在同一行末。
+   输入区自己留出 40dp 的按钮位，文字不会被清除图标压住。 */
+.titlebar-demo-search.is-active { position: relative; cursor: text; }
+.titlebar-demo-search.is-active .search-demo-input { padding-right: var(--android-size-40); }
+.titlebar-demo-search.is-active .search-demo-input { padding-left: var(--android-size-16); }
+.titlebar-demo-search.is-active .search-demo-input::placeholder { color: var(--color-ui-basic-text-2); }
+.titlebar-demo-search.has-submitted-value .search-demo-input { cursor: pointer; caret-color: transparent; }
+/* Pad 版标题栏：Figma 的 86dp 是「状态栏 30 + 导航行 56」的总高，状态栏在真机里单独渲染，
+   所以导航行固定 56dp，只保留左右 30dp，不再叠加 8dp 上下内距。 */
+.titlebar-demo-row.pad { height: var(--android-size-56); padding-block: 0; padding-inline: var(--android-spacing-app-group-padding-pad); justify-content: space-between; }
+.titlebar-demo-row.pad.pad-search-result { justify-content: flex-end; }
+.titlebar-demo-row.pad.pad-search-result > .titlebar-demo-pad-title { margin-inline-end: auto; }
+/* Pad 横屏搜索输出页：左侧留白，右侧固定「搜索 344 + 16 + 下载 40」的 460dp 组，
+   搜索框不再用 flex 填满整行。 */
+.titlebar-demo-row.pad.pad-fixed-search { justify-content: flex-end; gap: 0; }
+/* Pad 搜索相关顶栏的按钮组同样取 responsive/list_item_gap（16dp）。
+   标题栏 / 详情栏那两颗图标按钮是另一套（Figma gap 8），不走这条。 */
+.pad-fixed-search .titlebar-demo-actions,
+.titlebar-pad-channel > .titlebar-demo-actions { gap: var(--android-spacing-list-item-gap-pad); }
+.pad-fixed-search .search-demo-field { width: 344px; }
+/* 「我的」个人页顶栏只有右侧浮动图标；Pad 通用规则的 space-between
+   不能把 actions-only 重新打散到两端。 */
+.titlebar-demo-row.pad.actions-only { justify-content: flex-end; }
+/* Pad 一级页顶栏：频道 Tab 行与展开态搜索框并排（产品框架：Tab 靠左、搜索框靠右）。
+   响应式规则：Text Tab 不设固定宽度，按内容宽度撑开并左对齐；空间不够时先收缩到
+   剩余宽度（min-width: 0），再横向侧滑，不与搜索框重叠。 */
+.titlebar-demo-row.pad > .tabs-demo-text { width: auto; min-width: 0; flex: 0 1 auto; justify-content: flex-start; padding-inline: 0; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
+.titlebar-demo-row.pad > .tabs-demo-text::-webkit-scrollbar { display: none; }
+.titlebar-demo-row.pad > .tabs-demo-text .tabs-demo-item, .titlebar-demo-row.pad > .tabs-demo-text .tabs-demo-image-item { flex: 0 0 auto; min-width: max-content; font-size: var(--android-font-size-list-primary-pad); }
+.titlebar-demo-row.pad > .titlebar-demo-actions { flex: 0 1 auto; }
+/* 没有二级导航的 Pad 一级页（秒玩）：左侧页面标题（Type.Title4.Bold），
+   右侧搜索框直接复用 .search-demo-field（默认 288，点开搜索后在浮窗里缓展到 344），与有 Tab 的频道顶栏同宽，
+   不随剩余空间拉伸。 */
+.titlebar-demo-pad-title {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--android-style-type-title4-bold-font-family);
+  font-size: var(--android-style-type-title4-bold-font-size);
+  font-weight: var(--android-style-type-title4-bold-font-weight);
+  line-height: normal;
+  white-space: nowrap;
+}
+.titlebar-demo-row.pad.has-title .titlebar-demo-actions { align-items: center; gap: var(--android-spacing-list-item-gap-pad); }
+/* @shell-end */
+
+/* @shell-section tabs */
+.tabs-demo-item, .tabs-demo-image-item { display: flex; min-width: 54px; height: 32px; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: transparent; color: var(--color-ui-basic-text-2); padding: 0 12px; cursor: pointer; font-weight: 400; font-size: var(--android-font-size-list-primary-phone); line-height: var(--android-lineheight-22); font-family: var(--font-hyqihei); white-space: nowrap; }
+.tabs-demo-item { transition: color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.tabs-demo-item { flex: 1 1 0; }
+.tabs-demo-item.active, .tabs-demo-image-item.active { color: var(--color-ui-basic-text-1); font-weight: 600; }
+.tabs-demo-item:hover, .tabs-demo-image-item:hover { background: transparent; }
+.tabs-demo-image-item { flex: 1 1 0; min-width: 0; padding: 0 12px; }
+.tabs-demo-image-item img { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; object-position: center; transition: transform 180ms ease; }
+.tabs-demo-image-item.active img { transform: scale(1.2); }
+.tabs-demo-text { display: flex; width: 100%; min-width: 0; align-items: center; padding-block: var(--android-size-8); padding-inline: var(--android-spacing-app-group-padding-phone); }
+/* 频道 Tab 的 tone 只借用 [data-theme] 提供的文字色 token；
+   全局 :root / [data-theme="light"] 规则同时会给带该属性的元素铺页面底色（#f5f6f5），
+   切回浅色时会在 Tab 行后面留下一条色块。底色在这里抵消，只保留文字色变化。 */
+.dp-frame .tabs-demo-text { background: transparent; }
+.tabs-demo-text.is-scrollable { justify-content: flex-start; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.tabs-demo-text.is-scrollable .tabs-demo-item { flex: 0 0 auto; }
+.tabs-demo-segmented-track { position: relative; display: flex; width: 100%; min-width: 0; gap: var(--android-g-list-item-1); border-radius: var(--android-r-full); background: var(--color-ui-basic-fill-element-2); padding: var(--android-p-list-item-1); }
+/* 选中指示条：与底部导航同一套交互。宽度 = 一列按钮宽（扣两侧内距与列间距），
+   位移 = 序号 ×（一列宽 + 列间距），切换只做 transform 过渡，不重绘底色。 */
+.tabs-demo-segmented-indicator { position: absolute; top: var(--android-p-list-item-1); bottom: var(--android-p-list-item-1); left: var(--android-p-list-item-1); z-index: 0; width: calc((100% - var(--android-p-list-item-1) * 2 - var(--android-g-list-item-1) * (var(--tabs-segmented-count, 2) - 1)) / var(--tabs-segmented-count, 2)); border-radius: var(--android-r-full); background: var(--color-ui-basic-fill-button-white-tabs-3); transform: translateX(calc(var(--tabs-segmented-index, 0) * (100% + var(--android-g-list-item-1)))); transition: transform var(--dp-motion-base) var(--dp-ease-standard); pointer-events: none; }
+.tabs-demo-segmented .tabs-demo-item { position: relative; z-index: 1; color: var(--color-ui-basic-text-3); font-size: 14px; transition: color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.tabs-demo-segmented .tabs-demo-item.active { background: transparent; color: var(--color-ui-basic-text-1); }
+@media (prefers-reduced-motion: reduce) { .tabs-demo-segmented-indicator { transition: none; } }
+.tabs-demo-chips { display: flex; width: 100%; align-items: center; gap: var(--android-size-8); overflow: hidden; padding: 8px 12px; }
+.tabs-demo-chip { flex: 0 0 auto; background: var(--color-ui-basic-fill-element-2); font-size: 14px; transition: background-color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)), color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.tabs-demo-chip:hover { background: var(--color-ui-basic-fill-element-3); }
+.tabs-demo-chip.active { background: var(--color-ui-basic-fill-element-3); font-weight: 600; }
+.tabs-demo-chips-s { position: relative; width: min(100%, 272px); min-height: calc(var(--android-height-list-item-phone) + var(--android-p-list-item-2) * 2); align-items: flex-start; padding-block: var(--android-p-list-item-2); }
+.tabs-demo-chips-s-list { display: flex; flex-wrap: nowrap; gap: var(--android-size-8); overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; touch-action: pan-x; padding-right: calc(var(--android-size-26) + var(--android-size-8)); }
+.tabs-demo-chips-s-list::-webkit-scrollbar { display: none; }
+.tabs-demo-chips-s-list.is-dragging { cursor: grabbing; }
+.tabs-demo-chips-s:not(.has-more) .tabs-demo-chips-s-list { padding-right: 0; }
+.tabs-demo-chips-s.is-expanded .tabs-demo-chips-s-list { flex-wrap: wrap; overflow: hidden; touch-action: auto; }
+.tabs-demo-chip-s { flex: 0 0 auto; height: var(--android-height-list-item-phone); min-width: auto; background: var(--color-ui-basic-fill-element-2); font-size: var(--android-font-size-list-secondary-phone); transition: background-color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)), color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.tabs-demo-chip-s:hover { background: var(--color-ui-basic-fill-element-3); }
+.tabs-demo-chip-s.active { background: var(--color-functional-green-6); color: var(--color-on-accent-default); font-weight: 600; }
+.tabs-demo-more { position: absolute; top: var(--android-p-list-item-2); right: 0; display: flex; width: calc(var(--android-size-26) + var(--android-size-8)); height: var(--android-height-list-item-phone); align-items: center; justify-content: flex-start; border: 0; border-radius: 0; background: var(--color-ui-basic-bg-base-1); padding: 0 0 0 var(--android-size-8); }
+.tabs-demo-more:hover { background: var(--color-ui-basic-bg-base-1); }
+/* Pad：list-secondary 14sp、height-list-item 32dp、按钮容器 40×32dp、图标底 32dp、箭头 20dp。 */
+.tabs-demo-chips-s[data-chips-kind="pad"] { min-height: calc(var(--android-height-list-item-pad) + var(--android-p-list-item-2) * 2); }
+.tabs-demo-chips-s[data-chips-kind="pad"] .tabs-demo-chips-s-list { padding-right: calc(var(--android-h-m2) + var(--android-size-8)); }
+.tabs-demo-chips-s[data-chips-kind="pad"]:not(.has-more) .tabs-demo-chips-s-list { padding-right: 0; }
+.tabs-demo-chips-s[data-chips-kind="pad"] .tabs-demo-chip-s { height: var(--android-height-list-item-pad); font-size: var(--android-font-size-list-secondary-pad); }
+.tabs-demo-chips-s[data-chips-kind="pad"] .tabs-demo-more { width: calc(var(--android-h-m2) + var(--android-size-8)); height: var(--android-height-list-item-pad); }
+.tabs-demo-chips-s[data-chips-kind="pad"] .tabs-demo-more-icon { width: var(--android-h-m2); height: var(--android-h-m2); }
+.tabs-demo-chips-s[data-chips-kind="pad"] .tabs-demo-more-glyph { width: var(--android-size-20); height: var(--android-size-20); }
+
+/* ---------- Grid Tab（tabs · Grid Tab） ----------
+   取值与组件交付 Demo 逐条一致（scripts/build-tokens.mjs 的 .grid-tab-demo-*），
+   只把条宽从「360 / 800 的整机演示宽」改回「跟屏幕同宽」：
+   真机里这一条就在屏内，宽度由屏决定。 */
+.grid-tab-demo-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--android-spacing-list-item-padding-phone);
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  padding-inline: var(--android-spacing-screen-margin-phone);
+  scrollbar-width: none;
+}
+.grid-tab-demo-bar::-webkit-scrollbar {
+  display: none;
+}
+.grid-tab-demo-bar[data-grid-tab-demo-bar="pad"] {
+  gap: var(--android-spacing-list-item-padding-pad);
+  padding-inline: var(--android-spacing-screen-margin-pad);
+}
+.grid-tab-demo-element {
+  display: inline-flex;
+  flex: 1 0 0;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: var(--android-g-list-item-1);
+  height: var(--android-h-m3);
+  border: 0;
+  border-radius: var(--android-r-m1);
+  background: var(--color-ui-advanced-fill-list-item-card);
+  color: var(--color-ui-basic-text-1);
+  padding: 0 var(--android-p-list-item-3);
+  font-family: var(--android-style-type-subtitle3-regular-font-family);
+  font-size: var(--android-style-type-subtitle3-regular-font-size);
+  font-weight: var(--android-style-type-subtitle3-regular-font-weight);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)),
+    font-weight var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1));
+}
+.grid-tab-demo-element > span:last-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* 自然宽只用于容量测量和溢出态；正常态保持等分。 */
+.grid-tab-demo-bar[data-grid-tab-measuring="true"] .grid-tab-demo-element,
+.grid-tab-demo-bar[data-grid-tab-overflow="true"] .grid-tab-demo-element {
+  flex: 0 0 auto;
+  min-width: auto;
+}
+/* Grid Tab 按压态（Phone / Pad 一致）：文字切到 text/3 + Subtitle3 Bold，
+   图标跟随 currentColor 一起降到 30% 透明度；背景与圆角不变。 */
+.grid-tab-demo-element:active,
+.grid-tab-demo-element.is-pressed {
+  color: var(--color-ui-basic-text-3);
+  font-family: var(--android-style-type-subtitle3-bold-font-family);
+  font-weight: var(--android-style-type-subtitle3-bold-font-weight);
+}
+.grid-tab-demo-element img {
+  display: block;
+  width: var(--android-size-20);
+  height: var(--android-size-20);
+  flex: 0 0 var(--android-size-20);
+}
+/* 真机里的图标跟随文字色：SVG 原稿为单色黑，用 mask 上色后
+   深色模式自动取 text-1，避免黑图标压在深色卡上看不见。 */
+.grid-tab-demo-icon {
+  display: block;
+  width: var(--android-size-20);
+  height: var(--android-size-20);
+  flex: 0 0 var(--android-size-20);
+  background: currentColor;
+  -webkit-mask: var(--grid-tab-icon-url) center / contain no-repeat;
+  mask: var(--grid-tab-icon-url) center / contain no-repeat;
+}
+.tabs-demo-more-icon { display: grid; width: var(--android-size-26); height: var(--android-size-26); place-items: center; border-radius: var(--android-r-full); background: var(--color-ui-basic-fill-element-2); }
+.tabs-demo-more-glyph { display: block; width: 16px; height: 16px; background: var(--color-ui-basic-text-2); -webkit-mask: var(--tab-icon-url) center / contain no-repeat; mask: var(--tab-icon-url) center / contain no-repeat; }
+/* @shell-end */
+
+/* @shell-section sidebar */
+/* Sidebar（分类页左栏，Figma 5168:241564 / 5168:250083）：
+   Phone 固定 88dp，Pad 宽为宿主宽度的 1/6；顶部、中部、底部入口统一
+   56dp（h_l3）、r_full、Type.Body1.Regular。未选中行白底 + text-2，
+   选中行 base_1 + text-1（Figma 5168:250000）；连续未选中行组成一个白底段，
+   段右侧两角为 r_m3。文字与尺寸全部引用基础变量。 */
+.sidebar-demo {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  height: 100%;
+}
+.sidebar-demo-item {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--android-r-full);
+  background: transparent;
+  color: var(--color-ui-basic-text-2);
+  font-family: var(--android-font-hyqihei);
+  font-size: var(--android-size-14);
+  font-weight: var(--android-style-type-body1-regular-font-weight);
+  line-height: normal;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  padding-inline: var(--android-p-button-m2);
+  height: var(--android-h-l3);
+  /* 行底色、文字色和白底段圆角与选中层共用同一条 250ms 时间轴，
+     避免底色先完成、选中块仍在移动造成的割裂感。 */
+  transition:
+    background-color var(--dp-motion-base) var(--dp-ease-standard),
+    color var(--dp-motion-base) var(--dp-ease-standard),
+    border-start-end-radius var(--dp-motion-base) var(--dp-ease-standard),
+    border-end-end-radius var(--dp-motion-base) var(--dp-ease-standard);
+}
+.sidebar-demo-item.active {
+  /* 选中底色由 .sidebar-demo-selection 单独一层绘制，行本身保持透明，
+     切换时是一块底色滑过去，而不是两行各闪一次。 */
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-ui-basic-text-1);
+  font-weight: var(--android-style-type-body1-regular-font-weight);
+}
+.sidebar-demo-list {
+  position: relative;
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: stretch;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+.sidebar-demo-list::-webkit-scrollbar {
+  display: none;
+}
+/* 选中底色块：与行同高、整栏宽，位置由 --sidebar-active-index 决定；
+   只做纵向位移，滚动时随内容一起上移。 */
+.sidebar-demo-selection {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  /* 压在白底行之上、文字之下：滑动过程中会盖过相邻的白底段，
+     看起来就是一块底色整体移过去，而不是被白底截断。 */
+  z-index: 1;
+  height: var(--android-h-l3);
+  /* 选中层保持与入口行同源的胶囊圆角：切换时整块连续滑移，
+     不再以直角缺口扫过白底段。 */
+  border-radius: var(--android-r-full);
+  background: var(--color-ui-basic-bg-base-1);
+  transform: translateY(calc(var(--sidebar-active-index, 0) * var(--android-h-l3)));
+  transition: transform var(--dp-motion-base, 250ms) var(--dp-ease-standard, cubic-bezier(0.2, 0, 0, 1));
+  pointer-events: none;
+}
+.sidebar-demo-item {
+  position: relative;
+  flex: 0 0 var(--android-h-l3);
+}
+.sidebar-demo-label {
+  position: relative;
+  z-index: 2;
+}
+/* 连续未选中行直接拼成一段白底（Figma 5168:250034 / 5168:250254）：
+   56dp 行之间没有缝隙，段首右上角与段尾右下角各一个 r_m3，其余角为直角。
+   选中行透明，因此整段被选中行切开，露出页面底色。 */
+.sidebar-demo-item:not(.active) {
+  border-radius: 0;
+  background: var(--color-ui-advanced-fill-list-item-card);
+}
+.sidebar-demo-item.is-segment-start:not(.active) {
+  border-start-end-radius: var(--android-r-m3);
+}
+.sidebar-demo-item.is-segment-end:not(.active) {
+  border-end-end-radius: var(--android-r-m3);
+}
+/* 行数据结束后继续铺白，保证宿主有多余高度时整列背景仍完整。 */
+.sidebar-demo-tail {
+  flex: 1 1 auto;
+  min-height: var(--android-h-l3);
+  width: 100%;
+  background: var(--color-ui-advanced-fill-list-item-card);
+  transition: border-start-end-radius var(--dp-motion-base) var(--dp-ease-standard);
+}
+.sidebar-demo-tail.is-segment-start {
+  border-start-end-radius: var(--android-r-m3);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-demo-item,
+  .sidebar-demo-selection {
+    transition: none;
+  }
+}
+/* @shell-end */
+
+/* @shell-section bottom-navigation */
+/* 导航条本体固定 320 × 56dp（宽度取 width_button_progress，高度取 h_l3），
+   底边到系统底部 insets 顶边固定 14dp（size_14）。
+   这里不能用「距屏幕底边的绝对距离」：手势导航的 inset 通常是 16dp，
+   三键导航是 48dp，导航条必须随 inset 整体上移。
+   预览用 Home Indicator 的 16dp 代表手势导航 inset；宿主需要三键口径时
+   覆写 --bottom-navigation-inset-height（例如 48px），容器高度会一起变。
+   容器高度 = insets.bottom + 14 + 56，手势导航下为 86dp。 */
+.bottom-navigation-demo-device { position: relative; display: grid; justify-items: center; align-content: end; row-gap: var(--android-size-14); width: 100%; height: calc(var(--bottom-navigation-inset-height, var(--android-h-s1)) + var(--android-size-14) + var(--android-h-l3)); }
+/* ScrollOverlay-Bottom-to-Top：高度与四段停点来自 system-demo-overlay-bottom 基础元素，
+   但导航容器本身是 inset + 14 + 56（手势导航 86dp），遮罩必须与容器同高，
+   否则多出的高度会把渐变整体抬到更实的一段，
+   分类页等页面看上去就像导航下方多盖了一层白膜。 */
+.bottom-navigation-demo-device > .bottom-navigation-demo-overlay { position: absolute; inset: 0; height: auto; z-index: 0; pointer-events: none; }
+.bottom-navigation-demo-bar { position: relative; z-index: 1; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: var(--android-width-button-progress); height: var(--android-h-l3); border: var(--android-stroke-width, 0.6px) solid var(--color-ui-basic-line-4); border-radius: var(--android-r-full); background: linear-gradient(to bottom, var(--color-ui-advanced-gradient-floating-overlay-s1), var(--color-ui-advanced-gradient-floating-overlay-s2)); box-shadow: var(--effect-shadow-floating); padding: 4px; }
+/* 选中指示条：宽度与网格列一一对应（100% 为 bar 的 padding box，减去左右 8 的内距），
+   切换时只移动这一条，颜色在 250ms 内连续过渡。 */
+.bottom-navigation-demo-indicator { position: absolute; top: var(--android-p-list-item-1); bottom: var(--android-p-list-item-1); left: var(--android-p-list-item-1); z-index: 0; width: calc((100% - var(--android-p-list-item-1) * 2) / var(--bottom-navigation-count, 4)); border-radius: var(--android-r-full); background: var(--color-ui-basic-fill-element-2); transform: translateX(calc(var(--bottom-navigation-index, 0) * 100%)); transition: transform var(--dp-motion-base) var(--dp-ease-standard); pointer-events: none; }
+.bottom-navigation-demo-item { position: relative; z-index: 1; display: flex; min-width: 0; height: 48px; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 0; border-radius: var(--android-r-full); background: transparent; color: var(--color-ui-basic-text-1); padding: 0; cursor: pointer; transition: color var(--dp-motion-fast) var(--dp-ease-standard); }
+.bottom-navigation-demo-item.is-selected { background: transparent; color: var(--color-functional-green-6); }
+.bottom-navigation-demo-icon-wrap { position: relative; display: block; width: 26px; height: 26px; flex: 0 0 26px; }
+.bottom-navigation-demo-icon { display: block; width: 26px; height: 26px; background: currentColor; -webkit-mask: var(--icon-url) center / contain no-repeat; mask: var(--icon-url) center / contain no-repeat; }
+.bottom-navigation-demo-item > span:last-child { width: 56px; overflow: hidden; color: currentColor; font-size: 10px; line-height: 12px; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.bottom-navigation-demo-badge { position: absolute; top: -4px; right: -8px; display: grid; min-width: 18px; height: 18px; place-items: center; border-radius: var(--android-r-full); background: var(--color-functional-red-6); color: var(--color-on-accent-default); font-size: 12px; line-height: 1; }
+.bottom-navigation-demo-home, .bottom-action-demo-home { position: relative; z-index: 1; display: grid; width: 100%; height: var(--bottom-navigation-inset-height, var(--android-h-s1)); place-items: end center; padding-bottom: 4px; }
+.bottom-navigation-demo-home span, .bottom-action-demo-home span { width: 72px; height: 4px; border-radius: var(--android-r-full); background: var(--color-ui-basic-text-3); backdrop-filter: blur(10px); }
+/* @shell-end */
+
+/* @shell-section bottom-action */
+.bottom-action-demo-device { position: relative; display: grid; justify-items: center; width: 100%; height: 88px; padding-top: 4px; }
+.bottom-action-demo-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, var(--color-ui-advanced-gradient-scroll-overlay-s1) 0%, var(--color-ui-advanced-gradient-scroll-overlay-s2) 50%, var(--color-ui-advanced-gradient-scroll-overlay-s3) 100%); pointer-events: none; }
+.bottom-action-demo-buttons { position: relative; z-index: 1; display: flex; width: min(100%, 560px); align-items: center; justify-content: center; gap: 12px; padding: 0 16px; }
+.bottom-action-demo-buttons.is-single .bottom-action-demo-button { flex: 1 1 0; width: auto; }
+.bottom-action-demo-buttons.is-double .bottom-action-demo-button { flex: 1 1 0; width: auto; }
+.bottom-action-demo-buttons.is-primary .bottom-action-demo-button:first-child { flex: 0.7 1 0; width: auto; }
+.bottom-action-demo-buttons.is-primary .bottom-action-demo-button:last-child { flex: 1.3 1 0; width: auto; }
+.bottom-action-demo-button { display: inline-flex; height: 48px; min-height: 48px; align-items: center; justify-content: center; border: 0; border-radius: var(--android-r-full); padding: 0 var(--android-p-button-l1); font-family: var(--font-hyqihei); font-size: var(--android-size-button-16); font-weight: var(--android-style-type-button3-bold-font-weight); line-height: var(--android-lineheight-22); cursor: pointer; transition: background-color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)), color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)); }
+.bottom-action-demo-button.button-black { background: var(--color-ui-basic-fill-element-2); color: var(--color-ui-basic-text-1); }
+.bottom-action-demo-button.button-green { background: var(--color-functional-green-6); color: var(--color-on-accent-default); }
+.bottom-action-demo-button.button-black:enabled:hover, .bottom-action-demo-button.button-black.is-pressed { background: var(--color-ui-basic-fill-element-3); color: var(--color-ui-basic-text-1); }
+.bottom-action-demo-button.button-green:enabled:hover, .bottom-action-demo-button.button-green.is-pressed { background: var(--color-functional-green-7); color: var(--color-on-accent-default); }
+.bottom-action-demo-home { position: relative; z-index: 1; display: grid; width: 100%; height: 16px; place-items: end center; padding-bottom: 4px; }
+.bottom-action-demo-home span { width: 72px; height: 4px; border-radius: var(--android-r-full); background: var(--color-ui-basic-text-3); backdrop-filter: blur(10px); }
+/* @shell-end */
+
+/* @shell-section system */
+/* 断点基线取自 Figma ScrollOverlay-Top-to-Bottom（214:5978）的三个独立变体，
+   三档各自一套断点，不共用一条曲线：
+   S / 96dp  → s3 40%、92% s3 60%、82% s3 72%、s2 82%、s1 100%
+     Figma 942:189991 原始断点是 32% / 68% / 100%，但 Pad 标题栏文字实际落在
+     遮罩 42–73dp，32% 之后就开始变透明，深色封面会透上来导致深色文字看不清。
+     40% 后开始缓慢下降，60% / 72% 插入两级色阶，最后 18% 加速渐隐；
+     文字底沿 73dp 处仍有约 74% 不透明度，整段没有明显平台边或换斜率横线。
+   M / 144dp → s3 50%、s2 75.159%、s1 100%（214:5974）
+   L / 200dp → s3 55.52%、s2 79.284%、s1 100%（882:175897，即「遮罩位置=up l」）
+     Figma 面板里这一档显示的是渐变手柄空间的 11% / 59% / 100%：手柄起点在元素高度
+     50% 处、终点落在底沿，换算到元素坐标就是 55.52% / 79.284% / 100%。
+     CSS 的百分比按元素高度走，因此直接写换算后的三个值。
+   每档 s3 是顶部实色段，s2 是色阶穿越点，s1 落在底沿；三段之间连续下降，
+   不设 s2 平台段，避免不透明度在中途停住而出现横向硬分割线。 */
+.system-demo-overlay-s {
+  height: 96px;
+  background: linear-gradient(
+    to bottom,
+    var(--color-ui-advanced-gradient-scroll-overlay-s3) 0%,
+    var(--color-ui-advanced-gradient-scroll-overlay-s3) 40%,
+    color-mix(in srgb, var(--color-ui-advanced-gradient-scroll-overlay-s3) 94%, transparent) 60%,
+    color-mix(in srgb, var(--color-ui-advanced-gradient-scroll-overlay-s3) 84%, transparent) 72%,
+    var(--color-ui-advanced-gradient-scroll-overlay-s2) 82%,
+    var(--color-ui-advanced-gradient-scroll-overlay-s1) 100%
+  );
+}
+.system-demo-overlay-m { height: 144px; background: linear-gradient(to bottom, var(--color-ui-advanced-gradient-scroll-overlay-s3) 0%, var(--color-ui-advanced-gradient-scroll-overlay-s3) 50%, var(--color-ui-advanced-gradient-scroll-overlay-s2) 75.159%, var(--color-ui-advanced-gradient-scroll-overlay-s1) 100%); }
+.system-demo-overlay-l { height: 200px; background: linear-gradient(to bottom, var(--color-ui-advanced-gradient-scroll-overlay-s3) 0%, var(--color-ui-advanced-gradient-scroll-overlay-s3) 55.52%, var(--color-ui-advanced-gradient-scroll-overlay-s2) 79.284%, var(--color-ui-advanced-gradient-scroll-overlay-s1) 100%); }
+.system-demo-overlay-bottom { height: 96px; background: linear-gradient(to top, var(--color-ui-advanced-gradient-scroll-overlay-s3) 0%, var(--color-ui-advanced-gradient-scroll-overlay-s2) 31.795%, var(--color-ui-advanced-gradient-scroll-overlay-s1) 67.788%, var(--color-ui-advanced-gradient-scroll-overlay-s1) 100%); }
+.system-demo-scrollbar-track i { position: absolute; top: 0; right: 4px; width: 4px; height: 56px; border-radius: var(--android-r-full); background: var(--color-ui-basic-line-3); cursor: grab; transition: top 80ms linear; }
+.system-demo-divider-row i { width: 129px; height: var(--android-stroke-width, 0.6px); background: var(--color-ui-basic-line-1); }
+.system-demo-divider-block i { width: var(--android-stroke-width, 0.6px); height: 16px; background: var(--color-ui-basic-line-1); }
+/* @shell-end */
+
+/* @shell-section status-bar */
+/* 状态栏：system 组件在交付 Demo 里只有规格（360 × 30），没有可视化实现，
+   因此这里按规格画出来，供真机预览的机身使用。画法逐条对齐 Figma 1191:114565 的
+   Status Bar（187:12513）：外层 padding 8 / 20 / 4 + space-between，
+   右侧图标组 43.689 × 13.98、图标间隔 0.874、每个图标 13.9806 见方，
+   全局墨色 ui-basic/text/2，状态栏本身不铺背景。 */
+.system-demo-status-bar { display: flex; width: 100%; height: 30px; align-items: center; justify-content: space-between; padding: var(--android-size-8) var(--android-size-20) var(--android-p-list-item-1); color: var(--color-ui-basic-text-2); font: 600 var(--android-size-subtitle-12)/1 var(--font-hyqihei); }
+.system-demo-status-bar.pad { height: 30px; padding-inline: var(--android-spacing-app-group-padding-pad); }
+.system-demo-status-indicators { display: flex; align-items: center; gap: .874px; }
+.system-demo-status-icon { display: block; width: 13.9806px; height: 13.9806px; background: currentColor; -webkit-mask: var(--icon-url) center / contain no-repeat; mask: var(--icon-url) center / contain no-repeat; }
+/* @shell-end */
+
+/* 所有接入 System 的滚动区域共用覆盖式滑块与淡入淡出。 */
+.system-scrollbar {
+  scrollbar-width: none;
+}
+.system-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.system-scrollbar-overlay {
+  position: absolute;
+  z-index: 2;
+  top: calc(var(--system-scrollbar-area-top) + var(--android-p-list-item-3));
+  left: calc(var(--system-scrollbar-right-edge) - var(--android-size-8) - var(--android-g-list-item-1));
+  width: var(--android-g-list-item-1);
+  height: max(0px, calc(var(--system-scrollbar-area-height) - var(--android-p-list-item-3) * 2));
+  opacity: 0;
+  pointer-events: none;
+  touch-action: none;
+  transition: opacity var(--dp-motion-fast) var(--dp-ease-standard);
+}
+.system-scrollbar-overlay[data-scrollbar-active] {
+  opacity: 1;
+  pointer-events: auto;
+}
+.system-scrollbar-overlay > i {
+  right: 0;
+  width: 100%;
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .system-scrollbar-overlay { transition: none; }
+}
+
+.titlebar-demo-icon.titlebar-demo-voice-glyph { width: var(--android-size-26); height: var(--android-size-26); }
+
+.titlebar-demo-row.pad.has-search-tabs > .tabs-demo-text { margin-right: auto; }

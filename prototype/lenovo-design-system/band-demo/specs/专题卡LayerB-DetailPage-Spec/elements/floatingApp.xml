@@ -1,0 +1,97 @@
+<!--
+  浮层应用卡片 Spec
+  ─────────────────────────────────
+  位置：Shell容器内，position:absolute, bottom:84px (64px Bar + 20px gap)
+  出现：scrollTop > heroHeight + 20px
+  消失：bottomAppBtn.getBoundingClientRect().top < shellRect.bottom - 64
+-->
+<element id="floatingApp" name="浮层应用卡片" version="1.0">
+  <description>
+    跟随滚动的玻璃效果浮层卡片。
+    数据来源：TopicDetailContent.bottomApp
+    过渡动画：transform + opacity, 0.3s ease
+  </description>
+
+  <card css-class="floatingAppCard">
+    <prop name="position" value="absolute"/>
+    <prop name="bottom" value="84px"/>
+    <prop name="left" value="16px"/>
+    <prop name="right" value="16px"/>
+    <prop name="height" value="74px"/>
+    <prop name="padding" value="12px"/>
+    <prop name="border-radius" value="20px"/>
+    <prop name="background" value="rgba(255,255,255,0.8)"/>
+    <prop name="dark:background" value="rgba(34,36,51,0.8)"/>
+    <prop name="backdrop-filter" value="blur(25px)"/>
+    <prop name="box-shadow" value="0 4px 17px 0 rgba(0,0,0,0.25)"/>
+    <prop name="transition" value="transform 0.3s ease, opacity 0.3s ease"/>
+    <prop name="z-index" value="5"/>
+  </card>
+
+  <hiddenState css-class="floatingAppHidden">
+    <prop name="transform" value="translateY(120px)"/>
+    <prop name="opacity" value="0"/>
+    <prop name="pointer-events" value="none"/>
+  </hiddenState>
+
+  <content css-class="floatingAppContent">
+    <prop name="display" value="flex"/>
+    <prop name="align-items" value="center"/>
+    <prop name="justify-content" value="space-between"/>
+    <prop name="height" value="100%"/>
+  </content>
+
+  <left css-class="floatingAppLeft">
+    <prop name="display" value="flex"/>
+    <prop name="gap" value="12px"/>
+    <prop name="align-items" value="center"/>
+
+    <icon css-class="floatingAppIcon">
+      <prop name="width" value="50px"/>
+      <prop name="height" value="50px"/>
+      <prop name="border-radius" value="14px"/>
+      <prop name="border" value="1px solid rgba(0,0,0,0.05)"/>
+    </icon>
+
+    <info css-class="floatingAppInfo">
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+      <prop name="gap" value="4px"/>
+
+      <title css-class="floatingAppTitle">
+        <prop name="font-size" value="16px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="color" value="#191919" darkValue="#e0e0f0"/>
+      </title>
+
+      <subtitle css-class="floatingAppSubtitle">
+        <prop name="font-size" value="12px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="color" value="#666" darkValue="rgba(224,224,240,0.6)"/>
+        <prop name="opacity" value="0.8"/>
+      </subtitle>
+    </info>
+  </left>
+
+  <button css-class="floatingAppButton">
+    <prop name="width" value="60px"/>
+    <prop name="height" value="26px"/>
+    <prop name="border-radius" value="100px"/>
+    <prop name="background" value="#19cb81"/>
+    <prop name="font-size" value="12px"/>
+    <prop name="font-weight" value="600"/>
+    <prop name="color" value="#ffffff"/>
+  </button>
+
+  <!-- 显示/隐藏逻辑 -->
+  <visibilityLogic>
+    <condition name="show">
+      scrollArea.scrollTop > heroLayer.offsetHeight + 20
+      AND
+      bottomAppBtn.getBoundingClientRect().top >= shellRect.bottom - 64
+    </condition>
+    <condition name="hide">
+      bottomAppBtn.getBoundingClientRect().top < shellRect.bottom - 64
+    </condition>
+  </visibilityLogic>
+</element>

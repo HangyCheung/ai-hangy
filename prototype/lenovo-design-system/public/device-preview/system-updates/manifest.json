@@ -1,0 +1,74 @@
+[
+  {
+    "appId": "535886823",
+    "bundleId": "com.google.chrome.ios",
+    "name": "Google Chrome",
+    "iconUrl": "/device-preview/system-updates/535886823.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-chrome/id535886823?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/84/62/1d8462cc-1b5c-90ee-1c12-6570a213d0e5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "422689480",
+    "bundleId": "com.google.Gmail",
+    "name": "Gmail - Email by Google",
+    "iconUrl": "/device-preview/system-updates/422689480.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/a9/eb/83a9eb0a-ab2b-da1f-41a9-8357822787a8/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "585027354",
+    "bundleId": "com.google.Maps",
+    "name": "Google Maps",
+    "iconUrl": "/device-preview/system-updates/585027354.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-maps/id585027354?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/a7/0f/95a70f0b-2bf2-d364-43b0-5c808c66b8ed/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "507874739",
+    "bundleId": "com.google.Drive",
+    "name": "Google Drive",
+    "iconUrl": "/device-preview/system-updates/507874739.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-drive/id507874739?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/44/97/4c449717-ff3b-c65c-8491-2b1785675ad7/drive_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "962194608",
+    "bundleId": "com.google.photos",
+    "name": "Google Photos: Backup & Edit",
+    "iconUrl": "/device-preview/system-updates/962194608.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/fc/df/2afcdfe2-c3dc-04a0-949c-dbe0b69d15f4/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "909319292",
+    "bundleId": "com.google.calendar",
+    "name": "Google Calendar: Get Organized",
+    "iconUrl": "/device-preview/system-updates/909319292.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/d3/40/69d34020-b001-6856-bdde-cce3ebe93803/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "414706506",
+    "bundleId": "com.google.Translate",
+    "name": "Google Translate",
+    "iconUrl": "/device-preview/system-updates/414706506.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-translate/id414706506?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/80/ef/1480ef54-e994-2364-41c6-88710a26a351/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "appId": "1029207872",
+    "bundleId": "com.google.Keep",
+    "name": "Google Keep - Notes and lists",
+    "iconUrl": "/device-preview/system-updates/1029207872.png",
+    "updateGroup": "system",
+    "source": "https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872?uo=4",
+    "artworkSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/13/43/9a134315-288b-050b-3531-0de3c4e228be/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
+  }
+]

@@ -1,0 +1,352 @@
+{
+  "bg-base-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Page base background."
+  },
+  "bg-base-2": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Container background."
+  },
+  "bg-base-3": {
+    "$type": "color",
+    "$value": "{neutral-3}",
+    "$description": "Elevated or secondary container background."
+  },
+  "text-0": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Primary title/body text."
+  },
+  "text-1": {
+    "$type": "color",
+    "$value": "{neutral-7}",
+    "$description": "Secondary title/body text."
+  },
+  "text-2": {
+    "$type": "color",
+    "$value": "{neutral-6}",
+    "$description": "Auxiliary text."
+  },
+  "text-3": {
+    "$type": "color",
+    "$value": "{neutral-5}",
+    "$description": "Hint text."
+  },
+  "text-4": {
+    "$type": "color",
+    "$value": "{neutral-4}",
+    "$description": "Disabled text."
+  },
+  "line-1": {
+    "$type": "color",
+    "$value": "{neutral-3}",
+    "$description": "Weak separator."
+  },
+  "line-2": {
+    "$type": "color",
+    "$value": "{neutral-4}",
+    "$description": "Default separator."
+  },
+  "line-3": {
+    "$type": "color",
+    "$value": "{neutral-5}",
+    "$description": "Strong separator."
+  },
+  "fill-element-1": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Weak element fill."
+  },
+  "fill-element-2": {
+    "$type": "color",
+    "$value": "{neutral-3}",
+    "$description": "Default element fill."
+  },
+  "fill-element-3": {
+    "$type": "color",
+    "$value": "{neutral-4}",
+    "$description": "Strong element fill."
+  },
+  "fill-on-accent": {
+    "$type": "color",
+    "$value": "{brand-green-6}",
+    "$description": "Accent fill, install/update/success."
+  },
+  "fill-on-light-card": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Card fill on light."
+  },
+  "fill-on-light-element": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Element fill on light."
+  },
+  "on-light-on-accent": {
+    "$type": "color",
+    "$value": "{brand-green-6}",
+    "$description": "Action on light surface."
+  },
+  "on-light-contrast-bg-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "High contrast background level 1."
+  },
+  "on-light-contrast-bg-2": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "High contrast background level 2."
+  },
+  "on-light-contrast-text-1": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "High contrast text level 1."
+  },
+  "image-overlay-regular": {
+    "$type": "color",
+    "$value": "{graphite-8}",
+    "$description": "Regular image overlay."
+  },
+  "image-overlay-thin": {
+    "$type": "color",
+    "$value": "{graphite-7}",
+    "$description": "Thin image overlay."
+  },
+  "image-overlay-thick": {
+    "$type": "color",
+    "$value": "{graphite-8}",
+    "$description": "Thick image overlay."
+  },
+  "image-overlay-gradient": {
+    "$type": "color",
+    "$value": "{graphite-8}",
+    "$description": "Gradient image overlay."
+  },
+  "image-overlay-gradient-top": {
+    "$type": "color",
+    "$value": "{graphite-8}",
+    "$description": "Top gradient image overlay."
+  },
+  "gradient-immersive-s1": {
+    "$type": "color",
+    "$value": "{green-3}",
+    "$description": "Immersive soft green gradient stop 1."
+  },
+  "gradient-immersive-s2": {
+    "$type": "color",
+    "$value": "{green-5}",
+    "$description": "Immersive soft green gradient stop 2."
+  },
+  "gradient-immersive-s3": {
+    "$type": "color",
+    "$value": "{blue-3}",
+    "$description": "Immersive auxiliary blue gradient stop 3."
+  },
+  "accent-1-bg-light-large-area": {
+    "$type": "color",
+    "$value": "{green-1}",
+    "$description": "Large area accent background."
+  },
+  "accent-2-bg-light": {
+    "$type": "color",
+    "$value": "{green-2}",
+    "$description": "Light accent background."
+  },
+  "accent-3-bg-light-small-area": {
+    "$type": "color",
+    "$value": "{green-3}",
+    "$description": "Small area accent background."
+  },
+  "accent-4-bg-light": {
+    "$type": "color",
+    "$value": "{green-4}",
+    "$description": "Accent disabled/soft fill."
+  },
+  "accent-5-bg": {
+    "$type": "color",
+    "$value": "{green-5}",
+    "$description": "Accent variant."
+  },
+  "accent-6-bg": {
+    "$type": "color",
+    "$value": "{green-6}",
+    "$description": "Accent base/action."
+  },
+  "accent-7-fg": {
+    "$type": "color",
+    "$value": "{green-7}",
+    "$description": "Accent click/active text."
+  },
+  "on-accent-default": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Text/icon on accent."
+  },
+  "on-lightcolor": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Text/icon on light color."
+  },
+  "on-accent-text-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Primary text on accent."
+  },
+  "on-accent-text-2": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Secondary text on accent."
+  },
+  "on-accent-icon-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Primary icon on accent."
+  },
+  "on-accent-fill-element-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Fill element on accent."
+  },
+  "blue-thin": {
+    "$type": "color",
+    "$value": "{blue-3}",
+    "$description": "Thin blue blend color."
+  },
+  "blue-regular": {
+    "$type": "color",
+    "$value": "{blue-5}",
+    "$description": "Regular blue blend color."
+  },
+  "blue-thick": {
+    "$type": "color",
+    "$value": "{blue-7}",
+    "$description": "Thick blue blend color."
+  },
+  "red-thin": {
+    "$type": "color",
+    "$value": "{red-3}",
+    "$description": "Thin red blend color."
+  },
+  "red-regular": {
+    "$type": "color",
+    "$value": "{red-5}",
+    "$description": "Regular red blend color."
+  },
+  "red-thick": {
+    "$type": "color",
+    "$value": "{red-7}",
+    "$description": "Thick red blend color."
+  },
+  "green-thin": {
+    "$type": "color",
+    "$value": "{green-3}",
+    "$description": "Thin green blend color."
+  },
+  "green-regular": {
+    "$type": "color",
+    "$value": "{green-5}",
+    "$description": "Regular green blend color."
+  },
+  "green-thick": {
+    "$type": "color",
+    "$value": "{green-7}",
+    "$description": "Thick green blend color."
+  },
+  "yellow-regular": {
+    "$type": "color",
+    "$value": "{yellow-5}",
+    "$description": "Regular yellow blend color."
+  },
+  "gradient-red": {
+    "$type": "color",
+    "$value": "{gradient_red}",
+    "$description": "Gradient overview alias for red."
+  },
+  "gradient-orange": {
+    "$type": "color",
+    "$value": "{gradient_orange}",
+    "$description": "Gradient overview alias for orange."
+  },
+  "gradient-green": {
+    "$type": "color",
+    "$value": "{gradient_green}",
+    "$description": "Gradient overview alias for green."
+  },
+  "gradient-yellow": {
+    "$type": "color",
+    "$value": "{gradient_yellow}",
+    "$description": "Gradient overview alias for yellow."
+  },
+  "gradient-blue": {
+    "$type": "color",
+    "$value": "{gradient_blue}",
+    "$description": "Gradient overview alias for blue."
+  },
+  "gradient-teal": {
+    "$type": "color",
+    "$value": "{gradient_teal}",
+    "$description": "Gradient overview alias for teal."
+  },
+  "gradient-purple": {
+    "$type": "color",
+    "$value": "{gradient_purple}",
+    "$description": "Gradient overview alias for purple."
+  },
+  "gradient-vividred": {
+    "$type": "color",
+    "$value": "{gradient_vividred}",
+    "$description": "Gradient overview alias for vividred."
+  },
+  "gradient-graphite": {
+    "$type": "color",
+    "$value": "{gradient_graphite}",
+    "$description": "Gradient overview alias for graphite."
+  },
+  "ai-gradient-1-6": {
+    "$type": "color",
+    "$value": "{blue-6}",
+    "$description": "AI gradient color 1 base."
+  },
+  "ai-gradient-1-2": {
+    "$type": "color",
+    "$value": "{blue-2}",
+    "$description": "AI gradient color 1 soft."
+  },
+  "ai-gradient-1-1": {
+    "$type": "color",
+    "$value": "{blue-1}",
+    "$description": "AI gradient color 1 background."
+  },
+  "ai-gradient-2-6": {
+    "$type": "color",
+    "$value": "{red-6}",
+    "$description": "AI gradient color 2 base."
+  },
+  "ai-gradient-2-2": {
+    "$type": "color",
+    "$value": "{red-2}",
+    "$description": "AI gradient color 2 soft."
+  },
+  "ai-gradient-2-1": {
+    "$type": "color",
+    "$value": "{red-1}",
+    "$description": "AI gradient color 2 background."
+  },
+  "ai-gradient-radial-6": {
+    "$type": "color",
+    "$value": "{purple-6}",
+    "$description": "AI radial gradient base."
+  },
+  "ai-gradient-radial-2": {
+    "$type": "color",
+    "$value": "{purple-2}",
+    "$description": "AI radial gradient soft."
+  },
+  "ai-gradient-radial-1": {
+    "$type": "color",
+    "$value": "{purple-1}",
+    "$description": "AI radial gradient background."
+  }
+}

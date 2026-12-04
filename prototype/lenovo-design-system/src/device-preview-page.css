@@ -1,0 +1,210 @@
+/* 真机预览 · 入口页样式（单台虚拟设备）
+ *
+ * 只服务于站点里的「真机预览」页：工具栏 + 一台居中的虚拟设备。
+ * 颜色 / 间距 / 圆角 / 字重一律来自 design token；机身尺寸由页面层按 DEVICE_CHROME 的
+ * 设计值注入 --dpv-* 变量，CSS 里不出现字面尺寸。
+ */
+
+.dpv-page {
+  position: relative;
+  display: flex;
+  /* 机身宽度写死为 px，会让网格轨道按 max-content 撑开，
+     反过来把「可用宽度」量成机身自己的宽度，缩放就永远按高度算、横屏被裁掉。
+     这里两层都放开最小宽度，可用宽度才等于真正的容器宽度。 */
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--android-g-list-item-2);
+}
+
+/* ---- 工具栏：左尺寸、右深浅 ----
+   真机页面不需要标题，也不做整条的底板，只留两枚紧凑切换，把纵向空间全留给机身。
+   纵向内距只留一枚 g/list_item_1，字号走 subtitle 12，整体比组件页的控件小一档。 */
+.dpv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--android-g-list-item-2);
+  padding-block: var(--android-g-list-item-1);
+}
+.dpv-switch {
+  display: inline-flex;
+  gap: var(--android-g-list-item-1);
+  border-radius: var(--android-r-full);
+  background: var(--color-ui-basic-fill-element-2);
+  padding: var(--android-g-list-item-1);
+}
+.dpv-switch-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--android-g-list-item-1);
+  border: 0;
+  border-radius: var(--android-r-full);
+  background: transparent;
+  color: var(--color-ui-basic-text-2);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: var(--android-size-subtitle-12);
+  font-weight: var(--android-style-type-subtitle2-regular-font-weight);
+  line-height: var(--android-size-16);
+  padding: var(--android-g-list-item-1) var(--android-p-list-item-2);
+  transition:
+    background var(--dp-motion-base) var(--dp-ease-standard),
+    color var(--dp-motion-base) var(--dp-ease-standard);
+}
+.dpv-switch-item.is-active {
+  background: var(--color-ui-basic-bg-base-1);
+  box-shadow: var(--effect-shadow-floating);
+  color: var(--color-functional-green-6);
+}
+.dpv-switch-item svg {
+  width: var(--android-size-12);
+  height: var(--android-size-12);
+}
+
+/* ---- 本站暂缺组件提示（折叠，贴在舞台左下角，不占顶栏） ---- */
+.dpv-note {
+  position: absolute;
+  z-index: 2;
+  inset-block-end: var(--android-g-list-item-2);
+  inset-inline: 0;
+  color: var(--color-ui-basic-text-2);
+  font-size: var(--android-size-subtitle-10);
+}
+.dpv-note[open] {
+  border-radius: var(--android-r-l2);
+  background: var(--color-ui-basic-bg-base-1);
+  padding: var(--android-g-list-item-2) var(--android-p-list-item-2);
+}
+.dpv-note > summary {
+  display: inline-flex;
+  width: max-content;
+  align-items: center;
+  gap: var(--android-g-list-item-2);
+  border: 1px solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-full);
+  background: var(--color-ui-basic-bg-base-1);
+  cursor: pointer;
+  list-style: none;
+  padding: var(--android-g-list-item-1) var(--android-p-list-item-2);
+}
+.dpv-note > summary::-webkit-details-marker {
+  display: none;
+}
+.dpv-note > summary svg {
+  width: var(--android-size-12);
+  height: var(--android-size-12);
+}
+.dpv-note ul {
+  display: grid;
+  gap: var(--android-size-8);
+  margin: 0;
+  padding: var(--android-size-12) 0 0 var(--android-size-16);
+}
+.dpv-note em {
+  color: var(--color-functional-vividred-1, var(--color-ui-basic-text-1));
+  font-style: normal;
+  font-weight: var(--android-style-type-subtitle2-bold-font-weight);
+  margin-right: var(--android-size-8);
+}
+
+/* ---- 舞台：一台设备居中 ---- */
+.dpv-stage {
+  position: relative;
+  display: grid;
+  width: 100%;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  place-items: center;
+  align-content: center;
+  gap: var(--android-g-list-item-5, 16px);
+  /* 底部固定留给「我的」分支切换胶囊：32dp 胶囊 + dock 上下各 16dp
+     + 胶囊容器上下各 4dp = 72dp。这块始终预留，进入 / 离开「我的」时机身不跳动。 */
+  padding-block-end: calc(
+    var(--android-h-m2) + var(--android-size-16) * 2 + var(--android-g-list-item-1) * 2
+  );
+}
+
+/* 舞台底部居中的分支状态切换胶囊 */
+.dpv-branch-dock {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  /* 与顶部切换区一致的上下 16dp 留白。 */
+  padding-block: var(--android-size-16);
+  z-index: 10;
+}
+.dpv-branch-dock .tabs-demo-chips {
+  width: auto;
+  /* 与顶部尺寸 / 深浅切换一致：上下左右各 4dp。 */
+  padding: var(--android-g-list-item-1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dpv-branch-dock[data-detail-preview-dock] .tabs-demo-chips {
+  max-width: 100%;
+  justify-content: safe center;
+  overflow-x: auto;
+}
+.dpv-stage:is([data-result-media-dock], [data-gift-preview-dock]) {
+  padding-block-end: calc(
+    (var(--android-h-m2) + var(--android-g-list-item-1) * 2) * 2
+    + var(--android-size-16) * 2 + var(--android-size-8)
+  );
+}
+.dpv-branch-dock:is([data-result-media-dock], [data-gift-preview-dock]) {
+  flex-direction: column;
+  gap: var(--android-size-8);
+}
+.dpv-branch-dock[data-gift-preview-dock] > [role="group"] { max-width: 100%; }
+.dpv-search-result-dock .tabs-demo-chips {
+  max-width: 100%;
+  justify-content: safe center;
+  overflow-x: auto;
+}
+.dpv-device {
+  --dpv-dark-scrim: rgb(from var(--color-ui-advanced-scrim-dialog-alert) r g b / 70%);
+  position: relative;
+  display: grid;
+  width: var(--dpv-outer-width);
+  height: var(--dpv-outer-height);
+  border-radius: var(--dpv-radius);
+  background: var(--dpv-hardware);
+  box-shadow: var(--effect-shadow-floating);
+  place-items: center;
+}
+/* 机身硬件色：浅色模式取纯黑（on-lightcolor，需要反色处的固定纯黑 token），
+   深色模式取该主题下的深色阶，两种模式都像金属边框。 */
+.dpv-device[data-theme="light"] {
+  --dpv-hardware: var(--color-on-lightcolor);
+  --dp-hardware-cutout: var(--color-neutral-8);
+}
+.dpv-device[data-theme="dark"] {
+  --dpv-hardware: var(--color-graphite-2);
+  --dp-hardware-cutout: var(--color-graphite-1);
+}
+.dpv-viewport {
+  overflow: hidden;
+  border-radius: var(--dpv-screen-radius);
+  background: var(--color-ui-basic-bg-base-1);
+}
+.dpv-screen {
+  transform-origin: top left;
+}
+.dpv-hint {
+  display: flex;
+  align-items: center;
+  gap: var(--android-size-8);
+  color: var(--color-ui-basic-text-2);
+  font-size: var(--android-style-type-subtitle2-regular-font-size);
+  margin: 0;
+  padding: var(--android-size-16);
+}

@@ -1,0 +1,6 @@
+.empty-demo-copy { display: flex; width: 100%; flex-direction: column; gap: var(--android-g-list-item-2); text-align: center; }
+.empty-demo-copy strong { color: var(--color-ui-basic-text-2); font-size: var(--android-style-type-title3-bold-font-size); font-weight: var(--android-style-type-title3-bold-font-weight); }
+.empty-demo-copy span { color: var(--color-ui-basic-text-3); font-size: var(--android-style-type-subtitle3-regular-font-size); }
+.empty-demo-empty.is-illustration { gap: var(--android-g-list-item-4); }
+.empty-demo-art { display: block; width: var(--android-h-xl); height: var(--android-h-xl); object-fit: contain; }
+.empty-demo-empty.is-illustration .empty-demo-action { margin-top: var(--android-g-list-item-3); }

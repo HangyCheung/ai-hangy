@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <rect x="0" y="0" width="1200" height="760" fill="#FFFFFF"/>
+
+  <text x="56" y="44" fill="#182230" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="30" font-weight="700">价值 × 当前成熟度：管理层优先级气泡图</text>
+  <text x="56" y="76" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16">坐标越右价值越高，越上成熟度越高</text>
+  <text x="56" y="106" fill="#243244" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="700">气泡大小 = 影响范围</text>
+  <circle cx="242" cy="101" r="6" fill="none" stroke="#7B8794" stroke-width="2"/>
+  <circle cx="269" cy="101" r="10" fill="none" stroke="#7B8794" stroke-width="2"/>
+  <circle cx="306" cy="101" r="14" fill="none" stroke="#7B8794" stroke-width="2"/>
+  <text x="328" y="106" fill="#6B7788" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">小 → 大</text>
+
+  <text x="570" y="76" fill="#243244" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="700">颜色 = 工作流</text>
+  <circle cx="685" cy="71" r="7" fill="#E35D4F"/>
+  <text x="698" y="76" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">内容叙事</text>
+  <circle cx="790" cy="71" r="7" fill="#2FA06F"/>
+  <text x="803" y="76" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">视觉系统</text>
+  <circle cx="910" cy="71" r="7" fill="#367DD9"/>
+  <text x="923" y="76" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">可信决策</text>
+  <circle cx="1029" cy="71" r="7" fill="#8754B3"/>
+  <text x="1042" y="76" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">状态工作台</text>
+  <circle cx="685" cy="101" r="7" fill="#E69A30"/>
+  <text x="698" y="106" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">游戏场景</text>
+  <circle cx="790" cy="101" r="7" fill="#3E9A9D"/>
+  <text x="803" y="106" fill="#526071" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">Pad 跨端</text>
+
+  <!-- Quadrant fields -->
+  <rect x="150" y="140" width="450" height="270" fill="#F2F8F4"/>
+  <rect x="600" y="140" width="450" height="270" fill="#F0F6FC"/>
+  <rect x="150" y="410" width="450" height="260" fill="#F6F7F9"/>
+  <rect x="600" y="410" width="450" height="260" fill="#FFF1E8"/>
+
+  <!-- Scale grid -->
+  <line x1="150" y1="140" x2="150" y2="670" stroke="#CBD2DA" stroke-width="1.5"/>
+  <line x1="375" y1="140" x2="375" y2="670" stroke="#DDE2E8" stroke-width="1"/>
+  <line x1="600" y1="140" x2="600" y2="670" stroke="#748094" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <line x1="825" y1="140" x2="825" y2="670" stroke="#DDE2E8" stroke-width="1"/>
+  <line x1="1050" y1="140" x2="1050" y2="670" stroke="#CBD2DA" stroke-width="1.5"/>
+  <line x1="150" y1="670" x2="1050" y2="670" stroke="#CBD2DA" stroke-width="1.5"/>
+  <line x1="150" y1="540" x2="1050" y2="540" stroke="#DDE2E8" stroke-width="1"/>
+  <line x1="150" y1="410" x2="1050" y2="410" stroke="#748094" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <line x1="150" y1="275" x2="1050" y2="275" stroke="#DDE2E8" stroke-width="1"/>
+  <line x1="150" y1="140" x2="1050" y2="140" stroke="#CBD2DA" stroke-width="1.5"/>
+
+  <!-- Quadrant labels -->
+  <text x="174" y="178" fill="#32735A" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="700">稳定维护</text>
+  <text x="174" y="204" fill="#628171" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">低价值 / 高成熟</text>
+  <text x="624" y="178" fill="#2D6193" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="700">持续增强</text>
+  <text x="624" y="204" fill="#607C99" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">高价值 / 高成熟</text>
+  <text x="174" y="448" fill="#5E6875" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="700">后续储备</text>
+  <text x="174" y="474" fill="#7A838E" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">低价值 / 低成熟</text>
+  <rect x="624" y="430" width="126" height="35" rx="5" fill="#FBE1D2" stroke="#E76E47" stroke-width="1.5"/>
+  <text x="687" y="454" text-anchor="middle" fill="#B64028" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="20" font-weight="700">P0 突破区</text>
+  <text x="624" y="486" fill="#A45A42" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">高价值 / 低成熟</text>
+
+  <!-- Boundary items: exact centers at the supplied x/y values -->
+  <circle cx="713" cy="410" r="25" fill="#E69A30" fill-opacity="0.78" stroke="#B66F12" stroke-width="3"/>
+  <circle cx="960" cy="410" r="31" fill="#367DD9" fill-opacity="0.78" stroke="#1F5DAA" stroke-width="3"/>
+
+  <!-- P0 and cross-device bubbles -->
+  <circle cx="780" cy="540" r="25" fill="#3E9A9D" fill-opacity="0.80" stroke="#267376" stroke-width="3"/>
+  <circle cx="1050" cy="475" r="40" fill="#E35D4F" fill-opacity="0.72" stroke="#B83C31" stroke-width="3"/>
+  <circle cx="1005" cy="475" r="40" fill="#2FA06F" fill-opacity="0.72" stroke="#1B7750" stroke-width="3"/>
+  <circle cx="983" cy="475" r="35" fill="#8754B3" fill-opacity="0.76" stroke="#66358E" stroke-width="3"/>
+
+  <!-- Label leaders -->
+  <polyline points="700,389 700,356 682,356" fill="none" stroke="#A86919" stroke-width="1.8"/>
+  <text x="676" y="341" text-anchor="middle" fill="#69420F" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">游戏频道场景化</text>
+  <text x="676" y="362" text-anchor="middle" fill="#7B6750" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="13">3.5 / 3.0 · 影响 3.0</text>
+
+  <polyline points="950,380 950,338 930,338" fill="none" stroke="#285FA1" stroke-width="1.8"/>
+  <text x="918" y="319" text-anchor="middle" fill="#1E4F8D" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">详情可信决策</text>
+  <text x="918" y="340" text-anchor="middle" fill="#657184" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="13">4.6 / 3.0 · 影响 4.0</text>
+
+  <polyline points="758,555 704,596 684,596" fill="none" stroke="#2D777A" stroke-width="1.8"/>
+  <text x="610" y="588" fill="#245F62" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">Pad 跨端适配</text>
+  <text x="610" y="610" fill="#657184" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="13">3.8 / 2.0 · 影响 3.0</text>
+
+  <polyline points="948,475 900,475 900,500" fill="none" stroke="#704092" stroke-width="1.8"/>
+  <text x="888" y="500" text-anchor="end" fill="#5D2D80" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">我的 / 管理状态工作台</text>
+  <text x="888" y="521" text-anchor="end" fill="#725F7F" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="13">4.7 / 2.5 · 影响 4.5</text>
+
+  <polyline points="978,505 942,548 923,548" fill="none" stroke="#237852" stroke-width="1.8"/>
+  <text x="815" y="551" fill="#17623F" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">联想视觉系统</text>
+  <text x="815" y="572" fill="#60756B" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="13">4.8 / 2.5 · 影响 5.0</text>
+
+  <polyline points="1062,514 1062,621 1039,621" fill="none" stroke="#B7463A" stroke-width="1.8"/>
+  <text x="1027" y="618" text-anchor="end" fill="#9C3027" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">内容层级与叙事</text>
+  <text x="1027" y="639" text-anchor="end" fill="#7F625F" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="13">5.0 / 2.5 · 影响 5.0</text>
+
+  <!-- Axis ticks -->
+  <text x="150" y="702" text-anchor="middle" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">1</text>
+  <text x="375" y="702" text-anchor="middle" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">2</text>
+  <text x="600" y="702" text-anchor="middle" fill="#243244" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="700">3</text>
+  <text x="825" y="702" text-anchor="middle" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">4</text>
+  <text x="1050" y="702" text-anchor="middle" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">5</text>
+  <text x="126" y="675" text-anchor="end" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">1</text>
+  <text x="126" y="545" text-anchor="end" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">2</text>
+  <text x="126" y="415" text-anchor="end" fill="#243244" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="700">3</text>
+  <text x="126" y="280" text-anchor="end" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">4</text>
+  <text x="126" y="145" text-anchor="end" fill="#5D6977" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">5</text>
+
+  <!-- Axis names and direction arrows -->
+  <line x1="450" y1="731" x2="750" y2="731" stroke="#38485B" stroke-width="2"/>
+  <polygon points="750,731 739,725 739,737" fill="#38485B"/>
+  <text x="600" y="752" text-anchor="middle" fill="#263548" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">用户与业务价值（1 → 5，向右高）</text>
+  <line x1="72" y1="526" x2="72" y2="286" stroke="#38485B" stroke-width="2"/>
+  <polygon points="72,286 66,297 78,297" fill="#38485B"/>
+  <text x="46" y="406" text-anchor="middle" transform="rotate(-90 46 406)" fill="#263548" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="700">当前视觉成熟度（1 → 5，向上高）</text>
+</svg>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>精选频道 · 加载占位样式</title>
+  <link rel="stylesheet" href="/generated/tokens.css" />
+  <style>
+    body { margin: 0; background: var(--color-ui-basic-bg-base-2); color: var(--color-ui-basic-text-1); font-family: var(--font-system); }
+    .page { max-width: 1520px; margin: 0 auto; padding: 28px 24px 40px; }
+    .page h1 { margin: 0 0 8px; font-size: 24px; }
+    .page > p { margin: 0 0 26px; color: var(--color-ui-basic-text-2); font-size: 13px; line-height: 1.7; }
+    .style-block { margin: 0 0 26px; padding: 16px; border: 1px solid var(--color-ui-basic-line-1); border-radius: var(--android-r-m3); background: var(--color-ui-basic-bg-base-1); }
+    .style-block h2 { margin: 0 0 4px; font-size: 16px; }
+    .style-block > p { margin: 0 0 14px; color: var(--color-ui-basic-text-2); font-size: 12px; line-height: 1.6; }
+    .cards { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 22px; }
+    .cell { display: grid; gap: 8px; }
+    .cell > span { color: var(--color-ui-basic-text-2); font-size: 12px; }
+    .lp-card { position: relative; overflow: hidden; box-sizing: border-box; border: 1px solid var(--color-ui-basic-line-1); border-radius: var(--android-r-l1); background: var(--color-ui-basic-bg-base-1); }
+    .lp-block, .lp-line { display: block; background: var(--lp-fill); }
+    .lp-line { height: 8px; border-radius: 999px; }
+    .w70 { width: 70%; }
+    .w45 { width: 45%; }
+    .w80 { width: 80%; }
+    .w55 { width: 55%; }
+    .lp-content { width: 328px; height: 246px; }
+    .lp-media { height: 166px; }
+    .lp-row { display: flex; height: 80px; align-items: center; gap: 12px; padding: 0 12px; }
+    .lp-icon { width: 50px; height: 50px; flex: 0 0 50px; border-radius: 14px; }
+    .lp-copy { display: grid; flex: 1; gap: 8px; min-width: 0; }
+    .lp-btn { width: 66px; height: 32px; flex: 0 0 66px; border-radius: 999px; }
+    .lp-grid { width: 160px; height: 160px; }
+    .lp-grid-title { position: absolute; top: 30px; left: 50%; width: 80px; height: 20px; transform: translateX(-50%); border-radius: 6px; }
+    .lp-grid-art { position: absolute; right: 20px; bottom: 0; left: 20px; height: 80px; border-radius: 10px 10px 0 0; }
+    .lp-shelf { width: 82px; height: 139px; padding: 12px 8px; }
+    .lp-shelf .lp-icon { width: 56px; height: 56px; flex-basis: 56px; margin: 0 auto 8px; border-radius: 16px; }
+    .lp-shelf .lp-line { margin: 0 auto 6px; }
+    .lp-shelf .lp-btn { width: 54px; height: 26px; margin: 8px auto 0; }
+    .lp-three { width: 336px; height: 243px; }
+    .lp-three .lp-header { height: 40px; margin: 0 12px; }
+    .lp-three .lp-third-row { display: flex; height: 50px; align-items: center; gap: 10px; padding: 0 12px; }
+    .lp-three .lp-icon { width: 50px; height: 50px; flex-basis: 50px; border-radius: 12px; }
+    .lp-three .lp-btn { width: 54px; height: 26px; flex-basis: 54px; }
+    .lp-rank { width: 315px; height: 246px; }
+    .lp-rank .lp-header { height: 40px; margin: 0 12px; }
+    .lp-rank .lp-rank-row { display: flex; height: 50px; align-items: center; gap: 10px; padding: 0 12px; }
+    .lp-rank .lp-icon { width: 50px; height: 50px; flex-basis: 50px; border-radius: 12px; }
+    .lp-rank .lp-btn { width: 54px; height: 26px; flex-basis: 54px; }
+    .style-flat { --lp-fill: var(--color-ui-basic-fill-element-1); }
+    .style-skeleton { --lp-fill: var(--color-ui-basic-fill-element-3); }
+    .style-skeleton .lp-line { background: var(--color-ui-basic-fill-element-3); }
+    .style-shimmer { --lp-fill: var(--color-ui-basic-fill-element-2); }
+    .style-shimmer .lp-block,
+    .style-shimmer .lp-line {
+      background: linear-gradient(90deg, var(--color-ui-basic-fill-element-2) 25%, var(--color-ui-basic-fill-element-3) 37%, var(--color-ui-basic-fill-element-2) 63%);
+      background-size: 400% 100%;
+      animation: lp-shimmer 1.4s ease infinite;
+    }
+    @keyframes lp-shimmer { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>精选频道 · 加载占位样式</h1>
+    <p>三种方案，覆盖内容卡片、田字格、横向应用架、3 行组、排行卡。尺寸为 Phone 360；颜色全部来自 fill/element-1 / 2 / 3。</p>
+    <div id="styles"></div>
+  </main>
+  <script>
+    const content = '<div class="cell"><span>内容卡片</span><div class="lp-card lp-content"><div class="lp-block lp-media"></div><div class="lp-row"><div class="lp-block lp-icon"></div><div class="lp-copy"><i class="lp-line w70"></i><i class="lp-line w45"></i></div><div class="lp-block lp-btn"></div></div></div></div>';
+    const grid = '<div class="cell"><span>田字格</span><div class="lp-card lp-grid"><div class="lp-block lp-grid-title"></div><div class="lp-block lp-grid-art"></div></div></div>';
+    const shelf = '<div class="cell"><span>横向应用架</span><div class="lp-card lp-shelf"><div class="lp-block lp-icon"></div><i class="lp-line w80"></i><i class="lp-line w55"></i><div class="lp-block lp-btn"></div></div></div>';
+    const threeRow = '<div class="cell"><span>3 行组</span><div class="lp-card lp-three"><div class="lp-block lp-header"></div>' + Array.from({length:3}, () => '<div class="lp-third-row"><div class="lp-block lp-icon"></div><div class="lp-copy"><i class="lp-line w70"></i><i class="lp-line w45"></i></div><div class="lp-block lp-btn"></div></div>').join('') + '</div></div>';
+    const rank = '<div class="cell"><span>排行卡</span><div class="lp-card lp-rank"><div class="lp-block lp-header"></div>' + Array.from({length:3}, () => '<div class="lp-rank-row"><div class="lp-block lp-icon"></div><div class="lp-copy"><i class="lp-line w70"></i><i class="lp-line w45"></i></div><div class="lp-block lp-btn"></div></div>').join('') + '</div></div>';
+    const styles = [
+      ['style-flat', '方案 A · 纯色占位（现状）', '卡片和图片区直接使用 fill/element-1，不画骨架；最轻量。'],
+      ['style-skeleton', '方案 B · 灰阶骨架', '图片区/图标/文本行/按钮用 fill/element-3 搭出骨架，加载完成前先给出结构。'],
+      ['style-shimmer', '方案 C · 微光骨架', '在方案 B 的骨架上加 1.4s 微光扫过，提示正在加载。'],
+    ];
+    document.getElementById('styles').innerHTML = styles.map(([cls, title, desc]) =>
+      '<section class="style-block ' + cls + '"><h2>' + title + '</h2><p>' + desc + '</p><div class="cards">' + content + grid + shelf + threeRow + rank + '</div></section>'
+    ).join('');
+  </script>
+</body>
+</html>

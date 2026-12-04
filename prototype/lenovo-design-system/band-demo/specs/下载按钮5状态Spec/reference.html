@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>下载按钮 5 状态 — 高精度还原</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f5f5f5; padding: 40px 20px; min-height: 100vh;
+  }
+  h1 { font-size: 20px; margin-bottom: 8px; }
+  .sub { color: #999; font-size: 13px; margin-bottom: 24px; }
+  .theme-bar { position: fixed; top: 16px; right: 20px; z-index: 999; display: flex; gap: 8px; }
+  .theme-btn { padding: 6px 14px; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; font-size: 12px; background: #fff; }
+  .theme-btn.active { background: #333; color: #fff; border-color: #333; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 24px; margin: 24px 0; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; text-align: center; }
+  .card-title { font-size: 13px; color: #888; margin-bottom: 16px; font-weight: 600; }
+
+  .demo-box { background: #fff; border-radius: 12px; padding: 24px; margin: 24px 0; }
+  .demo-title { font-size: 14px; font-weight: 600; margin-bottom: 16px; color: #333; }
+
+  /* ── 按钮基础 ── */
+  .dlBtn {
+    display: flex; align-items: center; justify-content: center;
+    width: 60px; height: 26px; border: none; border-radius: 16px;
+    font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap;
+    flex-shrink: 0; position: relative; overflow: hidden; box-sizing: border-box;
+    font-family: inherit; outline: none;
+  }
+  .dlLabel { position: relative; z-index: 2; }
+
+  /* 默认 */
+  .dlDefault { background: rgba(168,224,200,0.3); color: #00bc53; }
+
+  /* 安装中 */
+  .dlInstalling { background: rgba(0,188,83,0.7); color: #ffffff; }
+
+  /* 下载中 */
+  .dlDownloading { background: rgba(168,224,200,0.3); color: #0a8e41; }
+  .dlDownloading::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0; z-index: 1;
+    width: var(--dl-progress, 0%); background: rgba(0,188,83,0.7);
+    border-radius: 16px 0 0 16px; transition: width 0.3s ease;
+  }
+
+  /* 暂停 */
+  .dlPaused { background: rgba(168,224,200,0.3); color: #0a8e41; }
+  .dlPaused::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0; z-index: 1;
+    width: var(--dl-progress, 0%); background: rgba(0,188,83,0.7);
+    border-radius: 16px 0 0 16px;
+  }
+
+  /* 完成 */
+  .dlDone { background: rgba(168,224,200,0.3); color: #00bc53; border-radius: 32px; }
+
+  /* ── 深色 ── */
+  [data-theme='dark'] body { background: #111; }
+  [data-theme='dark'] .card { background: #1e1e2e; }
+  [data-theme='dark'] .card-title { color: rgba(224,224,240,0.6); }
+  [data-theme='dark'] .demo-box { background: #1e1e2e; }
+  [data-theme='dark'] .demo-title { color: #e0e0f0; }
+  [data-theme='dark'] h1 { color: #e0e0f0; }
+  [data-theme='dark'] .dlDownloading { color: #ffffff; }
+  [data-theme='dark'] .dlPaused { color: #ffffff; }
+  [data-theme='dark'] .theme-btn { background: #333; color: #ccc; border-color: #555; }
+  [data-theme='dark'] .theme-btn.active { background: #fff; color: #333; border-color: #fff; }
+
+  .note { font-size: 12px; color: #aaa; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+
+<div class="theme-bar">
+  <button class="theme-btn" onclick="setTheme('')">☀ 浅色</button>
+  <button class="theme-btn" onclick="setTheme('dark')">🌙 深色</button>
+</div>
+
+<h1>下载按钮 5 状态</h1>
+<p class="sub">60×26px · CSS var(--dl-progress) 控制进度 · 文字 span 层在进度条上方</p>
+
+<!-- 5 个静态状态卡片 -->
+<div class="grid">
+  <div class="card">
+    <div class="card-title">默认 · idle</div>
+    <button class="dlBtn dlDefault"><span class="dlLabel">安装</span></button>
+  </div>
+  <div class="card">
+    <div class="card-title">下载中 · downloading</div>
+    <button class="dlBtn dlDownloading" style="--dl-progress:65%"><span class="dlLabel">65%</span></button>
+  </div>
+  <div class="card">
+    <div class="card-title">暂停 · paused</div>
+    <button class="dlBtn dlPaused" style="--dl-progress:42%"><span class="dlLabel">继续</span></button>
+  </div>
+  <div class="card">
+    <div class="card-title">安装中 · installing</div>
+    <button class="dlBtn dlInstalling"><span class="dlLabel">安装中</span></button>
+  </div>
+  <div class="card">
+    <div class="card-title">完成 · done</div>
+    <button class="dlBtn dlDone"><span class="dlLabel">打开</span></button>
+  </div>
+</div>
+
+<!-- 交互演示 -->
+<div class="demo-box">
+  <div class="demo-title">🔄 交互演示（点击按钮体验完整流程）</div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <button class="dlBtn dlDefault" id="demoBtn" onclick="handleDemo()"><span class="dlLabel">安装</span></button>
+    <span id="demoState" style="font-size:12px;color:#888">点击开始</span>
+  </div>
+</div>
+
+<p class="note">
+  <b>CSS 变量：</b> <code>--dl-progress</code> (0%~100%) 控制下载和暂停态的进度条宽度<br>
+  <b>文字层级：</b> <code>span.dlLabel</code> position:relative z-index:2 &gt; <code>::before</code> z-index:1<br>
+  <b>状态流转：</b> 安装 → 下载中 ⇄ 暂停 → 安装中(自动) → 打开 → 安装<br>
+  <b>深浅模式：</b> 深色下下载中/暂停文字改为 <code>#ffffff</code>
+</p>
+
+<script>
+function setTheme(t) {
+  document.documentElement.dataset.theme = t;
+  document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', (t === 'dark' && b.textContent.includes('深')) || (t !== 'dark' && b.textContent.includes('浅'))));
+}
+
+var demoState = 'idle';
+var demoProgress = 0;
+var demoTimer = null;
+var demoBtn = document.getElementById('demoBtn');
+
+function handleDemo() {
+  var s = document.getElementById('demoState');
+  if (demoState === 'idle') {
+    demoState = 'downloading'; demoProgress = 0;
+    updateDemoBtn();
+    s.textContent = '下载中...点击暂停';
+    demoTimer = setInterval(function() {
+      demoProgress = Math.min(100, demoProgress + Math.floor(Math.random() * 12) + 4);
+      updateDemoBtn();
+      if (demoProgress >= 100) {
+        clearInterval(demoTimer); demoTimer = null;
+        demoState = 'installing';
+        updateDemoBtn();
+        s.textContent = '安装中...';
+        setTimeout(function() {
+          demoState = 'done';
+          updateDemoBtn();
+          s.textContent = '安装完成！点击重新开始';
+        }, 1200);
+      }
+    }, 300);
+  } else if (demoState === 'downloading') {
+    clearInterval(demoTimer); demoTimer = null;
+    demoState = 'paused';
+    updateDemoBtn();
+    s.textContent = '已暂停 · 点击继续';
+  } else if (demoState === 'paused') {
+    demoState = 'downloading';
+    s.textContent = '继续下载中...点击暂停';
+    demoTimer = setInterval(function() {
+      demoProgress = Math.min(100, demoProgress + Math.floor(Math.random() * 12) + 4);
+      updateDemoBtn();
+      if (demoProgress >= 100) {
+        clearInterval(demoTimer); demoTimer = null;
+        demoState = 'installing';
+        updateDemoBtn();
+        s.textContent = '安装中...';
+        setTimeout(function() {
+          demoState = 'done';
+          updateDemoBtn();
+          s.textContent = '安装完成！点击重新开始';
+        }, 1200);
+      }
+    }, 300);
+  } else if (demoState === 'done') {
+    demoState = 'idle'; demoProgress = 0;
+    updateDemoBtn();
+    s.textContent = '点击开始';
+  }
+}
+
+function updateDemoBtn() {
+  demoBtn.className = 'dlBtn';
+  demoBtn.style.cssText = '';
+  var label = demoBtn.querySelector('.dlLabel');
+  if (demoState === 'idle') { demoBtn.classList.add('dlDefault'); label.textContent = '安装'; }
+  else if (demoState === 'downloading') { demoBtn.classList.add('dlDownloading'); demoBtn.style.setProperty('--dl-progress', demoProgress + '%'); label.textContent = demoProgress + '%'; }
+  else if (demoState === 'paused') { demoBtn.classList.add('dlPaused'); demoBtn.style.setProperty('--dl-progress', demoProgress + '%'); label.textContent = '继续'; }
+  else if (demoState === 'installing') { demoBtn.classList.add('dlInstalling'); label.textContent = '安装中'; }
+  else if (demoState === 'done') { demoBtn.classList.add('dlDone'); label.textContent = '打开'; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="font_hyqihei">HYQiHei</string>
+    <string name="font_d_din_exp">D-DIN Exp</string>
+    <string name="weight_bold">70S</string>
+    <string name="weight_regular">60S</string>
+
+    <dimen name="lineheight_50">50sp</dimen>
+    <dimen name="lineheight_22">22sp</dimen>
+    <dimen name="size_display_40">40sp</dimen>
+    <dimen name="size_display_32">32sp</dimen>
+    <dimen name="size_title_24">24sp</dimen>
+    <dimen name="size_title_20">20sp</dimen>
+    <dimen name="size_title_18">18sp</dimen>
+    <dimen name="size_title_16">16sp</dimen>
+    <dimen name="size_subtitle_14">14sp</dimen>
+    <dimen name="size_subtitle_12">12sp</dimen>
+    <dimen name="size_subtitle_10">10sp</dimen>
+    <dimen name="size_button_16">16sp</dimen>
+    <dimen name="size_button_14">14sp</dimen>
+    <dimen name="size_button_12">12sp</dimen>
+    <dimen name="size_body_16">16sp</dimen>
+    <dimen name="size_body_14">14sp</dimen>
+
+    <dimen name="fixed_ranking_card_title">16dp</dimen>
+    <dimen name="fixed_ranking_card_name">16dp</dimen>
+    <dimen name="fixed_ranking_card_description">12dp</dimen>
+    <dimen name="fixed_ranking_card_action">12dp</dimen>
+</resources>

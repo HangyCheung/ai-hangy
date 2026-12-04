@@ -1,0 +1,339 @@
+{
+  "schema": "https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma",
+  "name": "Lenovo App Store Variables / Pad",
+  "description": "Pad mode variables for Lenovo Android App Store. Radius and spacing values follow the provided OC System reference screenshots. Variable names are aligned 1:1 with the Phone file.",
+  "mode": "Pad",
+  "unit": "dp",
+  "collections": [
+    {
+      "name": "Lenovo / Sizing Radius",
+      "type": "NUMBER",
+      "variables": {
+        "radius/r-s1": {
+          "value": 4,
+          "description": "Tiny tag, badge, status mark, compact chip."
+        },
+        "radius/r-s2": {
+          "value": 5,
+          "description": "Small icon background and compact state container."
+        },
+        "radius/r-s3": {
+          "value": 6,
+          "description": "Small control background and dense inner module."
+        },
+        "radius/r-m1": {
+          "value": 8,
+          "description": "Compact list item, pressed state inside list."
+        },
+        "radius/r-m2": {
+          "value": 10,
+          "description": "Menu list item, side navigation selected state."
+        },
+        "radius/r-m1-rect": {
+          "value": 8,
+          "description": "Rectangular compact card or row feedback."
+        },
+        "radius/r-m2-rect": {
+          "value": 10,
+          "description": "Rectangular menu item and compact selected block."
+        },
+        "radius/r-l1-rect": {
+          "value": 12,
+          "description": "Rectangular list card, card inner pressed state."
+        },
+        "radius/r-l2-rect": {
+          "value": 14,
+          "description": "Rectangular settings row or medium inner container."
+        },
+        "radius/r-l3-rect": {
+          "value": 16,
+          "description": "Rectangular content card and regular module."
+        },
+        "radius/r-l1": {
+          "value": 12,
+          "description": "Medium row container and content feedback."
+        },
+        "radius/r-l2": {
+          "value": 14,
+          "description": "Medium card and settings item."
+        },
+        "radius/r-l3": {
+          "value": 16,
+          "description": "Regular card, menu container, common content block."
+        },
+        "radius/r-xl1-menu": {
+          "value": 16,
+          "description": "Menu, popover, account menu, filter panel."
+        },
+        "radius/r-xl2-sheet": {
+          "value": 20,
+          "description": "Sheet, large floating panel, emphasized card."
+        },
+        "radius/r-xl3": {
+          "value": 24,
+          "description": "Page hero block, main visual container, dialog."
+        },
+        "radius/full": {
+          "value": 999,
+          "description": "Search, primary CTA, install/update button, filter pill."
+        },
+        "radius/r-list-item-menu": {
+          "value": 10,
+          "description": "Menu row and its pressed/hover background."
+        },
+        "radius/r-list-item-sidenav": {
+          "value": 10,
+          "description": "Side navigation item selected background."
+        },
+        "radius/r-list-item-settings": {
+          "value": 14,
+          "description": "Settings and management list row."
+        }
+      }
+    },
+    {
+      "name": "Lenovo / Height",
+      "type": "NUMBER",
+      "variables": {
+        "height/h-m1": {
+          "value": 32,
+          "description": "Small control height."
+        },
+        "height/h-m2": {
+          "value": 40,
+          "description": "Medium control height."
+        },
+        "height/h-title-bar-modal": {
+          "value": 56,
+          "description": "Modal title bar height."
+        },
+        "height/h-title-bar-window": {
+          "value": 56,
+          "description": "Window or page title bar height."
+        }
+      }
+    },
+    {
+      "name": "Lenovo / Spacing",
+      "type": "NUMBER",
+      "variables": {
+        "spacing/p-button-m1": {
+          "value": 8,
+          "description": "Small button padding."
+        },
+        "spacing/p-button-m2": {
+          "value": 12,
+          "description": "Medium button padding."
+        },
+        "spacing/p-button-icon-m1": {
+          "value": 6,
+          "description": "Small icon button padding."
+        },
+        "spacing/p-button-icon-m2": {
+          "value": 10,
+          "description": "Medium icon button padding."
+        },
+        "spacing/p-button-icon-trans-m1": {
+          "value": 6,
+          "description": "Small transparent icon button padding."
+        },
+        "spacing/p-button-icon-trans-m2": {
+          "value": 10,
+          "description": "Medium transparent icon button padding."
+        },
+        "spacing/pv-button-icon-uds-s": {
+          "value": 2,
+          "description": "Vertical padding for small UDS icon button."
+        },
+        "spacing/pv-button-icon-uds": {
+          "value": 2,
+          "description": "Vertical padding for UDS icon button."
+        },
+        "spacing/p-form-item-label": {
+          "value": 0,
+          "description": "Form item label spacing."
+        },
+        "spacing/p-list-item-1": {
+          "value": 12,
+          "description": "Compact list item padding."
+        },
+        "spacing/g-list-item-1": {
+          "value": 8,
+          "description": "Compact list item internal gap."
+        },
+        "spacing/p-list-item-2": {
+          "value": 12,
+          "description": "Default list item padding."
+        },
+        "spacing/g-list-item-2": {
+          "value": 8,
+          "description": "Default list item internal gap."
+        },
+        "spacing/p-list-item-3": {
+          "value": 16,
+          "description": "Large list item padding."
+        },
+        "spacing/g-list-item-3": {
+          "value": 12,
+          "description": "Large list item internal gap."
+        },
+        "spacing/p-container-tiny-1": {
+          "value": 4,
+          "description": "Tiny inner module padding."
+        },
+        "spacing/p-container-tiny-2": {
+          "value": 6,
+          "description": "Tiny interactive module padding."
+        },
+        "spacing/p-container-1": {
+          "value": 12,
+          "description": "Compact container padding."
+        },
+        "spacing/p-container-2": {
+          "value": 16,
+          "description": "Default card/container padding."
+        },
+        "spacing/p-container-3": {
+          "value": 20,
+          "description": "Emphasized content block padding."
+        },
+        "spacing/p-container-large-1": {
+          "value": 24,
+          "description": "Main content block padding."
+        },
+        "spacing/p-container-large-2": {
+          "value": 32,
+          "description": "Hero or gallery module padding."
+        },
+        "spacing/p-page-top": {
+          "value": 8,
+          "description": "Top page inset under system bar."
+        },
+        "spacing/p-title-bar-default": {
+          "value": 12,
+          "description": "Default title bar padding."
+        },
+        "spacing/p-sheet": {
+          "value": 16,
+          "description": "Sheet inner padding."
+        },
+        "spacing/p-dialog": {
+          "value": 16,
+          "description": "Dialog inner padding."
+        },
+        "spacing/gh-button-m1": {
+          "value": 8,
+          "description": "Horizontal gap for small button content."
+        },
+        "spacing/gh-button-m2": {
+          "value": 8,
+          "description": "Horizontal gap for medium button content."
+        },
+        "spacing/gh-button-l1": {
+          "value": 12,
+          "description": "Horizontal gap for large button content."
+        },
+        "spacing/gv-button-l1": {
+          "value": 12,
+          "description": "Vertical gap for large button content."
+        },
+        "spacing/gv-list-item-menu": {
+          "value": 0,
+          "description": "Vertical gap for menu list items."
+        },
+        "spacing/gv-list-item-card": {
+          "value": 4,
+          "description": "Vertical gap for card list items."
+        },
+        "spacing/gv-list-item-settings": {
+          "value": 4,
+          "description": "Vertical gap for settings list items."
+        },
+        "spacing/gv-section-1-s": {
+          "value": 12,
+          "description": "Small section vertical gap."
+        },
+        "spacing/gv-section-2-m": {
+          "value": 20,
+          "description": "Medium section vertical gap."
+        },
+        "spacing/gv-section-3-l": {
+          "value": 32,
+          "description": "Large section vertical gap."
+        },
+        "spacing/gv-section-4-xl": {
+          "value": 40,
+          "description": "Extra large section vertical gap."
+        }
+      }
+    },
+    {
+      "name": "Lenovo / Color",
+      "type": "COLOR",
+      "variables": {
+        "color/brand/green": {
+          "value": "#02C376",
+          "description": "Lenovo App Store brand action green."
+        },
+        "color/brand/green-dark": {
+          "value": "#35D894",
+          "description": "Brand green used on dark surfaces."
+        },
+        "color/dynamic/blue": {
+          "value": "#0D72FF",
+          "description": "Dynamic blue base color."
+        },
+        "color/surface/base": {
+          "value": "#F7F8F9",
+          "description": "Light neutral surface with 1% blue tendency."
+        },
+        "color/surface/inverse": {
+          "value": "#0B0D10",
+          "description": "Dark neutral surface."
+        },
+        "color/text/primary": {
+          "value": "#171A1F",
+          "description": "Primary text."
+        },
+        "color/text/secondary": {
+          "value": "#6B7280",
+          "description": "Secondary text."
+        },
+        "color/semantic/success": {
+          "value": "#02C376",
+          "description": "Success, safe, completed."
+        },
+        "color/semantic/warning": {
+          "value": "#FFB020",
+          "description": "Warning and attention."
+        },
+        "color/semantic/error": {
+          "value": "#FF3037",
+          "description": "Error and risk."
+        }
+      }
+    },
+    {
+      "name": "Lenovo / Typography",
+      "type": "NUMBER",
+      "variables": {
+        "type/size/10": {
+          "value": 10,
+          "description": "Micro label size."
+        },
+        "type/size/12": {
+          "value": 12,
+          "description": "Small label size."
+        },
+        "type/weight/regular": {
+          "value": 400,
+          "description": "HYQiHei 60S regular."
+        },
+        "type/weight/bold": {
+          "value": 600,
+          "description": "HYQiHei 70S bold."
+        }
+      }
+    }
+  ]
+}

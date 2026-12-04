@@ -1,0 +1,107 @@
+<!--
+  单应用 List Spec
+  ─────────────────────────────────
+  外层包裹 #f5f7fb 背景 + 20px 圆角容器
+  内部复用 RankingItem 组件
+  
+  使用：DetailBlock { kind: 'singleApp', appItem: CardListItem }
+-->
+<element id="singleApp" name="单应用list" version="1.0">
+  <description>
+    复用 RankingItem 组件渲染。
+    外层 bg: #f5f7fb / dark #2a2b3d, rounded: 20px, padding: 8px 12px。
+    内部 RankingItem: 50×50 icon (radius 14px) + 16px/700 标题 + 12px/500 描述 + 安装按钮。
+  </description>
+
+  <!-- 外层容器 -->
+  <wrapper>
+    <container css-class="appListContainer">
+      <prop name="background" value="#f5f7fb"/>
+      <prop name="dark:background" value="#2a2b3d"/>
+      <prop name="border-radius" value="20px"/>
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+    </container>
+
+    <inner css-class="singleAppWrap">
+      <prop name="padding" value="8px 12px"/>
+    </inner>
+  </wrapper>
+
+  <!-- RankingItem 内部元素 -->
+  <innerComponent name="RankingItem" source="cards.tsx:450-484">
+    <row css-class="rankingListItem">
+      <prop name="display" value="flex"/>
+      <prop name="align-items" value="center"/>
+      <prop name="gap" value="12px"/>
+      <prop name="padding" value="4px 0"/>
+    </row>
+
+    <icon name="IconBadge" css-class="iconBadge">
+      <prop name="size" value="50px"/>
+      <prop name="border-radius" value="14px"/>
+      <prop name="border" value="1px solid rgba(0,0,0,0.05)"/>
+    </icon>
+
+    <info css-class="rankingListText">
+      <prop name="flex" value="1"/>
+      <prop name="min-width" value="0"/>
+      <prop name="display" value="flex"/>
+      <prop name="align-items" value="center"/>
+      <prop name="gap" value="8px"/>
+
+      <textGroup css-class="rankingTextGroup">
+        <prop name="flex" value="1"/>
+        <prop name="display" value="flex"/>
+        <prop name="flex-direction" value="column"/>
+
+        <title css-class="rankingItemTitle">
+          <prop name="font-size" value="16px"/>
+          <prop name="font-weight" value="600"/>
+          <prop name="line-height" value="normal"/>
+          <prop name="color" value="#191919" darkValue="#e0e0f0"/>
+          <prop name="white-space" value="nowrap"/>
+          <prop name="overflow" value="hidden"/>
+          <prop name="text-overflow" value="ellipsis"/>
+        </title>
+
+        <subtitle css-class="rankingItemSubtitle">
+          <prop name="font-size" value="12px"/>
+          <prop name="font-weight" value="600"/>
+          <prop name="line-height" value="normal"/>
+          <prop name="color" value="#666"/>
+          <prop name="opacity" value="0.8"/>
+        </subtitle>
+      </textGroup>
+
+      <button css-class="actionButton">
+        <prop name="flex-shrink" value="0"/>
+        <prop name="height" value="26px"/>
+        <prop name="padding" value="3px 12px"/>
+        <prop name="border-radius" value="100px"/>
+        <prop name="border" value="none"/>
+        <prop name="background" value="rgba(0,188,83,0.1)"/>
+        <prop name="font-size" value="12px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="color" value="#00bc53"/>
+      </button>
+    </info>
+  </innerComponent>
+
+  <html>
+    <![CDATA[
+<div class="appListContainer singleAppWrap">
+  <div class="rankingListItem">
+    <div class="iconBadge"><img src="[icon-url]" alt="icon" /></div>
+    <div class="rankingListText">
+      <div class="rankingTextGroup">
+        <span class="rankingItemTitle">应用名称</span>
+        <span class="rankingItemSubtitle">一句话描述</span>
+      </div>
+      <button class="actionButton">安装</button>
+    </div>
+  </div>
+</div>
+    ]]>
+  </html>
+</element>

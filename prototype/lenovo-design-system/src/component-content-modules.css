@@ -1,0 +1,217 @@
+/* 组件内容区 · 页面编排层（component composition layer）
+ *
+ * 这一层只负责「组件页面内容区」的骨架：模块容器、卡片网格、卡片体、交付卡。
+ * 模块与卡片直接复用 list 模块的模板类（.list-module / .list-module-heading /
+ * .list-group-card / .list-card-header），所以视觉层级、内距、圆角、
+ * 底部辅助信息带与 list 内容区完全一致，不需要在这里重复定义。
+ *
+ * 组件本体（Demo iframe、组件预览、图表等）原样放进 .component-module-card-body，
+ * 本文件不定义、不覆盖任何组件本体样式——组件本体和页面编排分开管理。
+ *
+ * 注意：list 内容区是模板级，任何情况下不得修改。
+ */
+
+/* 模块序列：与 .list-catalog 一致，模块之间 40dp。 */
+.component-content-modules {
+  display: grid;
+  gap: 40px;
+  width: 100%;
+}
+
+/* 模块内卡片网格：与 .list-module-card-grid 一致，360dp 起自适应。 */
+.component-module-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 24px;
+  min-width: 0;
+  align-items: start;
+}
+.component-module-card-grid.is-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* 卡片体：卡片头（list-card-header）之后的内容区。大组卡本身已带 24dp 内距
+   （.list-group-card 的 padding），这里不再叠加左右内距，让内容行起点与卡头
+   标题文字严格对齐（与 list 内容区一致：两者的 x 相同）。 */
+.component-module-card-body {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  padding: 0 0 24px;
+}
+.component-module-card-body > * {
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  .component-module-card-body {
+    padding: 0 0 20px;
+  }
+}
+
+/* 与 .list-module-card-grid 的 760px 断点保持一致：窄屏强制单列，避免 360dp 最小列宽溢出。 */
+@media (max-width: 760px) {
+  .component-module-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* 变体卡内的组件舞台：iframe 铺满卡片内容行（200dp 卡 - 52dp 底带 = 148dp），
+   组件本体在 iframe 内原样居中；隔离完成前先隐藏，避免露出未处理的 Demo 外壳。 */
+.component-variant-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.component-variant-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: transparent;
+}
+.component-variant-frame:not(.is-ready) iframe {
+  visibility: hidden;
+}
+
+/* 页面编排层：大组卡的分组胶囊沿用 list 母版样式，但组件分组名（例 Button 本体 /
+   ButtonLink / ProgressButton / ButtonFloating）比 list 的模式名长，list 的定宽
+   胶囊会把标签挤到重叠。这里让胶囊按内容自适应宽度，放不下时换行；作用域限定在
+   编排层，list 内容区的胶囊不受影响。 */
+.component-content-modules .list-card-header-copy .list-page-mode-tabs {
+  width: auto;
+  max-width: 100%;
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+.component-content-modules .list-card-header-copy .list-page-mode-tabs button {
+  flex: 0 0 auto;
+  padding-inline: 10px;
+}
+
+/* 页面编排层：图标页没有独立交付包，右栏用同结构说明块替代失效的预览 / 下载入口。 */
+.list-rail-action-note {
+  margin: 0;
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  background: var(--color-ui-basic-bg-base-1, #f7f8f7);
+  color: var(--ink-muted);
+  padding: 12px 14px;
+  font: 10px/1.6 var(--font-mono);
+}
+
+/* 页面编排层：card-groups 的四个同级分组收进大组卡卡头 tabs 后，面板只负责把原有
+   画布居中排布并沿用 list 卡片的 24dp 内距，不改变任何卡片本体标记与样式。 */
+.component-content-modules .card-group-tab-panel {
+  display: grid;
+  justify-items: center;
+  padding: 0 24px 24px;
+}
+.component-content-modules .card-group-tab-panel .ranking-group-grid {
+  grid-template-columns: repeat(auto-fit, minmax(328px, 368px));
+  justify-content: center;
+}
+
+/* 预览模块 · Button 安装流：Demo 与安装流样件自带的演示框、状态标注和状态按钮
+  都属于页面层脚手架，预览里只保留按钮本体，状态由点击按钮推进。 */
+.component-install-preview {
+  display: grid;
+  justify-items: center;
+}
+.component-install-preview .install-preview-group {
+  width: auto;
+  gap: 0;
+}
+.component-install-preview .install-preview-sample {
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+}
+.component-install-preview .install-preview-sample > span:first-child {
+  display: none;
+}
+
+/* 卡片头右侧：kicker 与状态胶囊并排（kicker 在左、胶囊在右），
+   预览卡当前状态就挂在这里，不再单独占一条底部信息带。 */
+.component-card-header-aside {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+.component-preview-state {
+  white-space: nowrap;
+}
+
+/* 预览模块 · 扁平化：一个预览模块只有一条样件时，不再套第二层 200dp 卡片，
+   大组卡本身就是那张卡。卡片体固定为 list 母版的内容行高度（200dp - 52dp），
+   组件本体在其中垂直居中，与 list 变体卡的内容行严格对齐。 */
+.component-preview-card-flat > .component-module-card-body {
+  height: 148px;
+  min-height: 148px;
+  align-items: center;
+  gap: 0;
+  padding-bottom: 0;
+}
+.component-preview-flat {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  align-items: center;
+  justify-items: stretch;
+}
+.component-preview-flat > .component-variant-frame,
+.component-preview-flat > .component-install-preview {
+  height: 100%;
+  min-height: 0;
+}
+.component-preview-flat > .component-install-preview {
+  align-content: center;
+}
+
+/* 同一大组卡内再分节（例：Button 本体按 7 种结构分节）：分节标题复用
+   list 的 list-subset-heading，卡片网格复用同一条 list-page-variant-grid 轨道，
+   这里只补分节之间的竖直间距。 */
+.component-subset-stack {
+  display: grid;
+  gap: 32px;
+  padding: 0;
+}
+.component-subset {
+  display: grid;
+  min-width: 0;
+}
+
+/* 基础元素 · Grid Tab：Phone 360dp 与 Pad 800dp 两个变体同屏平铺，不放进卡头切换。
+   默认 list 变体卡固定 360dp 宽，会把 800dp 的 Pad 本体压到 360dp；这里把该卡的
+   变体网格收成单列、变体卡撑满整行，让 Pad 本体按 800dp 排版后由隔离层等比缩放。 */
+.component-content-modules .grid-tab-variant-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.component-content-modules .grid-tab-variant-grid > .list-page-variant {
+  justify-self: stretch !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* 安装流状态样件：编排层用基础元素拼出的静置卡，只展示当前状态，不参与交互。 */
+.component-variant-frame.is-sample {
+  display: grid;
+  place-items: center;
+}
+.install-state-button.static-sample {
+  pointer-events: none;
+  cursor: default;
+}
+
+/* 白色 ProgressButton 的深色承托：.progress-button-surface 本身已带反白底
+   （#191919，沿用预览模块），这里只补一圈内距，让白色按钮浮在深色底上可见。 */
+.progress-button-surface.component-progress-inverse {
+  padding: var(--android-size-8, 8px);
+}

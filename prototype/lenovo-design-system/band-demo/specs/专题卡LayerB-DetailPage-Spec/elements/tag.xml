@@ -1,0 +1,50 @@
+<!--
+  标签 (Tag) 基础元素 Spec
+  ─────────────────────────────────
+  位置：前言模块第一行，水平排列，最少1个
+  gap 容器的 gap 为 8px
+  
+  使用：在 TopicDetailContent.tags 中定义
+  data.tags: ['小编精选', '学习工具', '自我提升']
+-->
+<element id="tag" name="标签" version="1.0">
+  <description>
+    前言模块置顶元素。标签只展示不交互。
+    背景色在深浅模式下使用不同透明度。
+  </description>
+
+  <!-- 容器 -->
+  <container css-class="tags">
+    <prop name="display" value="flex"/>
+    <prop name="gap" value="8px"/>
+    <prop name="flex-wrap" value="wrap"/>
+  </container>
+
+  <!-- 标签本身 -->
+  <item css-class="tag">
+    <prop name="display" value="inline-block"/>
+    <prop name="font-family" value="var(--font-body)"/>
+    <prop name="font-size" value="14px"/>
+    <prop name="font-weight" value="600"/>
+    <prop name="line-height" value="normal"/>
+    <prop name="color" value="#999"/>
+    <prop name="dark:color" value="rgba(224,224,240,0.6)"/>
+    <prop name="text-align" value="center"/>
+    <prop name="white-space" value="nowrap"/>
+    <prop name="background" value="rgba(0,0,0,0.05)"/>
+    <prop name="dark:background" value="rgba(255,255,255,0.06)"/>
+    <prop name="border" value="0.5px solid rgba(0,0,0,0.05)"/>
+    <prop name="dark:border" value="0.5px solid rgba(255,255,255,0.06)"/>
+    <prop name="border-radius" value="8px"/>
+    <prop name="padding" value="3px 6px"/>
+  </item>
+
+  <html>
+    <![CDATA[
+<div class="tags">
+  <span class="tag">小编精选</span>
+  <span class="tag">学习工具</span>
+</div>
+    ]]>
+  </html>
+</element>

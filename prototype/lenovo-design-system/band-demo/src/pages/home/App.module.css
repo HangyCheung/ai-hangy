@@ -1,0 +1,128 @@
+.shell {
+  min-height: 100dvh;
+  background: var(--color-bg-secondary);
+}
+
+/* 通栏内容区：不设最大板心；左右留白由 BandGrid 内 `paddingX`（16–30）承担 */
+.content {
+  width: 100%;
+  min-height: 100dvh;
+  box-sizing: border-box;
+  padding-top: 74px;
+}
+
+/* 嵌入模式（?embed=1）：站点真机预览用 iframe 引用时，demo 外壳不占位，
+   内容区从屏幕顶开始排，滚动仍由这一层文档承担。
+   站点壳层（顶栏搜索 / 频道 Tab / 底部导航）压在 iframe 之上，高度由站点实测后下发
+   （--agui-inset-*）：iframe 视口恒等于整机，这块留白因此要由本页补，
+   内容区高度同步扣掉，独立打开 demo 时两个变量都缺省为 0。 */
+.shell[data-embed='true'] {
+  padding-top: var(--agui-inset-top, 0px);
+  padding-bottom: var(--agui-inset-bottom, 0px);
+}
+
+[data-embed='true'] .content {
+  min-height: calc(100dvh - var(--agui-inset-top, 0px) - var(--agui-inset-bottom, 0px));
+  padding-top: 0;
+}
+
+/* 浮动按钮公共样式 */
+.topActions {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 320;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.floatBtn {
+  padding: var(--spacing-element-2, 8px) 14px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  color: var(--color-text-1);
+  background: var(--color-card-bg);
+  border: 0.5px solid var(--color-border-card);
+  box-shadow: var(--effect-shadow-card);
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.floatBtn:hover {
+  opacity: 0.92;
+}
+
+.refreshBtn {
+  order: 1;
+}
+
+.themeToggle {
+  order: 2;
+}
+
+.viewSwitch {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 320;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  border: 0.5px solid var(--color-border-card);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--effect-shadow-card);
+  backdrop-filter: blur(8px);
+}
+
+[data-theme='dark'] .viewSwitch {
+  background: rgba(18, 21, 32, 0.9);
+}
+
+.viewToggle {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-2);
+}
+
+.viewToggleActive {
+  background: var(--color-brand);
+  color: #fff;
+}
+
+.indicator {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  z-index: 200;
+  background: var(--color-brand, #00bc53);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 100px;
+  pointer-events: none;
+  font-family: var(--font-number);
+}
+
+@media (max-width: 720px) {
+  .content {
+    padding-top: 130px;
+  }
+
+  .viewSwitch {
+    right: 12px;
+    left: 12px;
+    justify-content: center;
+  }
+
+  .topActions {
+    top: 64px;
+  }
+}

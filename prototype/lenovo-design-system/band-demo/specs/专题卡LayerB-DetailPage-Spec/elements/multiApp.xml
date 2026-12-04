@@ -1,0 +1,55 @@
+<!--
+  多应用 List Spec
+  ─────────────────────────────────
+  无背景容器，gap: 4px，复用 RankingItem 组件 × N (≤5)
+  
+  使用：DetailBlock { kind: 'multiApp', appItems: CardListItem[] }
+  最多5条
+-->
+<element id="multiApp" name="多应用list" version="1.0">
+  <description>
+    纵向排列 N 条 RankingItem（≤5条），无外层背景容器。
+    项之间 gap: 4px。
+    注意：multiApp 在 section 分组中被视为独立的 section 起始点，
+    上下与其他 section 的间距为 20px。
+  </description>
+
+  <wrapper css-class="multiAppList">
+    <prop name="display" value="flex"/>
+    <prop name="flex-direction" value="column"/>
+    <prop name="gap" value="4px"/>
+  </wrapper>
+
+  <innerComponent name="RankingItem" source="elements/singleApp.xml">
+    <desc>
+      复用单应用 list 中的 RankingItem 组件，
+      但不包裹 outer container (.appListContainer / .singleAppWrap)。
+      每个 RankingItem 直接作为 .multiAppList 的子元素。
+    </desc>
+  </innerComponent>
+
+  <spacing>
+    <rule name="item-gap" value="4px" appliesTo=".multiAppList gap"/>
+    <rule name="adjacent-item-margin" value="margin-top: 4px" appliesTo=".rankingListItem + .rankingListItem"/>
+    <rule name="section-spacing" value="20px" appliesTo="multiApp as section-start, gap to adjacent sections"/>
+    <rule name="max-items" value="5"/>
+  </spacing>
+
+  <html>
+    <![CDATA[
+<div class="multiAppList">
+  <div class="rankingListItem">
+    <div class="iconBadge"><img src="[icon]" alt="" /></div>
+    <div class="rankingListText">
+      <div class="rankingTextGroup">
+        <span class="rankingItemTitle">应用名称</span>
+        <span class="rankingItemSubtitle">一句话描述</span>
+      </div>
+      <button class="actionButton">安装</button>
+    </div>
+  </div>
+  <!-- ... 最多5条 ... -->
+</div>
+    ]]>
+  </html>
+</element>

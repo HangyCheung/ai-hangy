@@ -1,0 +1,102 @@
+{
+  "hasMine": true,
+  "icons": [
+    {
+      "w": "24px",
+      "h": "24px",
+      "rw": 24,
+      "rh": 24
+    },
+    {
+      "w": "24px",
+      "h": "24px",
+      "rw": 24,
+      "rh": 24
+    }
+  ],
+  "floating": [
+    {
+      "w": "40px",
+      "h": "40px"
+    },
+    {
+      "w": "40px",
+      "h": "40px"
+    }
+  ],
+  "storageTitle": {
+    "text": "空间管理",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "22px",
+    "color": "rgba(0, 0, 0, 0.898)",
+    "minHeight": "auto",
+    "height": "22px",
+    "width": "64px",
+    "className": ""
+  },
+  "storageBar": {
+    "text": "空间管理",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "color": "rgba(0, 0, 0, 0.898)",
+    "minHeight": "22px",
+    "height": "22px",
+    "width": "294px",
+    "className": "section-title-bar is-large"
+  },
+  "storageMore": {
+    "text": "",
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "color": "rgb(102, 102, 102)",
+    "minHeight": "20px",
+    "height": "20px",
+    "width": "16px",
+    "className": "section-title-bar-more"
+  },
+  "bands": [
+    {
+      "band": "profileHeader",
+      "paddingBlockStart": "8px"
+    },
+    {
+      "band": "statTiles",
+      "paddingBlockStart": "8px"
+    },
+    {
+      "band": "storageCard",
+      "paddingBlockStart": "8px"
+    },
+    {
+      "band": "iconShelf",
+      "paddingBlockStart": "8px"
+    },
+    {
+      "band": "wallpaperShelf",
+      "paddingBlockStart": "8px"
+    },
+    {
+      "band": "serviceGrid",
+      "paddingBlockStart": "8px"
+    },
+    {
+      "band": "rankingCards",
+      "paddingBlockStart": "8px"
+    }
+  ],
+  "profilePad": {
+    "pt": "8px",
+    "pb": "8px"
+  },
+  "tokens": {
+    "size24": "24px",
+    "size26": "26px",
+    "title1Size": "16px",
+    "title1Lh": "22px",
+    "title1W": "500",
+    "p2": "8px"
+  }
+}

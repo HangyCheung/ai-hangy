@@ -1,0 +1,810 @@
+{
+  "$metadata": {
+    "tokenSetOrder": [
+      "phone",
+      "pad"
+    ]
+  },
+  "phone": {
+    "radius": {
+      "r-s1": {
+        "value": 4,
+        "type": "borderRadius",
+        "description": "Tiny tag, badge, status mark, compact chip."
+      },
+      "r-s2": {
+        "value": 5,
+        "type": "borderRadius",
+        "description": "Small icon background and compact state container."
+      },
+      "r-s3": {
+        "value": 6,
+        "type": "borderRadius",
+        "description": "Small control background and dense inner module."
+      },
+      "r-m1": {
+        "value": 8,
+        "type": "borderRadius",
+        "description": "Compact list item, pressed state inside list."
+      },
+      "r-m2": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Menu list item, side navigation selected state."
+      },
+      "r-m1-rect": {
+        "value": 8,
+        "type": "borderRadius",
+        "description": "Rectangular compact card or row feedback."
+      },
+      "r-m2-rect": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Rectangular menu item and compact selected block."
+      },
+      "r-l1-rect": {
+        "value": 12,
+        "type": "borderRadius",
+        "description": "Rectangular list card, card inner pressed state."
+      },
+      "r-l2-rect": {
+        "value": 14,
+        "type": "borderRadius",
+        "description": "Rectangular settings row or medium inner container."
+      },
+      "r-l3-rect": {
+        "value": 16,
+        "type": "borderRadius",
+        "description": "Rectangular content card and regular module."
+      },
+      "r-l1": {
+        "value": 12,
+        "type": "borderRadius",
+        "description": "Medium row container and content feedback."
+      },
+      "r-l2": {
+        "value": 14,
+        "type": "borderRadius",
+        "description": "Medium card and settings item."
+      },
+      "r-l3": {
+        "value": 16,
+        "type": "borderRadius",
+        "description": "Regular card, menu container, common content block."
+      },
+      "r-xl1-menu": {
+        "value": 16,
+        "type": "borderRadius",
+        "description": "Menu, popover, account menu, filter panel."
+      },
+      "r-xl2-sheet": {
+        "value": 20,
+        "type": "borderRadius",
+        "description": "Sheet, large floating panel, emphasized card."
+      },
+      "r-xl3": {
+        "value": 24,
+        "type": "borderRadius",
+        "description": "Page hero block, main visual container, dialog."
+      },
+      "full": {
+        "value": 999,
+        "type": "borderRadius",
+        "description": "Search, primary CTA, install/update button, filter pill."
+      },
+      "r-list-item-menu": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Menu row and its pressed/hover background."
+      },
+      "r-list-item-sidenav": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Side navigation item selected background."
+      },
+      "r-list-item-settings": {
+        "value": 14,
+        "type": "borderRadius",
+        "description": "Settings and management list row."
+      }
+    },
+    "height": {
+      "h-m1": {
+        "value": 32,
+        "type": "sizing",
+        "description": "Small control height."
+      },
+      "h-m2": {
+        "value": 40,
+        "type": "sizing",
+        "description": "Medium control height."
+      },
+      "h-title-bar-modal": {
+        "value": 56,
+        "type": "sizing",
+        "description": "Modal title bar height."
+      },
+      "h-title-bar-window": {
+        "value": 56,
+        "type": "sizing",
+        "description": "Window or page title bar height."
+      }
+    },
+    "spacing": {
+      "p-button-m1": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Small button padding."
+      },
+      "p-button-m2": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Medium button padding."
+      },
+      "p-button-icon-m1": {
+        "value": 6,
+        "type": "spacing",
+        "description": "Small icon button padding."
+      },
+      "p-button-icon-m2": {
+        "value": 10,
+        "type": "spacing",
+        "description": "Medium icon button padding."
+      },
+      "p-button-icon-trans-m1": {
+        "value": 6,
+        "type": "spacing",
+        "description": "Small transparent icon button padding."
+      },
+      "p-button-icon-trans-m2": {
+        "value": 10,
+        "type": "spacing",
+        "description": "Medium transparent icon button padding."
+      },
+      "pv-button-icon-uds-s": {
+        "value": 2,
+        "type": "spacing",
+        "description": "Vertical padding for small UDS icon button."
+      },
+      "pv-button-icon-uds": {
+        "value": 2,
+        "type": "spacing",
+        "description": "Vertical padding for UDS icon button."
+      },
+      "p-form-item-label": {
+        "value": 0,
+        "type": "spacing",
+        "description": "Form item label spacing."
+      },
+      "p-list-item-1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Compact list item padding."
+      },
+      "g-list-item-1": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Compact list item internal gap."
+      },
+      "p-list-item-2": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Default list item padding."
+      },
+      "g-list-item-2": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Default list item internal gap."
+      },
+      "p-list-item-3": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Large list item padding."
+      },
+      "g-list-item-3": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Large list item internal gap."
+      },
+      "p-container-tiny-1": {
+        "value": 4,
+        "type": "spacing",
+        "description": "Tiny inner module padding."
+      },
+      "p-container-tiny-2": {
+        "value": 6,
+        "type": "spacing",
+        "description": "Tiny interactive module padding."
+      },
+      "p-container-1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Compact container padding."
+      },
+      "p-container-2": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Default card/container padding."
+      },
+      "p-container-3": {
+        "value": 20,
+        "type": "spacing",
+        "description": "Emphasized content block padding."
+      },
+      "p-container-large-1": {
+        "value": 24,
+        "type": "spacing",
+        "description": "Main content block padding."
+      },
+      "p-container-large-2": {
+        "value": 32,
+        "type": "spacing",
+        "description": "Hero or gallery module padding."
+      },
+      "p-page-top": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Top page inset under system bar."
+      },
+      "p-title-bar-default": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Default title bar padding."
+      },
+      "p-sheet": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Sheet inner padding."
+      },
+      "p-dialog": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Dialog inner padding."
+      },
+      "gh-button-m1": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Horizontal gap for small button content."
+      },
+      "gh-button-m2": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Horizontal gap for medium button content."
+      },
+      "gh-button-l1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Horizontal gap for large button content."
+      },
+      "gv-button-l1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Vertical gap for large button content."
+      },
+      "gv-list-item-menu": {
+        "value": 0,
+        "type": "spacing",
+        "description": "Menu list vertical gap."
+      },
+      "gv-list-item-card": {
+        "value": 4,
+        "type": "spacing",
+        "description": "Card list vertical gap."
+      },
+      "gv-list-item-settings": {
+        "value": 4,
+        "type": "spacing",
+        "description": "Settings list vertical gap."
+      },
+      "gv-section-1-s": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Small section vertical gap."
+      },
+      "gv-section-2-m": {
+        "value": 20,
+        "type": "spacing",
+        "description": "Medium section vertical gap."
+      },
+      "gv-section-3-l": {
+        "value": 32,
+        "type": "spacing",
+        "description": "Large section vertical gap."
+      },
+      "gv-section-4-xl": {
+        "value": 40,
+        "type": "spacing",
+        "description": "Extra large section vertical gap."
+      }
+    },
+    "color": {
+      "brand": {
+        "green": {
+          "value": "#02C376",
+          "type": "color",
+          "description": "Lenovo App Store brand action green."
+        },
+        "green-dark": {
+          "value": "#35D894",
+          "type": "color",
+          "description": "Brand green used on dark surfaces."
+        }
+      },
+      "dynamic": {
+        "blue": {
+          "value": "#0D72FF",
+          "type": "color",
+          "description": "Dynamic blue base color."
+        }
+      },
+      "surface": {
+        "base": {
+          "value": "#F7F8F9",
+          "type": "color",
+          "description": "Light neutral surface with 1% blue tendency."
+        },
+        "inverse": {
+          "value": "#0B0D10",
+          "type": "color",
+          "description": "Dark neutral surface."
+        }
+      },
+      "text": {
+        "primary": {
+          "value": "#171A1F",
+          "type": "color",
+          "description": "Primary text."
+        },
+        "secondary": {
+          "value": "#6B7280",
+          "type": "color",
+          "description": "Secondary text."
+        }
+      },
+      "semantic": {
+        "success": {
+          "value": "#02C376",
+          "type": "color",
+          "description": "Success, safe, completed."
+        },
+        "warning": {
+          "value": "#FFB020",
+          "type": "color",
+          "description": "Warning and attention."
+        },
+        "error": {
+          "value": "#FF3037",
+          "type": "color",
+          "description": "Error and risk."
+        }
+      }
+    },
+    "type": {
+      "size": {
+        "10": {
+          "value": 10,
+          "type": "fontSizes",
+          "description": "Micro label size."
+        },
+        "12": {
+          "value": 12,
+          "type": "fontSizes",
+          "description": "Small label size."
+        }
+      },
+      "weight": {
+        "regular": {
+          "value": 400,
+          "type": "fontWeights",
+          "description": "HYQiHei 60S regular."
+        },
+        "bold": {
+          "value": 600,
+          "type": "fontWeights",
+          "description": "HYQiHei 70S bold."
+        }
+      }
+    }
+  },
+  "pad": {
+    "radius": {
+      "r-s1": {
+        "value": 4,
+        "type": "borderRadius",
+        "description": "Tiny tag, badge, status mark, compact chip."
+      },
+      "r-s2": {
+        "value": 5,
+        "type": "borderRadius",
+        "description": "Small icon background and compact state container."
+      },
+      "r-s3": {
+        "value": 6,
+        "type": "borderRadius",
+        "description": "Small control background and dense inner module."
+      },
+      "r-m1": {
+        "value": 8,
+        "type": "borderRadius",
+        "description": "Compact list item, pressed state inside list."
+      },
+      "r-m2": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Menu list item, side navigation selected state."
+      },
+      "r-m1-rect": {
+        "value": 8,
+        "type": "borderRadius",
+        "description": "Rectangular compact card or row feedback."
+      },
+      "r-m2-rect": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Rectangular menu item and compact selected block."
+      },
+      "r-l1-rect": {
+        "value": 12,
+        "type": "borderRadius",
+        "description": "Rectangular list card, card inner pressed state."
+      },
+      "r-l2-rect": {
+        "value": 14,
+        "type": "borderRadius",
+        "description": "Rectangular settings row or medium inner container."
+      },
+      "r-l3-rect": {
+        "value": 16,
+        "type": "borderRadius",
+        "description": "Rectangular content card and regular module."
+      },
+      "r-l1": {
+        "value": 12,
+        "type": "borderRadius",
+        "description": "Medium row container and content feedback."
+      },
+      "r-l2": {
+        "value": 14,
+        "type": "borderRadius",
+        "description": "Medium card and settings item."
+      },
+      "r-l3": {
+        "value": 16,
+        "type": "borderRadius",
+        "description": "Regular card, menu container, common content block."
+      },
+      "r-xl1-menu": {
+        "value": 16,
+        "type": "borderRadius",
+        "description": "Menu, popover, account menu, filter panel."
+      },
+      "r-xl2-sheet": {
+        "value": 20,
+        "type": "borderRadius",
+        "description": "Sheet, large floating panel, emphasized card."
+      },
+      "r-xl3": {
+        "value": 24,
+        "type": "borderRadius",
+        "description": "Page hero block, main visual container, dialog."
+      },
+      "full": {
+        "value": 999,
+        "type": "borderRadius",
+        "description": "Search, primary CTA, install/update button, filter pill."
+      },
+      "r-list-item-menu": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Menu row and its pressed/hover background."
+      },
+      "r-list-item-sidenav": {
+        "value": 10,
+        "type": "borderRadius",
+        "description": "Side navigation item selected background."
+      },
+      "r-list-item-settings": {
+        "value": 14,
+        "type": "borderRadius",
+        "description": "Settings and management list row."
+      }
+    },
+    "height": {
+      "h-m1": {
+        "value": 32,
+        "type": "sizing",
+        "description": "Small control height."
+      },
+      "h-m2": {
+        "value": 40,
+        "type": "sizing",
+        "description": "Medium control height."
+      },
+      "h-title-bar-modal": {
+        "value": 56,
+        "type": "sizing",
+        "description": "Modal title bar height."
+      },
+      "h-title-bar-window": {
+        "value": 56,
+        "type": "sizing",
+        "description": "Window or page title bar height."
+      }
+    },
+    "spacing": {
+      "p-button-m1": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Small button padding."
+      },
+      "p-button-m2": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Medium button padding."
+      },
+      "p-button-icon-m1": {
+        "value": 6,
+        "type": "spacing",
+        "description": "Small icon button padding."
+      },
+      "p-button-icon-m2": {
+        "value": 10,
+        "type": "spacing",
+        "description": "Medium icon button padding."
+      },
+      "p-button-icon-trans-m1": {
+        "value": 6,
+        "type": "spacing",
+        "description": "Small transparent icon button padding."
+      },
+      "p-button-icon-trans-m2": {
+        "value": 10,
+        "type": "spacing",
+        "description": "Medium transparent icon button padding."
+      },
+      "pv-button-icon-uds-s": {
+        "value": 2,
+        "type": "spacing",
+        "description": "Vertical padding for small UDS icon button."
+      },
+      "pv-button-icon-uds": {
+        "value": 2,
+        "type": "spacing",
+        "description": "Vertical padding for UDS icon button."
+      },
+      "p-form-item-label": {
+        "value": 0,
+        "type": "spacing",
+        "description": "Form item label spacing."
+      },
+      "p-list-item-1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Compact list item padding."
+      },
+      "g-list-item-1": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Compact list item internal gap."
+      },
+      "p-list-item-2": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Default list item padding."
+      },
+      "g-list-item-2": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Default list item internal gap."
+      },
+      "p-list-item-3": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Large list item padding."
+      },
+      "g-list-item-3": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Large list item internal gap."
+      },
+      "p-container-tiny-1": {
+        "value": 4,
+        "type": "spacing",
+        "description": "Tiny inner module padding."
+      },
+      "p-container-tiny-2": {
+        "value": 6,
+        "type": "spacing",
+        "description": "Tiny interactive module padding."
+      },
+      "p-container-1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Compact container padding."
+      },
+      "p-container-2": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Default card/container padding."
+      },
+      "p-container-3": {
+        "value": 20,
+        "type": "spacing",
+        "description": "Emphasized content block padding."
+      },
+      "p-container-large-1": {
+        "value": 24,
+        "type": "spacing",
+        "description": "Main content block padding."
+      },
+      "p-container-large-2": {
+        "value": 32,
+        "type": "spacing",
+        "description": "Hero or gallery module padding."
+      },
+      "p-page-top": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Top page inset under system bar."
+      },
+      "p-title-bar-default": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Default title bar padding."
+      },
+      "p-sheet": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Sheet inner padding."
+      },
+      "p-dialog": {
+        "value": 16,
+        "type": "spacing",
+        "description": "Dialog inner padding."
+      },
+      "gh-button-m1": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Horizontal gap for small button content."
+      },
+      "gh-button-m2": {
+        "value": 8,
+        "type": "spacing",
+        "description": "Horizontal gap for medium button content."
+      },
+      "gh-button-l1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Horizontal gap for large button content."
+      },
+      "gv-button-l1": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Vertical gap for large button content."
+      },
+      "gv-list-item-menu": {
+        "value": 0,
+        "type": "spacing",
+        "description": "Menu list vertical gap."
+      },
+      "gv-list-item-card": {
+        "value": 4,
+        "type": "spacing",
+        "description": "Card list vertical gap."
+      },
+      "gv-list-item-settings": {
+        "value": 4,
+        "type": "spacing",
+        "description": "Settings list vertical gap."
+      },
+      "gv-section-1-s": {
+        "value": 12,
+        "type": "spacing",
+        "description": "Small section vertical gap."
+      },
+      "gv-section-2-m": {
+        "value": 20,
+        "type": "spacing",
+        "description": "Medium section vertical gap."
+      },
+      "gv-section-3-l": {
+        "value": 32,
+        "type": "spacing",
+        "description": "Large section vertical gap."
+      },
+      "gv-section-4-xl": {
+        "value": 40,
+        "type": "spacing",
+        "description": "Extra large section vertical gap."
+      }
+    },
+    "color": {
+      "brand": {
+        "green": {
+          "value": "#02C376",
+          "type": "color",
+          "description": "Lenovo App Store brand action green."
+        },
+        "green-dark": {
+          "value": "#35D894",
+          "type": "color",
+          "description": "Brand green used on dark surfaces."
+        }
+      },
+      "dynamic": {
+        "blue": {
+          "value": "#0D72FF",
+          "type": "color",
+          "description": "Dynamic blue base color."
+        }
+      },
+      "surface": {
+        "base": {
+          "value": "#F7F8F9",
+          "type": "color",
+          "description": "Light neutral surface with 1% blue tendency."
+        },
+        "inverse": {
+          "value": "#0B0D10",
+          "type": "color",
+          "description": "Dark neutral surface."
+        }
+      },
+      "text": {
+        "primary": {
+          "value": "#171A1F",
+          "type": "color",
+          "description": "Primary text."
+        },
+        "secondary": {
+          "value": "#6B7280",
+          "type": "color",
+          "description": "Secondary text."
+        }
+      },
+      "semantic": {
+        "success": {
+          "value": "#02C376",
+          "type": "color",
+          "description": "Success, safe, completed."
+        },
+        "warning": {
+          "value": "#FFB020",
+          "type": "color",
+          "description": "Warning and attention."
+        },
+        "error": {
+          "value": "#FF3037",
+          "type": "color",
+          "description": "Error and risk."
+        }
+      }
+    },
+    "type": {
+      "size": {
+        "10": {
+          "value": 10,
+          "type": "fontSizes",
+          "description": "Micro label size."
+        },
+        "12": {
+          "value": 12,
+          "type": "fontSizes",
+          "description": "Small label size."
+        }
+      },
+      "weight": {
+        "regular": {
+          "value": 400,
+          "type": "fontWeights",
+          "description": "HYQiHei 60S regular."
+        },
+        "bold": {
+          "value": 600,
+          "type": "fontWeights",
+          "description": "HYQiHei 70S bold."
+        }
+      }
+    }
+  }
+}

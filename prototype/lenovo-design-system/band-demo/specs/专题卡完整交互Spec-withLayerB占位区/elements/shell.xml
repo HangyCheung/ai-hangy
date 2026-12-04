@@ -1,0 +1,85 @@
+<!--
+  Shell Container Spec
+  ─────────────────────────────────
+  Shell 为整个展开/收起动画的几何载体。
+  初始位于卡片矩形 → 400ms → 目标矩形。
+  展开后为 fixed flex column 容器。
+-->
+<element id="shell" name="Shell容器" version="1.0">
+  <description>
+    展开层的核心容器。初始位置通过 Object.assign 设置 fromRect，
+    然后通过 WAAPI el.animate() 执行 3 关键帧展开动画。
+    展开完成后 Object.assign toRect，设置为目标矩形。
+  </description>
+
+  <css source="TopicCardExpandSlide.module.css:21-40">
+    <prop name="position" value="fixed"/>
+    <prop name="z-index" value="1001"/>
+    <prop name="display" value="flex"/>
+    <prop name="flex-direction" value="column"/>
+    <prop name="overflow" value="hidden"/>
+    <prop name="background" value="#ffffff" darkValue="#222433"/>
+    <prop name="box-shadow" value="0 24px 60px 0 rgba(0,0,0,0.18) (default)"/>
+    <prop name="will-change" value="top, left, width, height, border-radius, transform, opacity"/>
+    <prop name="touch-action" value="pan-y"/>
+  </css>
+
+  <geometry>
+    <fullscreen>
+      <dim name="top" value="0"/>
+      <dim name="left" value="0"/>
+      <dim name="width" value="100vw"/>
+      <dim name="height" value="100vh"/>
+      <dim name="borderRadius" value="0px"/>
+      <dim name="boxShadow" value="0 24px 60px 0 rgba(0,0,0,0.18)"/>
+    </fullscreen>
+
+    <floating>
+      <dim name="width" value="Math.round(Math.max(vw, vh) * 0.50)"/>
+      <dim name="height" value="Math.round(vh * 0.90)"/>
+      <dim name="top" value="Math.round((vh - floatH) / 2)"/>
+      <dim name="left" value="Math.round((vw - floatW) / 2)"/>
+      <dim name="borderRadius" value="16px"/>
+      <dim name="boxShadow" value="0 8px 48px rgba(0,0,0,0.25)"/>
+    </floating>
+  </geometry>
+
+  <animation key="open" duration="400ms" easing="cubic-bezier(0, 0, 0.2, 1)">
+    <kf at="0.0" desc="卡片矩形">
+      <p name="top" value="originRect.top"/>
+      <p name="left" value="originRect.left"/>
+      <p name="width" value="originRect.width"/>
+      <p name="height" value="originRect.height"/>
+      <p name="borderRadius" value="16px"/>
+    </kf>
+    <kf at="0.7" desc="RADIUS_END_OFFSET, 圆角收至0">
+      <p name="top" value="interpolated"/>
+      <p name="left" value="interpolated"/>
+      <p name="width" value="interpolated"/>
+      <p name="height" value="interpolated"/>
+      <p name="borderRadius" value="0px"/>
+    </kf>
+    <kf at="1.0" desc="目标矩形">
+      <p name="top" value="floatTop"/>
+      <p name="left" value="floatLeft"/>
+      <p name="width" value="floatW"/>
+      <p name="height" value="floatH"/>
+      <p name="borderRadius" value="floating ? 16px : 0px"/>
+    </kf>
+  </animation>
+
+  <animation key="close" duration="500ms" easing="cubic-bezier(0.22, 1, 0.36, 1)">
+    <desc>
+      快照当前 shell getBoundingClientRect → animate 回卡片矩形。
+      完成后 commit toRect inline → rAF → onRevealOrigin() → 180ms 淡出。
+    </desc>
+  </animation>
+
+  <pullDownGesture enabledWhen="!floating && open && scrollTop === 0">
+    <desc>
+      translateY(dy) + scale(1-dy/2000) + borderRadius(dy/8)。
+      dy > 100 OR velocity > 0.45 → runClose()。
+      否则 springback 300ms。
+    </desc>
+  </pullDownGesture>
+</element>

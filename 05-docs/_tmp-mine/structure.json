@@ -1,0 +1,200 @@
+<frame id="3291:102905" name="我的_phone" x="108" y="108" width="360" height="1189">
+  <frame id="5497:134916" name="我的" x="0" y="0" width="360" height="1364">
+    <frame id="5497:134917" name="Frame 2147224636" x="0" y="0" width="360" height="1279.5059814453125">
+      <frame id="5497:134918" name="Frame 2147224478" x="0" y="86" width="360" height="72">
+        <ellipse id="5497:134919" name="Ellipse 3000" x="16" y="8" width="56" height="56" />
+        <frame id="5497:134920" name="Frame 2147224369" x="84" y="17" width="118" height="38">
+          <text id="5497:134921" name="QQ音乐" x="0" y="0" width="17" height="19" hidden="true" />
+          <frame id="5497:134922" name="Frame 2134283688" x="0" y="0" width="118" height="38">
+            <text id="5497:134923" name="QQ音乐" x="0" y="0" width="110" height="19" />
+            <text id="5497:134924" name="u***@website.com" x="0" y="23" width="110" height="15" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5497:134925" name="Frame 2147224669" x="0" y="158" width="360" height="142.1999969482422">
+        <frame id="5497:134926" name="Component 70/管理" x="16" y="8" width="328" height="126.19999694824219">
+          <frame id="5497:134927" name="Frame 2147224629" x="16.600000381469727" y="16.599998474121094" width="147.39999389648438" height="93">
+            <frame id="5497:134928" name="Frame 2147224626" x="0" y="-0.034912109375" width="70" height="39">
+              <frame id="5497:134929" name="Frame 2147224649" x="0" y="0" width="70" height="22">
+                <text id="5497:134930" name="待更新" x="0" y="0" width="48" height="22" />
+                <instance id="5497:134931" name="Badge" x="52" y="2" width="18" height="18" />
+              </frame>
+              <text id="5497:134932" name="2个应用" x="0" y="24" width="70" height="15" />
+            </frame>
+            <frame id="5497:134933" name="Group 2134282704" x="0" y="50.965087890625" width="57.599609375" height="42.06982421875">
+              <rounded-rectangle id="5497:134934" name="抖音 App Logo" x="25.599609375" y="61.034912109375" width="32" height="32" />
+              <rounded-rectangle id="5497:134935" name="小红书 App Logo" x="0" y="50.965087890625" width="42" height="42" />
+            </frame>
+          </frame>
+          <instance id="5497:134936" name="DividerInRow" x="164" y="22.599998474121094" width="0.0000035406192182563245" height="81" />
+          <frame id="5497:134937" name="Frame 2147224627" x="164" y="16.599998474121094" width="163.39999389648438" height="93">
+            <frame id="5497:134938" name="Frame 2147224626" x="16" y="0" width="64" height="39">
+              <text id="5497:134939" name="下载管理" x="0" y="0" width="64" height="22" />
+              <text id="5497:134940" name="2个任务" x="0" y="24" width="64" height="15" />
+            </frame>
+            <frame id="5497:134941" name="Group 2134282704" x="16" y="51" width="58" height="42">
+              <instance id="5497:134942" name="Accessory/imageAppicon" x="42" y="61" width="31.999998092651367" height="31.999998092651367" />
+              <instance id="5497:134943" name="Accessory/imageAppicon" x="16" y="51" width="42" height="42" />
+            </frame>
+          </frame>
+          <instance id="5497:134944" name="DividerInRow" x="327.3999938964844" y="22.599998474121094" width="0.0000035406192182563245" height="81" />
+        </frame>
+      </frame>
+      <frame id="5497:134945" name="Frame 2147224708" x="0" y="300.20001220703125" width="360" height="127.19999694824219">
+        <frame id="5497:134946" name="空间清理" x="16" y="8" width="328" height="111.19999694824219">
+          <frame id="5497:134947" name="Frame 2147224626" x="16.600000381469727" y="16.600000381469727" width="294.79998779296875" height="22">
+            <text id="5497:134948" name="空间管理" x="0" y="0" width="64" height="22" />
+            <frame id="5497:134949" name="-SectionTitleBarRight / Disclosure" x="274.79998779296875" y="0" width="20" height="20">
+              <frame id="5497:134950" name="🟡 ButtonDisclosure" x="0" y="0" width="20" height="20">
+                <frame id="5497:134951" name="Frame 2117131923" x="0" y="0" width="20" height="20">
+                  <instance id="5497:134952" name="ic_chevron-right_outline" x="2" y="2" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="5497:134953" name="存储信息" x="16.600000381469727" y="54.599998474121094" width="294.79998779296875" height="40">
+            <frame id="5497:134954" name="Frame 2147224683" x="0" y="2" width="220.79998779296875" height="36">
+              <rounded-rectangle id="5497:134955" name="清理图标素材" x="0" y="0" width="36" height="36" />
+              <frame id="5497:134956" name="空间统计" x="46" y="0.5" width="174.79998779296875" height="35">
+                <frame id="5497:134957" name="Frame 2147224663" x="0" y="0" width="174.79998779296875" height="23">
+                  <frame id="5497:134958" name="Frame 2147224712" x="0" y="0.5" width="11" height="22">
+                    <text id="5497:134959" name="可清理空间" x="0" y="0" width="11" height="20" />
+                  </frame>
+                  <text id="5497:134960" name="可清理空间" x="13" y="4" width="161.79998779296875" height="15" />
+                </frame>
+                <text id="5497:134961" name="存储详情" x="0" y="23" width="174.79998779296875" height="12" />
+              </frame>
+            </frame>
+            <instance id="5497:134962" name="Button" x="228.79998779296875" y="4" width="66" height="32" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5497:134963" name="Frame 2147224706" x="0" y="427.4000244140625" width="360" height="155.1999969482422">
+        <frame id="5497:134964" name="Component 70/管理" x="16" y="8" width="328" height="139.1999969482422">
+          <frame id="5497:134965" name="Frame 2147224626" x="16.599998474121094" y="16.600000381469727" width="294.79998779296875" height="22">
+            <text id="5497:134966" name="我的小游戏" x="0" y="0" width="80" height="22" />
+            <frame id="5497:134967" name="-SectionTitleBarRight / Disclosure" x="274.79998779296875" y="0" width="20" height="20">
+              <frame id="5497:134968" name="🟡 ButtonDisclosure" x="0" y="0" width="20" height="20">
+                <frame id="5497:134969" name="Frame 2117131923" x="0" y="0" width="20" height="20">
+                  <instance id="5497:134970" name="ic_chevron-right_outline" x="2" y="2" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="5497:134971" name="Frame 2147224661" x="16.600000381469727" y="54.599998474121094" width="294.79998779296875" height="68">
+            <frame id="5497:134972" name="Frame 2147224653" x="0" y="0.75" width="58.959999084472656" height="66.5">
+              <instance id="5497:134973" name="小游戏图标" x="8.479999542236328" y="0" width="42" height="40.5" />
+              <text id="5497:134974" name="qq" x="0" y="51.5" width="58.959999084472656" height="15" />
+            </frame>
+            <frame id="5497:134975" name="Frame 2147224654" x="58.959999084472656" y="0" width="58.959999084472656" height="68">
+              <instance id="5497:134976" name="小游戏图标" x="8.479999542236328" y="0" width="42" height="42" />
+              <text id="5497:134977" name="qq" x="0" y="53" width="58.959999084472656" height="15" />
+            </frame>
+            <frame id="5497:134978" name="Frame 2147224655" x="117.91999816894531" y="0.75" width="58.96000289916992" height="66.5">
+              <instance id="5497:134979" name="小游戏图标" x="8.480001449584961" y="0" width="42" height="40.5" />
+              <text id="5497:134980" name="qq" x="0" y="51.5" width="58.96000289916992" height="15" />
+            </frame>
+            <frame id="5497:134981" name="Frame 2147224656" x="176.8800048828125" y="0.75" width="58.959999084472656" height="66.5">
+              <instance id="5497:134982" name="小游戏图标" x="8.479999542236328" y="0" width="42" height="40.5" />
+              <text id="5497:134983" name="qq" x="0" y="51.5" width="58.959999084472656" height="15" />
+            </frame>
+            <frame id="5497:134984" name="Frame 2147224657" x="235.83999633789062" y="0.75" width="58.959999084472656" height="66.5">
+              <instance id="5497:134985" name="小游戏图标" x="8.479999542236328" y="0" width="42" height="40.5" />
+              <text id="5497:134986" name="qq" x="0" y="51.5" width="58.959999084472656" height="15" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5497:134987" name="Frame 2147224707" x="0" y="582.6000366210938" width="360" height="207.70599365234375">
+        <frame id="5497:134988" name="Component 70/管理" x="16" y="8" width="328" height="191.70599365234375">
+          <frame id="5497:134989" name="Frame 2147224626" x="16.599998474121094" y="16.600000381469727" width="294.79998779296875" height="22">
+            <text id="5497:134990" name="我的壁纸" x="0" y="0" width="64" height="22" />
+            <frame id="5497:134991" name="-SectionTitleBarRight / Disclosure" x="274.79998779296875" y="0" width="20" height="20">
+              <frame id="5497:134992" name="🟡 ButtonDisclosure" x="0" y="0" width="20" height="20">
+                <frame id="5497:134993" name="Frame 2117131923" x="0" y="0" width="20" height="20">
+                  <instance id="5497:134994" name="ic_chevron-right_outline" x="2" y="2" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="5497:134995" name="Frame 2147224661" x="16.600000381469727" y="54.599998474121094" width="294.79998779296875" height="120.50599670410156">
+            <rounded-rectangle id="5497:134996" name="Rectangle 3467705" x="0" y="0" width="67.69999694824219" height="120.50599670410156" />
+            <rounded-rectangle id="5497:134997" name="Rectangle 3467706" x="75.69999694824219" y="0" width="67.69999694824219" height="120.50599670410156" />
+            <rounded-rectangle id="5497:134998" name="Rectangle 3467707" x="151.39999389648438" y="0" width="67.69999694824219" height="120.50599670410156" />
+            <rounded-rectangle id="5497:134999" name="Rectangle 3467708" x="227.09999084472656" y="0" width="67.69999694824219" height="120.50599670410156" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5497:135000" name="Frame 2147224483" x="0" y="790.3060302734375" width="360" height="201.1999969482422">
+        <frame id="5497:135001" name="Component 70/管理" x="16" y="8" width="328" height="185.1999969482422">
+          <frame id="5497:135002" name="Frame 2147224626" x="0.600006103515625" y="12.599998474121094" width="326.79998779296875" height="22">
+            <text id="5497:135003" name="其他服务" x="16" y="0" width="64" height="22" />
+          </frame>
+          <frame id="5497:135004" name="Frame 2147224634" x="0.600006103515625" y="50.599998474121094" width="326.79998779296875" height="53">
+            <frame id="5497:135005" name="Frame 2147224635" x="0" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135006" name="VIP俱乐部 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135008" name="VIP俱乐部" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+            <frame id="5497:135009" name="Frame 2147224631" x="81.69999694824219" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135010" name="clock-counter-clockwise 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135012" name="安装历史" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+            <frame id="5497:135013" name="Frame 2147224637" x="163.39999389648438" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135014" name="我的收藏 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135016" name="我的收藏" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+            <frame id="5497:135017" name="Frame 2147224630" x="245.09999084472656" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135018" name="我的预约 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135020" name="我的预约" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+          </frame>
+          <frame id="5497:135021" name="Frame 2147224635" x="0.600006103515625" y="119.5999984741211" width="326.79998779296875" height="53">
+            <frame id="5497:135022" name="Frame 2147224632" x="0" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135023" name="应用备份 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135025" name="应用备份" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+            <frame id="5497:135026" name="Frame 2147224636" x="81.69999694824219" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135027" name="我的消息 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135029" name="我的消息" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+            <frame id="5497:135030" name="Frame 2147224635" x="163.39999389648438" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135031" name="意见反馈 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135033" name="意见反馈" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+            <frame id="5497:135034" name="Frame 2147224633" x="245.09999084472656" y="0" width="81.69999694824219" height="53">
+              <frame id="5497:135035" name="检查更新 1" x="26.849998474121094" y="0" width="28" height="28" />
+              <text id="5497:135037" name="检查更新" x="0" y="38" width="81.69999694824219" height="15" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <instance id="5497:135038" name="应用列表组" x="0" y="991.5060424804688" width="360" height="288" />
+    </frame>
+    <frame id="5497:135039" name="P-BottomNavigationBar" x="0" y="1288" width="360" height="76">
+      <instance id="5497:135040" name="ScrollOverlay-Bottom-to-Top" x="0" y="-12.009765625" width="360" height="88" />
+      <frame id="5497:135041" name="-BottomNavigationBar-element" x="20" y="0" width="320" height="56">
+        <instance id="5497:135042" name="-BottomNavigationltem" x="4" y="4" width="56" height="48" />
+        <instance id="5497:135043" name="-BottomNavigationltem" x="68" y="4" width="56" height="48" />
+        <instance id="5497:135044" name="-BottomNavigationltem" x="132" y="4" width="56" height="48" />
+        <instance id="5497:135045" name="-BottomNavigationltem" x="196" y="4" width="56" height="48" />
+        <instance id="5497:135046" name="-BottomNavigationltem" x="260" y="4" width="56" height="48" />
+      </frame>
+      <instance id="5497:135047" name="HomeIndicator" x="0" y="60" width="360" height="16" />
+    </frame>
+    <frame id="5497:135048" name="Frame 2147224704" x="0" y="0" width="360" height="86">
+      <instance id="5497:135049" name="Status Bar" x="0" y="0" width="360" height="30.000001907348633" />
+      <frame id="5497:135050" name="Frame 2090052526" x="0" y="30" width="360" height="56">
+        <frame id="5497:135051" name="Frame 2147224479" x="256" y="8" width="88" height="40">
+          <frame id="5497:135052" name=".search_s" x="0" y="0" width="40" height="40">
+            <instance id="5497:135053" name="icon" x="8" y="8" width="23.999998092651367" height="23.999998092651367" />
+          </frame>
+          <frame id="5497:135054" name=".search_s" x="48" y="0" width="40" height="40">
+            <instance id="5497:135055" name="ic_settings_outline" x="8" y="8" width="24" height="24" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <instance id="3291:103031" name="P-BottomNavigationBar" x="0" y="1101" width="360" height="88" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

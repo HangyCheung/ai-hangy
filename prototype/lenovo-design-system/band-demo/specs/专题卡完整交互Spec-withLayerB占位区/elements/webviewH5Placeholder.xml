@@ -1,0 +1,47 @@
+<!--
+  Layer B WebView H5 占位区 Spec
+  ─────────────────────────────────
+  安卓端此处加载 WebView，内容是 H5 页面。
+  H5 页面规范见：专题卡LayerB-DetailPage-Spec
+-->
+<element id="webviewH5Placeholder" name="LayerB-WebViewH5占位区" version="1.0">
+  <description>
+    专题卡 Layer B 区域。由安卓 WebView 加载 H5 页面。
+    展开时 marginTop = originRect.height → marginTop = 0（贴 hero 下方）。
+  </description>
+
+  <position>
+    <container name="Shell" desc="position:fixed, flex column"/>
+    <parent name="ScrollArea" desc="flex:1, overflow-y:auto"/>
+    <siblingBefore name="LayerA.Hero" desc="绝对定位 hero, height=originRect.height"/>
+  </position>
+
+  <rendering>
+    <timeline>
+      <t="0" name="init">
+        <prop name="marginTop" value="originRect.height px" desc="LayerA 下方，动画期间隐藏"/>
+      </t>
+      <t="400ms" name="expand-complete">
+        <prop name="marginTop" value="0" desc="贴 hero 底部，正常展示"/>
+      </t>
+      <t="close-start" name="close-pre">
+        <prop name="marginTop" value="originRect.height px" desc="避免 body 跳动"/>
+      </t>
+    </timeline>
+  </rendering>
+
+  <webviewH5Content>
+    <description>
+      H5 页面即「专题卡LayerB-DetailPage-Spec」包中的完整页面。
+      包含三个模块：前言、内容、底部独立应用。
+      展开后不显示底部导航栏。
+      浮层应用卡片(FloatingAppCard) 由原生层实现。
+    </description>
+    <reference package="专题卡LayerB-DetailPage-Spec"/>
+  </webviewH5Content>
+
+  <css>
+    <prop name="background" value="transparent (继承 shell)"/>
+    <prop name="width" value="100%"/>
+  </css>
+</element>

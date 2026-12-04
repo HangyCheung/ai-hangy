@@ -1,0 +1,13 @@
+# 构建产物与依赖：全部可由源码重建，不纳入 git。
+# 注意：generated/packages/*.zip 每次构建的字节都不同（zip 内含时间戳），
+# 纳入版本库会在每次构建后产生大量二进制变更，因此整体忽略。
+node_modules/
+dist/
+# 真机预览的嵌入页：band-demo/ 的构建产物（npm run build:band-demo），
+# 源码在 band-demo/，产物可由源码重建，不进版本库。
+public/band-demo
+generated/
+output/
+.vite/
+.vite-cache/
+*.log

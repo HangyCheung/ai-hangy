@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Figma 6189:127597: Tag recommendation corner label. -->
+    <dimen name="tag_recommend_width">26dp</dimen>
+<string name="button_icon">Button icon</string>
+    <dimen name="mw_button_icon_text_s">67dp</dimen>
+    <dimen name="mw_button_icon_text_m">87dp</dimen>
+    <dimen name="mw_button_l">150dp</dimen>
+    <dimen name="width_button_link_s">86dp</dimen>
+    <dimen name="width_button_link_s_chevron">98dp</dimen>
+    <dimen name="width_button_link_m">97dp</dimen>
+    <dimen name="width_button_link_m_chevron">111dp</dimen>
+    <dimen name="width_button_progress">320dp</dimen>
+    <dimen name="width_button_progress_half">160dp</dimen>
+    <dimen name="width_button_progress_text_offset_half">-80dp</dimen>
+    <dimen name="height_button_progress">48dp</dimen>
+    <dimen name="badge_dot_size">8dp</dimen>
+    <dimen name="badge_height">18dp</dimen>
+    <dimen name="badge_min_width">16dp</dimen>
+    <dimen name="badge_width_single">18dp</dimen>
+    <dimen name="badge_width_double">22dp</dimen>
+    <dimen name="badge_width_wide">29dp</dimen>
+    <dimen name="badge_width_more">21dp</dimen>
+    <!-- Typography styles are Android delivery styles built from the latest font resources. -->
+<style name="Type.Display2.Bold"><item name="android:textSize">40sp</item><item name="android:lineHeight">50sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Display2.Regular"><item name="android:textSize">40sp</item><item name="android:lineHeight">50sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Display1.Bold"><item name="android:textSize">32sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Display1.Regular"><item name="android:textSize">32sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Title4.Bold"><item name="android:textSize">24sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Title4.Regular"><item name="android:textSize">24sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Title3.Bold"><item name="android:textSize">20sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Title3.Regular"><item name="android:textSize">20sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Title2.Bold"><item name="android:textSize">18sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Title2.Regular"><item name="android:textSize">18sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Title1.Bold"><item name="android:textSize">16sp</item><item name="android:lineHeight">22sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Title1.Regular"><item name="android:textSize">16sp</item><item name="android:lineHeight">22sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Subtitle3.Bold"><item name="android:textSize">14sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Subtitle3.Regular"><item name="android:textSize">14sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Subtitle2.Bold"><item name="android:textSize">12sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Subtitle2.Regular"><item name="android:textSize">12sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Subtitle1.Bold"><item name="android:textSize">10sp</item><item name="android:lineSpacingMultiplier">1.2</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Subtitle1.Regular"><item name="android:textSize">10sp</item><item name="android:lineSpacingMultiplier">1.2</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Button3.Bold"><item name="android:textSize">16sp</item><item name="android:lineHeight">22sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Button3.Regular"><item name="android:textSize">16sp</item><item name="android:lineHeight">22sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Button2.Bold"><item name="android:textSize">14sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Button2.Regular"><item name="android:textSize">14sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Button1.Bold"><item name="android:textSize">12sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Button1.Regular"><item name="android:textSize">12sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Body2.Bold"><item name="android:textSize">16sp</item><item name="android:lineSpacingMultiplier">1.5</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Body2.Regular"><item name="android:textSize">16sp</item><item name="android:lineSpacingMultiplier">1.5</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Body1.Bold"><item name="android:textSize">14sp</item><item name="android:lineSpacingMultiplier">1.5</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Body1.Regular"><item name="android:textSize">14sp</item><item name="android:lineSpacingMultiplier">1.5</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Tabs2.Bold"><item name="android:textSize">16sp</item><item name="android:lineHeight">22sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Tabs2.Regular"><item name="android:textSize">16sp</item><item name="android:lineHeight">22sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.Tabs1.Bold"><item name="android:textSize">12sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.Tabs1.Regular"><item name="android:textSize">12sp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.RankingCard.Title"><item name="android:textSize">16dp</item><item name="android:lineHeight">22dp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.RankingCard.Name"><item name="android:textSize">16dp</item><item name="android:lineHeight">22dp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">600</item></style>
+<style name="Type.RankingCard.Description"><item name="android:textSize">12dp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+<style name="Type.RankingCard.Action"><item name="android:textSize">12dp</item><item name="android:fontFamily">HYQiHei</item><item name="android:textFontWeight">400</item></style>
+</resources>

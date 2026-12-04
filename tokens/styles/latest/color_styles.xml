@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paint-styles>
+  <paint-style name="gradient_button_line"
+    source-name="gradient/button_line"
+    description="White button transition">
+    <gradient type="radial">
+      <stop position="0" color="#FFFFFFFF"/>
+      <stop position="1" color="#33FFFFFF"/>
+    </gradient>
+  </paint-style>
+
+  <paint-style name="gradient_functional_button"
+    source-name="gradient/functional_button">
+    <gradient type="linear">
+      <stop position="0" color="#8C8F9BB2"/>
+      <stop position="1" color="#FF8F9BB2"/>
+    </gradient>
+  </paint-style>
+
+  <paint-style name="gradient_ai_tag"
+    source-name="gradient/ai_tag">
+    <gradient type="radial">
+      <stop position="0.443" color="#FF000000"/>
+      <stop position="0.7765" color="#FF00577F"/>
+      <stop position="0.8998" color="#FF19CB81"/>
+      <stop position="1" color="#FFB9FF36"/>
+    </gradient>
+  </paint-style>
+
+  <paint-style name="gradient_input_bar"
+    source-name="gradient/input_bar">
+    <gradient type="linear">
+      <stop position="0" color="#FF0D72FF"/>
+      <stop position="0.3269" color="#FF02C376"/>
+    </gradient>
+  </paint-style>
+
+  <paint-style name="gradient_loading_1"
+    source-name="gradient/loading_1"
+    description="Download progress">
+    <gradient type="angular">
+      <stop position="0" color="#0002C376"/>
+      <stop position="0.5" color="#8002C376"/>
+      <stop position="1" color="#FF02C376"/>
+    </gradient>
+  </paint-style>
+
+  <paint-style name="gradient_loading_2"
+    source-name="gradient/loading_2">
+    <gradient type="radial">
+      <stop position="0.5794" color="#0002C376"/>
+      <stop position="1" color="#2602C376"/>
+    </gradient>
+  </paint-style>
+
+  <paint-style name="gradient_floating_panel"
+    source-name="gradient/floating_panel"
+    description="Bottom navigation bar and top search bar">
+    <gradient type="linear">
+      <stop position="0" color="#FAFFFFFF"/>
+      <stop position="1" color="#D9FFFFFF"/>
+    </gradient>
+  </paint-style>
+</paint-styles>

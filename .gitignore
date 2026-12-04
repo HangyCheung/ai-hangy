@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Figma exports
+*.fig.bak
+
+# Temp files
+*.tmp
+
+# Codex Agent lark skills (dynamically installed per workspace)
+.agents/skills/lark-*
+
+# Codex / Playwright runtime state
+.playwright-cli/
+.codex_tmp/
+
+# TianxiBot agent local state (per-workspace plugin config, not a deliverable)
+.tianxibot/
+
+# Agent-generated probe screenshots at repo root
+/y1*.png
+/y2*.png
+
+# Agent verification screenshots / probes (rebuildable, not deliverables)
+/.dp-frame
+/.dp-shots/
+/.verify-live-*.png
+/prototype/lenovo-design-system/.verify-live-*.png
+/prototype/lenovo-design-system/check-dp.tmp.*
+/prototype/lenovo-design-system/scripts/tmp-*
+
+# Temp / generated working dirs
+/output/
+/tmp/
+/_work/
+.tmp_pinterest_evidence/
+
+# Auth screenshots (contain QR codes)
+feishu_auth_qr.png
+feishu-doc-auth.png
+lark-auth-qr.png

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>卡片数量不足 · 对齐效果</title>
+  <link rel="stylesheet" href="./tokens.css" />
+  <link rel="stylesheet" href="./app.css" />
+  <style>
+    body { margin: 0; background: var(--color-ui-basic-bg-base-2); color: var(--color-ui-basic-text-1); font-family: var(--font-system); }
+    .sd-page { max-width: 1560px; margin: 0 auto; padding: 32px 24px 48px; }
+    .sd-page h1 { margin: 0 0 8px; font-size: 24px; }
+    .sd-page > p { margin: 0 0 28px; color: var(--color-ui-basic-text-2); font-size: 13px; line-height: 1.7; }
+    .sd-grid { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+    .sd-panel { width: 360px; background: var(--color-ui-basic-bg-base-1); border: 1px solid var(--color-ui-basic-line-1); border-radius: 16px; overflow: hidden; }
+    .sd-head { padding: 18px 16px 0; }
+    .sd-head strong { display: block; font-size: 14px; }
+    .sd-head small { display: block; margin-top: 4px; color: var(--color-ui-basic-text-2); font-size: 12px; line-height: 1.5; }
+    .sd-frame { width: 360px; overflow: hidden; }
+    .sd-titlebar { display: flex; align-items: center; justify-content: space-between; height: 40px; padding: 0 14px 0 16px; }
+    .sd-titlebar h3 { margin: 0; font-size: 16px; font-weight: 600; }
+    .sd-titlebar span { color: var(--color-ui-basic-text-2); font-size: 12px; }
+    .sd-note { padding: 12px 16px 18px; color: var(--color-ui-basic-text-2); font-size: 12px; line-height: 1.6; }
+    .sd-empty { display: grid; width: 360px; min-height: 176px; box-sizing: border-box; padding: 16px 16px 20px; place-items: center; color: var(--color-ui-basic-text-3); font-size: 12px; }
+    .sd-empty i { display: block; width: 328px; height: 110px; border: 1px dashed var(--color-ui-basic-line-3); border-radius: var(--android-r-l1); }
+    .sd-rule { margin-top: 28px; padding: 16px 18px; border-radius: 12px; background: var(--color-ui-basic-bg-base-1); border: 1px solid var(--color-ui-basic-line-1); color: var(--color-ui-basic-text-2); font-size: 13px; line-height: 1.8; }
+    .sd-rule b { color: var(--color-ui-basic-text-1); }
+
+    .sd-live { margin-top: 28px; padding: 18px; border: 1px solid var(--color-ui-basic-line-1); border-radius: 16px; background: var(--color-ui-basic-bg-base-1); }
+    .sd-live h2 { margin: 0 0 6px; font-size: 18px; }
+    .sd-live p { margin: 0 0 14px; color: var(--color-ui-basic-text-2); font-size: 13px; line-height: 1.6; }
+    .sd-live input[type="range"] { width: 100%; max-width: 1280px; }
+    .sd-live-readout { margin: 10px 0 14px; font-family: var(--font-mono); font-size: 13px; color: var(--color-ui-basic-text-1); }
+    .sd-live-scroll { overflow-x: auto; padding-bottom: 8px; }
+    .sd-live-frame { width: 360px; margin: 0 auto; overflow: hidden; border-radius: 12px; background: var(--color-ui-basic-bg-base-1); }
+
+    .sd-pad { margin-top: 28px; padding: 18px; border: 1px solid var(--color-ui-basic-line-1); border-radius: 16px; background: var(--color-ui-basic-bg-base-1); }
+    .sd-pad h2 { margin: 0 0 6px; font-size: 18px; }
+    .sd-pad p { margin: 0 0 14px; color: var(--color-ui-basic-text-2); font-size: 13px; line-height: 1.6; }
+    .sd-pad-scroll { overflow-x: auto; }
+    .sd-pad-frame { width: 800px; margin: 0 auto; overflow: hidden; border-radius: 12px; background: var(--color-ui-basic-bg-base-1); }
+  </style>
+</head>
+<body>
+  <main class="sd-page">
+    <h1>卡片数量不足 · 对齐效果</h1>
+    <p>以田字格卡组为例，Phone 360 的设计完整展示数为 N=2（2.1 档）。下面分别模拟实际只有 1 张、2 张、3 张和 0 张。</p>
+    <section class="sd-grid">
+      <article class="sd-panel">
+        <div class="sd-head"><strong>1 张 &lt; N</strong><small>保持设计卡宽 160dp，从 16dp 起始边距左对齐；不拉伸、不补占位</small></div>
+        <div class="sd-frame">
+          <div class="sd-titlebar"><h3>热门专区</h3><span>更多 ›</span></div>
+          <div class="dp-grid-banner-track" data-partial="true" style="--dp-card-count:2">
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-red-2);--grid-banner-to:var(--color-functional-blue-2)">
+              <span class="card-group-grid-banner-title">游戏专区</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-01.png" alt="" /></span>
+            </article>
+          </div>
+        </div>
+        <div class="sd-note">n=1：卡片仍按 160dp 绘制，从 16dp 起始边距左对齐；右侧留白，不补占位。</div>
+      </article>
+
+      <article class="sd-panel">
+        <div class="sd-head"><strong>2 张 = N</strong><small>正好铺满，不强行露边</small></div>
+        <div class="sd-frame">
+          <div class="sd-titlebar"><h3>热门专区</h3><span>更多 ›</span></div>
+          <div class="dp-grid-banner-track" style="--dp-card-count:2">
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-red-2);--grid-banner-to:var(--color-functional-blue-2)">
+              <span class="card-group-grid-banner-title">游戏专区</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-01.png" alt="" /></span>
+            </article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-purple-2);--grid-banner-to:var(--color-functional-blue-2)">
+              <span class="card-group-grid-banner-title">新游首发</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-02.png" alt="" /></span>
+            </article>
+          </div>
+        </div>
+        <div class="sd-note">n=N：两张卡正好填满内容区；末张后面没有内容，露边为 0。</div>
+      </article>
+
+      <article class="sd-panel">
+        <div class="sd-head"><strong>3 张 &gt; N</strong><small>按设计卡宽，下一张露 8dp</small></div>
+        <div class="sd-frame">
+          <div class="sd-titlebar"><h3>热门专区</h3><span>更多 ›</span></div>
+          <div class="dp-grid-banner-track" style="--dp-card-count:2">
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-red-2);--grid-banner-to:var(--color-functional-blue-2)">
+              <span class="card-group-grid-banner-title">游戏专区</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-01.png" alt="" /></span>
+            </article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-purple-2);--grid-banner-to:var(--color-functional-blue-2)">
+              <span class="card-group-grid-banner-title">新游首发</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-02.png" alt="" /></span>
+            </article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-orange-2);--grid-banner-to:var(--color-functional-red-2)">
+              <span class="card-group-grid-banner-title">应用专区</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-03.png" alt="" /></span>
+            </article>
+          </div>
+        </div>
+        <div class="sd-note">n&gt;N：保持设计卡宽 160dp，第三张露出 screen_margin / 2 = 8dp。</div>
+      </article>
+
+      <article class="sd-panel">
+        <div class="sd-head"><strong>0 张</strong><small>整段不渲染，不留空标题</small></div>
+        <div class="sd-frame">
+          <div class="sd-empty"><div><i></i><div style="margin-top:10px;text-align:center">模块不出现（标题与轨道都不渲染）</div></div></div>
+        </div>
+        <div class="sd-note">n=0：没有内容时不生成空轨道和空标题，避免出现半截空位。</div>
+      </article>
+    </section>
+
+
+    <section class="sd-pad">
+      <h2>Pad 竖屏 800 · 只有 1 张</h2>
+      <p>卡宽由 800dp 容器实时算出：<code>(800 − 30 − 4×16 − 14) ÷ 4 = 172.75 → 取整 173dp</code>；从 30dp 起始边距左对齐，不拉伸、不补占位。</p>
+      <div class="sd-pad-scroll">
+        <div class="sd-pad-frame">
+          <div class="sd-titlebar"><h3>热门专区</h3><span>更多 ›</span></div>
+          <div class="dp-grid-banner-track" data-partial="true" style="--dp-screen-margin:30px;--dp-grid-gap:16px;--dp-card-count:4">
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-red-2);--grid-banner-to:var(--color-functional-blue-2);flex:0 0 173px;width:173px">
+              <span class="card-group-grid-banner-title">游戏专区</span>
+              <span class="card-group-grid-banner-art"><img src="./assets/material-01.png" alt="" /></span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sd-live">
+      <h2>宽度变化时，卡宽是算出来的</h2>
+      <p>拖动滑块改变容器宽度。360 / 800 / 1280 只是三档参考值，中间宽度会按同一公式实时重算。</p>
+      <input id="sd-width" type="range" min="360" max="1280" step="1" value="360" aria-label="预览宽度" />
+      <div class="sd-live-readout" id="sd-live-readout"></div>
+      <div class="sd-live-scroll">
+        <div class="sd-live-frame" id="sd-live-frame">
+          <div class="sd-titlebar"><h3>热门专区</h3><span>更多 ›</span></div>
+          <div class="dp-grid-banner-track" id="sd-live-track" style="--dp-card-count:2">
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-red-2);--grid-banner-to:var(--color-functional-blue-2)"><span class="card-group-grid-banner-title">游戏专区</span><span class="card-group-grid-banner-art"><img src="./assets/material-01.png" alt="" /></span></article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-purple-2);--grid-banner-to:var(--color-functional-blue-2)"><span class="card-group-grid-banner-title">新游首发</span><span class="card-group-grid-banner-art"><img src="./assets/material-02.png" alt="" /></span></article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-orange-2);--grid-banner-to:var(--color-functional-red-2)"><span class="card-group-grid-banner-title">应用专区</span><span class="card-group-grid-banner-art"><img src="./assets/material-03.png" alt="" /></span></article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-vividred-2);--grid-banner-to:var(--color-functional-yellow-2)"><span class="card-group-grid-banner-title">会员福利</span><span class="card-group-grid-banner-art"><img src="./assets/material-04.png" alt="" /></span></article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-green-2);--grid-banner-to:var(--color-functional-teal-2)"><span class="card-group-grid-banner-title">安全专区</span><span class="card-group-grid-banner-art"><img src="./assets/material-05.png" alt="" /></span></article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-teal-2);--grid-banner-to:var(--color-functional-blue-2)"><span class="card-group-grid-banner-title">爱心公益</span><span class="card-group-grid-banner-art"><img src="./assets/material-06.png" alt="" /></span></article>
+            <article class="card-group-grid-banner" style="--grid-banner-from:var(--color-functional-blue-2);--grid-banner-to:var(--color-functional-purple-2)"><span class="card-group-grid-banner-title">AI 专区</span><span class="card-group-grid-banner-art"><img src="./assets/material-07.png" alt="" /></span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="sd-rule">
+      <b>规则顺序：</b>先按 N+1 补足数据（池子不够时循环复用，不补假卡）→ 数量不足时保持设计卡宽、左对齐、右侧留白，不拉伸也不补占位 → 数量刚好 N 张时正好铺满、不强行露边 → 0 张时整段不渲染。
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var slider = document.getElementById('sd-width');
+      var frame = document.getElementById('sd-live-frame');
+      var track = document.getElementById('sd-live-track');
+      var out = document.getElementById('sd-live-readout');
+      function update() {
+        var w = Number(slider.value);
+        var pad = w >= 600;
+        var wide = w >= 1080;
+        var count = wide ? 6 : (pad ? 4 : 2);
+        var cols = wide ? '6.1' : (pad ? '4.1' : '2.1');
+        var margin = pad ? 30 : 16;
+        var gap = pad ? 16 : 8;
+        var peek = pad ? 15 : 8;
+        frame.style.width = w + 'px';
+        track.style.setProperty('--dp-screen-margin', margin + 'px');
+        track.style.setProperty('--dp-grid-gap', gap + 'px');
+        track.style.setProperty('--dp-card-count', count);
+        var card = (w - margin - count * gap - peek) / count;
+        out.textContent = w + 'dp · ' + cols + ' 档 · 卡宽 ' + card.toFixed(2) + 'dp · 露边 ' + peek + 'dp · 间距 ' + gap + 'dp';
+      }
+      slider.addEventListener('input', update);
+      update();
+    })();
+  </script>
+</body>
+</html>

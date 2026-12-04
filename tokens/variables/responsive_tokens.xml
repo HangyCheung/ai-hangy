@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- font_size/list_secondary -->
+    <dimen name="font_size_list_secondary_phone">12sp</dimen>
+    <dimen name="font_size_list_secondary_pad">14sp</dimen>
+
+    <!-- font_size/list_primary -->
+    <dimen name="font_size_list_primary_phone">16sp</dimen>
+    <dimen name="font_size_list_primary_pad">18sp</dimen>
+
+    <!-- height/list_item -->
+    <dimen name="height_list_item_phone">26dp</dimen>
+    <dimen name="height_list_item_pad">32dp</dimen>
+
+    <!-- spacing/list_item_padding -->
+    <dimen name="spacing_list_item_padding_phone">8dp</dimen>
+    <dimen name="spacing_list_item_padding_pad">16dp</dimen>
+
+    <!-- spacing/app_item_padding -->
+    <dimen name="spacing_app_item_padding_phone">8dp</dimen>
+    <dimen name="spacing_app_item_padding_pad">14dp</dimen>
+
+    <!-- spacing/app_grid_padding -->
+    <dimen name="spacing_app_grid_padding_phone">4dp</dimen>
+    <dimen name="spacing_app_grid_padding_pad">18dp</dimen>
+
+    <!-- spacing/app_group_padding -->
+    <dimen name="spacing_app_group_padding_phone">14dp</dimen>
+    <dimen name="spacing_app_group_padding_pad">30dp</dimen>
+
+    <!-- spacing/screen_margin -->
+    <dimen name="spacing_screen_margin_phone">16dp</dimen>
+    <dimen name="spacing_screen_margin_pad">30dp</dimen>
+
+    <!-- spacing/list_item_gap -->
+    <dimen name="spacing_list_item_gap_phone">8dp</dimen>
+    <dimen name="spacing_list_item_gap_pad">16dp</dimen>
+</resources>

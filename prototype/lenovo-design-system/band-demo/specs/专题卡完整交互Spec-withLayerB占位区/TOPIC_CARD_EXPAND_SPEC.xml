@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spec id="topic-card-expand" version="2.0.0"
+  description="专题卡完整交互规范 — 卡片(TopicFeaturedCard) → 点击展开 → Shell 膨胀 → WebView H5 LayerB → 收起动画 + 下拉手势 + ESC关闭"
+  appliesTo="topic-featured-m, all topic cards with slide animation mode">
+
+  <!-- ===================================================================== -->
+  <!--  SOURCE REFERENCES                                                    -->
+  <!-- ===================================================================== -->
+  <sourceFiles>
+    <file path="src/components/band-grid/cards.tsx" lines="197-252" role="card-press-interaction"/>
+    <file path="src/components/band-grid/cards.tsx" lines="520-560" role="TopicFeaturedCard-component"/>
+    <file path="src/components/band-grid/cards.tsx" lines="603-614" role="TopicCard-dispatcher"/>
+    <file path="src/components/band-grid/cards.module.css" lines="1-16" role="card-base"/>
+    <file path="src/components/band-grid/cards.module.css" lines="450-458" role="topicCardFeatured-base"/>
+    <file path="src/components/band-grid/cards.module.css" lines="527-533" role="heroImage"/>
+    <file path="src/components/band-grid/cards.module.css" lines="771-837" role="topicText-styles"/>
+    <file path="src/components/band-grid/cards.module.css" lines="788-894" role="topicFeaturedStage+footer+icons"/>
+    <file path="src/components/band-grid/TopicCardExpandSlide.tsx" lines="1-691" role="expand-slide-animation"/>
+    <file path="src/components/band-grid/TopicCardExpandSlide.module.css" lines="1-158" role="shell+backdrop+hero+close-btn"/>
+    <file path="src/components/band-grid/TopicExpandContext.tsx" lines="1-102" role="expand-state-CE-text"/>
+    <file path="src/tokens/index.ts" lines="298-318" role="breakpoints"/>
+    <file path="src/styles/global.css" lines="56-66" role="CSS-variables"/>
+  </sourceFiles>
+
+  <!-- ===================================================================== -->
+  <!--  1. ANIMATION CONSTANTS                                                -->
+  <!-- ===================================================================== -->
+  <constants>
+    <constant name="OPEN_MS" value="400" unit="ms" desc="Shell 展开时长"/>
+    <constant name="CLOSE_MS" value="500" unit="ms" desc="Shell 收起时长"/>
+    <constant name="RUBBER_MS" value="300" unit="ms" desc="下拉回弹时长"/>
+    <constant name="DISMISS_DISTANCE" value="100" unit="px" desc="下拉触发关闭阈值"/>
+    <constant name="DISMISS_VELOCITY" value="0.45" unit="px/ms" desc="速度触发关闭阈值"/>
+    <constant name="CARD_RADIUS" value="16" unit="px" desc="卡片/Shell 圆角"/>
+    <constant name="RADIUS_END_OFFSET" value="0.7" unit="0-1" desc="圆角收至0的时间点比例"/>
+    <constant name="SHELL_FADE_OUT_MS" value="180" unit="ms" desc="Shell 关闭末尾淡出时长"/>
+    <constant name="PRESS_SCALE" value="0.96" unit="ratio" desc="卡片下压缩放比例"/>
+    <constant name="REDUCED_MOTION_MS" value="2" unit="ms" desc="reduced-motion 动画时长"/>
+  </constants>
+
+  <!-- ===================================================================== -->
+  <!--  2. EASING CURVES                                                      -->
+  <!-- ===================================================================== -->
+  <easings>
+    <easing name="OPEN_SHELL_EASE" value="cubic-bezier(0, 0, 0.2, 1)" usage="Shell 几何展开"/>
+    <easing name="CLOSE_EASE" value="cubic-bezier(0.22, 1, 0.36, 1)" usage="Shell 收起、LayerA 收缩"/>
+    <easing name="SPRING_EASE" value="cubic-bezier(0.22, 1, 0.36, 1)" usage="下拉回弹"/>
+    <easing name="BODY_REVEAL_EASE" value="ease-in" usage="LayerB opacity 0→1, 200ms"/>
+    <easing name="FADE_OUT_EASE" value="ease-out" usage="Shell opacity 1→0, 180ms"/>
+    <easing name="BACKDROP_EASE" value="ease" usage="Backdrop CSS transition 0.28s"/>
+    <easing name="PRESS_EASE" value="cubic-bezier(0.22, 1, 0.36, 1)" usage="卡片 press scale, 180ms"/>
+  </easings>
+
+  <!-- ===================================================================== -->
+  <!--  3. SHADOWS                                                            -->
+  <!-- ===================================================================== -->
+  <shadows>
+    <shadow name="SHELL_BOX_SHADOW" value="0 24px 60px 0 rgba(0, 0, 0, 0.18)" usage="全屏 Shell"/>
+    <shadow name="FLOAT_BOX_SHADOW" value="0 8px 48px rgba(0,0,0,0.25)" usage="浮窗 Shell"/>
+    <shadow name="HANDOFF_BOX_SHADOW" value="0 2px 20px 4px rgba(0, 0, 0, 0.05)" usage="卡片层级/收起终点"/>
+    <shadow name="CARD_BOX_SHADOW" value="0 2px 20px rgba(0, 0, 0, 0.05)" usage="M卡常态阴影"/>
+  </shadows>
+
+  <!-- ===================================================================== -->
+  <!--  4. VIEWPORT ADAPTATION                                                -->
+  <!-- ===================================================================== -->
+  <adaptation>
+    <breakpoints source="tokens/index.ts:298-318">
+      <breakpoint name="1col" value="≤600px" desc="getColCount(vw) === 1"/>
+      <breakpoint name="3col" value="601-1199px" desc="getColCount(vw) === 3"/>
+      <breakpoint name="7col" value="≥1200px" desc="getColCount(vw) === 7"/>
+    </breakpoints>
+
+    <mode name="fullscreen" appliesWhen="getColCount(vw) === 1">
+      <geometry>
+        <dim name="floatW" value="vw (100vw)"/>
+        <dim name="floatH" value="vh (100vh)"/>
+        <dim name="floatTop" value="0"/>
+        <dim name="floatLeft" value="0"/>
+        <dim name="borderRadius" value="0px"/>
+      </geometry>
+      <shadow value="SHELL_BOX_SHADOW"/>
+      <gesture name="pull-down-dismiss" enabled="true"/>
+    </mode>
+
+    <mode name="float-window" appliesWhen="getColCount(vw) >= 3">
+      <geometry>
+        <dim name="floatW" value="Math.round(Math.max(vw, vh) * 0.50)"/>
+        <dim name="floatH" value="Math.round(vh * 0.90)"/>
+        <dim name="floatTop" value="Math.round((vh - floatH) / 2)"/>
+        <dim name="floatLeft" value="Math.round((vw - floatW) / 2)"/>
+        <dim name="borderRadius" value="16px"/>
+      </geometry>
+      <shadow value="FLOAT_BOX_SHADOW"/>
+      <gesture name="pull-down-dismiss" enabled="false"/>
+    </mode>
+  </adaptation>
+
+  <!-- ===================================================================== -->
+  <!--  5. THE CARD — TopicFeaturedCard                                       -->
+  <!-- ===================================================================== -->
+  <card name="TopicFeaturedCard" contentKind="topic" topicStyle="featured">
+    <description>
+      专题 M 卡。304px hero + 4icons Footer + 遮罩渐变。
+      按压 scale(0.96) → 抬起触发 openTopic() → slide 展开。
+    </description>
+
+    <structure>
+      <article css-class="card topicCardFeatured">
+        <stage css-class="topicFeaturedStage" height="304px" position="absolute" top="0">
+          <image css-class="heroImage" src="heroSrc" objectFit="cover"/>
+          <shade css-class="topicHeroShade" height="150px" desc="bottom gradient"/>
+          <text css-class="topicFeaturedText" padding="0 16px 16px" z="1" flex column gap="4px">
+            <eyebrow css-class="storeCompactSubtitle" mixBlendMode="overlay"/>
+            <title css-class="topicTitle"/>
+            <desc css-class="topicFeaturedDesc"/>
+          </text>
+        </stage>
+        <footer css-class="topicFeaturedFooter" top="304px" height="82px" flex center padding="0 16px">
+          <beforeLine desc="::before: 1px rgba(255,255,255,0.1)"/>
+          <icons css-class="topicFeaturedIcons" grid 4cols>
+            <cell css-class="topicIconCellSmall" size="50×50" radius="14px" gradient padding="1px" boxShadow="0 4px 16px 0 rgba(0,0,0,0.1)">
+              <img css-class="topicFeaturedIcon" objectFit="cover"/>
+            </cell> <!-- ×4 -->
+          </icons>
+        </footer>
+      </article>
+    </structure>
+
+    <cardCSS source="cards.module.css:1-16,450-458,790-894">
+      <!-- .card (base) -->
+      <prop name="width" value="100%"/>
+      <prop name="height" value="100%"/>
+      <prop name="border-radius" value="var(--band-card-radius, 16px)"/>
+      <prop name="box-shadow" value="0 2px 20px 4px rgba(0,0,0,0.05)"/>
+      <prop name="overflow" value="hidden"/>
+      <prop name="position" value="relative"/>
+
+      <!-- .topicCardFeatured -->
+      <prop name="color" value="#ffffff"/>
+      <prop name="background" value="linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), rgb(var(--card-accent-rgb, 96,128,160))"/>
+
+      <!-- .topicFeaturedStage (304px hero) -->
+      <prop name="position" value="absolute"/>
+      <prop name="height" value="304px"/>
+
+      <!-- .heroImage -->
+      <prop name="display" value="block"/>
+      <prop name="width" value="100%"/>
+      <prop name="height" value="100%"/>
+      <prop name="object-fit" value="cover"/>
+      <prop name="object-position" value="center"/>
+
+      <!-- .topicHeroShade -->
+      <prop name="height" value="150px"/>
+      <prop name="background" value="linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.5) 100%), linear-gradient(180deg, rgba(var(--card-accent-rgb,96,128,160),0) 0%, rgb(var(--card-accent-rgb,96,128,160)) 100%)"/>
+
+      <!-- .topicFeaturedText -->
+      <prop name="padding" value="0 16px 16px"/>
+      <prop name="z-index" value="1"/>
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+      <prop name="gap" value="4px"/>
+
+      <eyebrow css-class="storeCompactSubtitle (overridden via mix-blend-mode:overlay)">
+        <prop name="font-size" value="12px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="16px"/>
+        <prop name="color" value="rgba(255,255,255,0.72)"/>
+        <prop name="mix-blend-mode" value="overlay"/>
+      </eyebrow>
+
+      <title css-class="topicTitle">
+        <prop name="margin-top" value="0"/>
+        <prop name="font-size" value="20px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="24px"/>
+        <prop name="color" value="#ffffff"/>
+      </title>
+
+      <subtitle css-class="topicFeaturedDesc">
+        <prop name="font-size" value="12px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="16px"/>
+        <prop name="color" value="rgba(255,255,255,0.8)"/>
+      </subtitle>
+
+      <!-- Footer (top:304px, height:82px) -->
+      <footer css-class="topicFeaturedFooter">
+        <prop name="position" value="absolute"/>
+        <prop name="top" value="304px"/>
+        <prop name="height" value="82px"/>
+        <prop name="display" value="flex"/>
+        <prop name="align-items" value="center"/>
+        <prop name="padding" value="0 16px"/>
+        <prop name="::before" value="1px solid rgba(255,255,255,0.1) at top"/>
+      </footer>
+
+      <!-- Icons (4-col grid, 50×50 cells) -->
+      <icons css-class="topicFeaturedIcons">
+        <prop name="display" value="grid"/>
+        <prop name="grid-template-columns" value="repeat(4, 1fr)"/>
+        <prop name="justify-items" value="center"/>
+      </icons>
+
+      <icon-cell css-class="topicIconCell topicIconCellSmall">
+        <prop name="width" value="50px"/>
+        <prop name="height" value="50px"/>
+        <prop name="border-radius" value="14px"/>
+        <prop name="padding" value="1px"/>
+        <prop name="background" value="linear-gradient(135deg, rgba(255,255,255,1), rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.5))"/>
+        <prop name="box-shadow" value="0 4px 16px 0 rgba(0,0,0,0.1)"/>
+        <img size="100%" object-fit="cover" border-radius="inherit"/>
+      </icon-cell>
+    </cardCSS>
+  </card>
+
+  <!-- ===================================================================== -->
+  <!--  6. EXPAND INTERACTION FLOW (Card Press → Fully Expanded)              -->
+  <!-- ===================================================================== -->
+  <interactionFlow>
+    <phase name="0-card-press" source="cards.tsx:200-251" desc="卡片按压 scale(0.96)">
+      <state name="idle">
+        <css prop="transform" value="scale(1)"/>
+        <css prop="transformOrigin" value="50% 50%"/>
+        <css prop="transition" value="transform 180ms cubic-bezier(0.22, 1, 0.36, 1)"/>
+      </state>
+      <state name="pressed" trigger="onPointerDown">
+        <css prop="transform" value="scale(0.96)"/>
+      </state>
+      <action trigger="onPointerUp" name="trigger">
+        <step>el.getBoundingClientRect() → capture raw rect</step>
+        <step>unscale: w = r.width / 0.96, h = r.height / 0.96</step>
+        <step>center-preserving: top = cy - h/2, left = cx - w/2</step>
+        <step>openTopic(item, rect, heroChildren, 'slide')</step>
+      </action>
+    </phase>
+
+    <phase name="1-shell-init" source="TopicCardExpandSlide.tsx:106-186" desc="Shell 定位至卡片矩形">
+      <action target="Shell">
+        <step>Object.assign(el.style, fromRect): top=originRect.top, left=originRect.left, width=originRect.width, height=originRect.height, borderRadius=16px</step>
+        <step>floating → boxShadow = HANDOFF_BOX_SHADOW</step>
+      </action>
+      <action target="Backdrop">
+        <step>初始: background rgba(0,0,0,0), blur 0px</step>
+      </action>
+      <action target="LayerA.Hero">
+        <step>transition = 'none', transform = 'none'</step>
+        <step>top = '0', left = '0', width = '100%'</step>
+        <step>height = originRect.height + 'px' (topic 路径固定)</step>
+        <step>position = 'absolute' (CSS 默认)</step>
+      </action>
+      <action target="LayerB.ScrollArea">
+        <step>bodyEl.marginTop = originRect.height + 'px'</step>
+        <step>topic 路径不设 visibility:hidden</step>
+      </action>
+    </phase>
+
+    <phase name="2-open-animation" source="TopicCardExpandSlide.tsx:188-325" duration="400ms" easing="OPEN_SHELL_EASE">
+      <trigger>requestAnimationFrame</trigger>
+
+      <parallel>
+        <!-- Backdrop fade-in -->
+        <action target="Backdrop">
+          <step>setBackdropOn(true)</step>
+          <cssAnimate>
+            <from prop="background" value="rgba(0,0,0,0)"/>
+            <to prop="background" value="rgba(0,0,0,0.25)"/>
+            <from prop="backdrop-filter" value="blur(0px)"/>
+            <to prop="backdrop-filter" value="blur(12px)"/>
+            <duration value="0.28s"/>
+            <easing value="ease"/>
+          </cssAnimate>
+        </action>
+
+        <!-- Shell: 3 keyframes, 400ms cubic-bezier(0,0,0.2,1) -->
+        <animation target="Shell" method="el.animate()">
+          <kf at="0.0">
+            <p name="top" value="originRect.top px"/>
+            <p name="left" value="originRect.left px"/>
+            <p name="width" value="originRect.width px"/>
+            <p name="height" value="originRect.height px"/>
+            <p name="borderRadius" value="16px"/>
+          </kf>
+          <kf at="0.7" desc="RADIUS_END_OFFSET: 圆角在此前收至0">
+            <p name="top" value="interpolated"/>
+            <p name="left" value="interpolated"/>
+            <p name="width" value="interpolated"/>
+            <p name="height" value="interpolated"/>
+            <p name="borderRadius" value="0px"/>
+          </kf>
+          <kf at="1.0">
+            <p name="top" value="floatTop px"/>
+            <p name="left" value="floatLeft px"/>
+            <p name="width" value="floatW px"/>
+            <p name="height" value="floatH px"/>
+            <p name="borderRadius" value="floating ? 16px : 0px"/>
+          </kf>
+        </animation>
+
+        <!-- LayerA hero: height 保持 originRect.height -->
+        <animation target="LayerA.Hero" method="el.animate()">
+          <kf at="0"><p name="height" value="originRect.height px"/></kf>
+          <kf at="1"><p name="height" value="originRect.height px"/></kf>
+          <onfinish>
+            anim.cancel()
+            (non-ranking) heroLayer.style.height = originRect.height + 'px'
+          </onfinish>
+        </animation>
+      </parallel>
+    </phase>
+
+    <phase name="3-post-expand" source="TopicCardExpandSlide.tsx:247-303" trigger="shellAnim.onfinish">
+      <action target="Shell">
+        <step>shellAnim.cancel()</step>
+        <step>Object.assign(el.style, toRect)</step>
+        <step>floating → boxShadow = FLOAT_BOX_SHADOW</step>
+      </action>
+      <action target="LayerA.Hero">
+        <step>heroLayer.style.position = 'relative'</step>
+        <step>heroLayer.style.top = '0', left = '0', width = '100%'</step>
+        <step>heroLayer.style.height = originRect.height + 'px' (topic 固定)</step>
+        <step>bodyEl.marginTop = '0'</step>
+      </action>
+      <action target="ScrollArea">
+        <step>scrollTop = 0</step>
+      </action>
+      <action name="complete">
+        <step>phaseRef.current = 'open'</step>
+        <step>setPhase('open')</step>
+      </action>
+    </phase>
+  </interactionFlow>
+
+  <!-- ===================================================================== -->
+  <!--  7. COLLAPSE SEQUENCE                                                  -->
+  <!-- ===================================================================== -->
+  <sequence name="close" desc="关闭按钮/Backdrop点击/ESC/下拉触发">
+    <phase name="guard" source="TopicCardExpandSlide.tsx:338-358">
+      <check>el exists AND !closingRef</check>
+      <check>openAnimRef → commitStyles() + cancel()</check>
+      <action>closingRef=true, phaseRef='closing', backdropOn=false</action>
+      <variable name="reduced" value="window.matchMedia('(prefers-reduced-motion: reduce)').matches"/>
+      <variable name="dur" value="reduced ? 2ms : 500ms"/>
+    </phase>
+
+    <phase name="layer-animations" source="TopicCardExpandSlide.tsx:361-442" condition="topic (non-ranking)">
+      <action target="LayerA.Hero">
+        <step>bodyEl.marginTop = originRect.height + 'px'</step>
+        <step>快照 currentHeight = heroLayer.getBoundingClientRect().height</step>
+        <step>heroLayer.style.position = 'absolute'</step>
+        <step>heroLayer.style.height = currentHeight + 'px'</step>
+        <step>void heroLayer.offsetHeight (强制重排)</step>
+        <animation method="heroLayer.animate()" dur="500ms" easing="CLOSE_EASE">
+          <kf at="0"><p name="height" value="currentHeight px"/></kf>
+          <kf at="1"><p name="height" value="originRect.height px"/></kf>
+          <onfinish>anim.cancel(), height = originRect.height + 'px'</onfinish>
+        </animation>
+      </action>
+    </phase>
+
+    <phase name="shell-geometry" source="TopicCardExpandSlide.tsx:445-522" delay="0">
+      <action>
+        <step>r = el.getBoundingClientRect()</step>
+        <step>cs = window.getComputedStyle(el)</step>
+        <step>curRadius = cs.borderRadius</step>
+        <step>shadowStart = cs.boxShadow</step>
+        <step>transform = 'none'</step>
+        <step>top=r.top, left=r.left, width=r.width, height=r.height, borderRadius=curRadius</step>
+      </action>
+      <animation method="el.animate()" dur="500ms" easing="CLOSE_EASE">
+        <kf at="0">
+          <p name="top" value="Math.round(r.top) px"/>
+          <p name="left" value="Math.round(r.left) px"/>
+          <p name="width" value="Math.round(r.width) px"/>
+          <p name="height" value="Math.round(r.height) px"/>
+          <p name="borderRadius" value="curRadius"/>
+          <p name="boxShadow" value="shadowStart"/>
+        </kf>
+        <kf at="1">
+          <p name="top" value="Math.round(originRect.top) px"/>
+          <p name="left" value="Math.round(originRect.left) px"/>
+          <p name="width" value="Math.round(originRect.width) px"/>
+          <p name="height" value="Math.round(originRect.height) px"/>
+          <p name="borderRadius" value="16px"/>
+          <p name="boxShadow" value="HANDOFF_BOX_SHADOW"/>
+        </kf>
+        <onfinish>
+          commit toRect inline
+          rAF → onRevealOrigin() (显示底层原卡)
+          pointerEvents='none', willChange='opacity'
+          animate opacity 1→0, dur=180ms, easing='ease-out'
+          onfinish: commitStyles, cancel, oldOnClose()
+        </onfinish>
+      </animation>
+    </phase>
+  </sequence>
+
+  <!-- ===================================================================== -->
+  <!--  8. PULL-DOWN DISMISS GESTURE                                          -->
+  <!-- ===================================================================== -->
+  <gesture name="pull-down-dismiss" source="TopicCardExpandSlide.tsx:525-585"
+    enabledWhen="!floating AND phase === 'open' AND !closing AND scrollTop === 0">
+
+    <handler name="onPointerDown">
+      <check>target.closest('button') → skip</check>
+      <state>active=true, pointerId, startY, lastY, lastT, velocity=0</state>
+      <action>setPointerCapture(pointerId)</action>
+    </handler>
+
+    <handler name="onPointerMove">
+      <compute>
+        <var name="dy" formula="Math.max(0, e.clientY - startY)"/>
+        <var name="velocity" formula="(e.clientY - lastY) / dt"/>
+        <var name="scale" formula="Math.max(0.85, 1 - dy / 2000)"/>
+        <var name="radius" formula="Math.min(16, dy / 8)"/>
+      </compute>
+      <apply>
+        <css prop="transform" value="translateY(dy px) scale(scale)"/>
+        <css prop="borderRadius" value="radius px"/>
+        <css prop="transformOrigin" value="50% 0"/>
+      </apply>
+    </handler>
+
+    <handler name="onPointerUp">
+      <branch condition="dy > 100 OR velocity > 0.45">
+        <action>runClose()</action>
+      </branch>
+      <branch condition="!shouldClose">
+        <animation method="el.animate()" dur="300ms" easing="SPRING_EASE">
+          <kf at="0">
+            <p name="transform" value="current inline"/>
+            <p name="borderRadius" value="current inline"/>
+          </kf>
+          <kf at="1">
+            <p name="transform" value="translateY(0) scale(1)"/>
+            <p name="borderRadius" value="0px"/>
+          </kf>
+          <onfinish>clear inline transform + borderRadius</onfinish>
+        </animation>
+      </branch>
+    </handler>
+
+    <handler name="onPointerCancel">
+      <action>onPointerUp(e)</action>
+    </handler>
+  </gesture>
+
+  <!-- ===================================================================== -->
+  <!--  9. ESC KEY CLOSE                                                      -->
+  <!-- ===================================================================== -->
+  <interaction name="keyboard-esc">
+    <handler event="keydown" key="Escape" action="runClose()"/>
+    <lifecycle>
+      <event name="mount">window.addEventListener('keydown', onKey)</event>
+      <event name="unmount">window.removeEventListener('keydown', onKey)</event>
+    </lifecycle>
+  </interaction>
+
+  <!-- ===================================================================== -->
+  <!--  10. SHELL CONTAINER STRUCTURE                                         -->
+  <!-- ===================================================================== -->
+  <shellContainer>
+    <description>
+      Shell 初始位于卡片矩形，400ms 展开至目标矩形。
+      展开后为固定尺寸的 flex column 容器，overflow:hidden 裁剪圆角。
+      ScrollArea 独立处理内容滚动，与底部固定区域分离。
+    </description>
+
+    <css source="TopicCardExpandSlide.module.css:21-40">
+      <prop name="position" value="fixed"/>
+      <prop name="z-index" value="1001"/>
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+      <prop name="overflow" value="hidden"/>
+      <prop name="background" value="#ffffff" darkValue="#222433"/>
+      <prop name="will-change" value="top, left, width, height, border-radius, transform, opacity"/>
+      <prop name="touch-action" value="pan-y"/>
+      <prop name="transition" value="box-shadow 0.18s ease, background-color 0.18s ease"/>
+    </css>
+
+    <structure>
+      <node name="CloseBtn" type="overlay" z="10">
+        <css>
+          <prop name="position" value="relative"/>
+          <prop name="height" value="0"/>
+          <prop name="display" value="flex"/>
+          <prop name="justify-content" value="flex-end"/>
+          <prop name="flex-shrink" value="0"/>
+        </css>
+        <button name="CloseBtn">
+          <css>
+            <prop name="width" value="32px"/>
+            <prop name="height" value="32px"/>
+            <prop name="margin" value="30px 30px 0 0"/>
+            <prop name="border-radius" value="50%"/>
+            <prop name="background" value="rgba(0,0,0,0.45)"/>
+            <prop name="backdrop-filter" value="blur(8px)"/>
+            <prop name="cursor" value="pointer"/>
+          </css>
+          <activeState background="rgba(0,0,0,0.6)"/>
+          <svg width="16" height="16" viewBox="0 0 16 16">
+            <path d="M4 4L12 12M12 4L4 12" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+          </svg>
+        </button>
+      </node>
+
+      <node name="ScrollArea" css-class="shellScrollArea" flex="1" overflow-y="auto">
+        <node name="LayerA.Hero" css-class="hero" z="3">
+          <description>
+            absolute → relative (展开完成后).
+            height 固定为 originRect.height (topic 路径).
+            展开后取消卡片阴影 (.hero article { box-shadow: none !important }).
+          </description>
+          <css>
+            <prop name="position" value="absolute (初始) → relative (完成后)"/>
+            <prop name="top" value="0"/>
+            <prop name="left" value="0"/>
+            <prop name="overflow" value="hidden"/>
+            <prop name="background" value="transparent"/>
+            <prop name="z-index" value="3"/>
+            <prop name="will-change" value="top, left, width, height"/>
+            <prop name="flex-shrink" value="0"/>
+          </css>
+          <child name="TopicFeaturedCard" desc="原卡内容作为 heroChildren 传入"/>
+        </node>
+
+        <node name="LayerB.webviewH5" desc="专题卡详情页 — H5 占位区">
+          <description>
+            安卓端此处为 WebView 加载的 H5 页面。
+            H5 页面即上一条 Spec（专题卡LayerB-DetailPage-Spec）中定义的三模块详情页。
+            占位区高度自适应内容，底部留白180px。
+          </description>
+          <css>
+            <prop name="background" value="#ffffff" darkValue="#222433"/>
+            <prop name="padding-bottom" value="180px"/>
+          </css>
+        </node>
+      </node>
+
+      <node name="FloatingAppCard" desc="浮层应用卡片 — 滚动触发显隐，position:absolute bottom:84px，玻璃效果"/>
+
+    </structure>
+  </shellContainer>
+
+  <!-- ===================================================================== -->
+  <!--  11. BACKDROP                                                          -->
+  <!-- ===================================================================== -->
+  <backdrop>
+    <css source="TopicCardExpandSlide.module.css:2-19">
+      <prop name="position" value="fixed"/>
+      <prop name="inset" value="0"/>
+      <prop name="z-index" value="1000"/>
+      <prop name="background" value="rgba(0,0,0,0) initial"/>
+      <prop name="backdrop-filter" value="blur(0px) initial"/>
+      <prop name="pointer-events" value="none initial"/>
+      <prop name="transition" value="background 0.28s ease, backdrop-filter 0.28s ease"/>
+    </css>
+    <state name="open" trigger="setBackdropOn(true)">
+      <prop name="background" value="rgba(0,0,0,0.25)"/>
+      <prop name="backdrop-filter" value="blur(12px)"/>
+    </state>
+    <interaction event="click" action="phase === 'open' → runClose()"/>
+  </backdrop>
+
+  <!-- ===================================================================== -->
+  <!--  12. Z-INDEX LAYER                                                     -->
+  <!-- ===================================================================== -->
+  <zIndex>
+    <layer name="Backdrop" value="1000"/>
+    <layer name="Shell" value="1001"/>
+    <layer name="FloatingAppCard" value="5 (within Shell)"/>
+    <layer name="CloseBtn" value="10 (within Shell)"/>
+    <layer name="LayerA.Hero" value="3 (within Shell ScrollArea)"/>
+    <layer name="ScrollArea" value="1 (within Shell)"/>
+  </zIndex>
+
+  <!-- ===================================================================== -->
+  <!--  13. DARK MODE                                                         -->
+  <!-- ===================================================================== -->
+  <darkMode selector="[data-theme='dark']">
+    <token name="shell-bg" value="#222433"/>
+    <token name="scroll-bg" value="#222433"/>
+    <token name="body-bg" value="#222433"/>
+    <token name="backdrop-bg" value="rgba(0,0,0,0.25)" desc="深浅通用"/>
+    <token name="backdrop-blur" value="blur(12px)" desc="深浅通用"/>
+    <token name="closeBtn-bg" value="rgba(0,0,0,0.45)" desc="深浅通用"/>
+  </darkMode>
+
+  <!-- ===================================================================== -->
+  <!--  14. REDUCED MOTION                                                    -->
+  <!-- ===================================================================== -->
+  <reducedMotion condition="window.matchMedia('(prefers-reduced-motion: reduce)').matches">
+    <phase name="open">
+      <action>Object.assign(el.style, toRect)</action>
+      <action>heroLayer → relative, top=0, left=0, width=100%, height=originRect.height</action>
+      <action>bodyEl.marginTop = '0'</action>
+      <action>phaseRef = 'open', setPhase('open')</action>
+    </phase>
+    <phase name="close">
+      <action>bodyEl.marginTop = originRect.height + 'px'</action>
+      <action>heroLayer → absolute, height = originRect.height</action>
+      <action>Shell: instant snap to originRect, then fade out 2ms</action>
+    </phase>
+  </reducedMotion>
+
+  <!-- ===================================================================== -->
+  <!--  15. BODY SCROLL LOCK                                                  -->
+  <!-- ===================================================================== -->
+  <lifecycle>
+    <event name="mount">
+      <action>prev = document.body.style.overflow</action>
+      <action>document.body.style.overflow = 'hidden'</action>
+    </event>
+    <event name="unmount">
+      <action>document.body.style.overflow = prev</action>
+    </event>
+  </lifecycle>
+
+  <!-- ===================================================================== -->
+  <!--  16. LAYER B — WEBVIEW H5 占位区                                      -->
+  <!-- ===================================================================== -->
+  <layerB>
+    <description>
+      内容模块为 H5 WebView 占位区，安卓端负责加载 WebView。
+      H5 页面内容（Markdown、基础元素、底部应用等）见专题卡LayerB-DetailPage-Spec。
+      此处仅说明占位区在 Shell 内的布局位置和样式。
+    </description>
+
+    <position>
+      Shell → ScrollArea（可滚动）→ 第二子元素（紧接 LayerA.Hero 下方）
+    </position>
+
+    <css>
+      <prop name="background" value="transparent (继承 shell)"/>
+      <prop name="width" value="100%"/>
+    </css>
+
+    <rendering>
+      <step name="expand-start">marginTop = originRect.height px（初始位于 hero 下方）</step>
+      <step name="expand-complete">marginTop = 0（贴 hero 底部，内容自然展示）</step>
+      <step name="close-start">marginTop = originRect.height px（避免 body 跳动）</step>
+    </rendering>
+
+    <webviewH5Reference>
+      <desc>WebView 内加载的 H5 完整规范见：专题卡LayerB-DetailPage-Spec</desc>
+      <desc>三模块结构：前言模块(Tags+分割线) → 内容模块(随机元素) → 底部独立应用</desc>
+      <desc>浮层应用卡片(FloatingAppCard) 由原生层实现，底部无固定导航栏</desc>
+
+    </webviewH5Reference>
+  </layerB>
+
+  <!-- ===================================================================== -->
+  <!--  ASSET REFERENCES                                                     -->
+  <!-- ===================================================================== -->
+  <assets>
+    <system name="closeBtn-svg" desc="关闭按钮 X — 内联 SVG"/>
+    <system name="bottom-bar-share" path="src/assets/system/bottom-bar-share.svg"/>
+    <system name="bottom-bar-favorite" path="src/assets/system/bottom-bar-favorite.svg"/>
+    <system name="bottom-bar-like" path="src/assets/system/bottom-bar-like.svg"/>
+    <font name="HYQiHei-55S" weight="400" path="src/assets/fonts/HYQiHei-55S-7.otf"/>
+    <font name="HYQiHei-70S" weight="600" path="src/assets/fonts/HYQiHei-70S-10.otf"/>
+  </assets>
+
+</spec>

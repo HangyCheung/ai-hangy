@@ -1,0 +1,293 @@
+/* ── 全屏展开层 slide 模式（Layer A 平移+铺宽，Layer B 在下方） ──────────── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0);
+  -webkit-backdrop-filter: blur(0px);
+  backdrop-filter: blur(0px);
+  pointer-events: none;
+  transition:
+    background 0.28s ease,
+    backdrop-filter 0.28s ease;
+}
+
+.backdropOpen {
+  background: var(--color-ui-advanced-scrim-dialog-alert, rgba(0, 0, 0, 0.32));
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.shell {
+  position: fixed;
+  z-index: 1001;
+  background: var(--color-ui-basic-bg-base-2);
+  /* 展开层内部表面（正文 / 榜单）统一 base-2；榜单展开另用 base-3 覆盖 */
+  --topic-sheet-bg: var(--color-ui-basic-bg-base-2);
+  overflow: hidden;
+  box-shadow: var(--effect-shadow-card);
+  transition: box-shadow 0.18s ease, background-color 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  will-change: top, left, width, height, border-radius, transform, opacity;
+  touch-action: pan-y;
+}
+
+/* Pad 横屏浮窗：整张浮窗就是卡片本体，底色取 ui_basic/bg/base-2；
+   内部榜单卡让出白底，避免把浮窗顶部盖回白色。 */
+.shell[data-floating='true'] {
+  background: var(--color-ui-basic-bg-base-2);
+  --topic-sheet-bg: var(--color-ui-basic-bg-base-2);
+}
+
+/* 小编推荐单 / 多应用：内容是一整张卡片。
+   Phone 铺满整屏，Pad 浮窗按屏宽 70% / 屏高 90% 居中；
+   两种尺寸都取 base-2 卡面。遮罩与其它专题浮窗统一走 scrim_dialog_alert + 18px 模糊。 */
+.shell[data-sheet='editor'] {
+  background: var(--color-ui-basic-bg-base-2);
+  --topic-sheet-bg: var(--color-ui-basic-bg-base-2);
+}
+
+.shell[data-kind='ranking'] .hero article {
+  background: transparent;
+}
+
+.shellScrollArea {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  min-height: 0;
+}
+
+/* 小编推荐浮窗：内容区不显示滚动条（滚动能力保留）。
+   旧 .scroll 是另一版浮窗的滚动容器，一并隐藏，避免切换方案时露出。 */
+.shell[data-sheet='editor'] .shellScrollArea,
+.shell[data-sheet='editor'] .scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.shell[data-sheet='editor'] .shellScrollArea::-webkit-scrollbar,
+.shell[data-sheet='editor'] .scroll::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* 小编推荐单应用 · 底部独立应用卡覆盖层
+   卡片锚在滚动视口底部，进出由 TopicCardExpandSlide 的滚动计算驱动；
+   左右内距取 screen_margin，卡片自身仍是 Figma 5133:235384 的底卡样式。 */
+.bottomAppOverlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 4;
+  padding: var(--android-spacing-screen-margin-phone);
+  pointer-events: none;
+}
+
+.bottomAppLayer {
+  transform: translateY(100%);
+  opacity: 0;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease-out;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+/* 卡片完整露出（图标可见）后才接收点击；淡入 / 淡出途中不拦截正文操作。 */
+.bottomAppLayer[data-visible='true'] {
+  pointer-events: auto;
+}
+
+@media (min-width: 721px) {
+  .bottomAppOverlay {
+    padding: var(--android-spacing-screen-margin-pad);
+  }
+}
+
+/* Layer A：absolute 用于展开/收起动画；完成后切 relative 参与滚动 */
+.hero {
+  overflow: hidden;
+  background: transparent;
+  flex-shrink: 0;
+  will-change: top, left, width, height;
+}
+
+.heroImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Layer A：浮在 scroll 上方，滚动时 JS 同步上移 */
+.hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  background: transparent;
+  z-index: 3;
+  will-change: top, left, width, height;
+}
+
+/* 展开后取消卡片阴影 */
+.hero article {
+  box-shadow: none !important;
+}
+
+/* Layer B 内容直接排列在 Shell 内 Layer A 下方，共用 Shell 滚动 */
+
+
+.scroll {
+  position: absolute;
+  top: 280px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  background: var(--topic-sheet-bg, #ffffff);
+  opacity: 0;
+  z-index: 2;
+  will-change: opacity;
+}
+
+/* V05 专题栏：外链 + 关闭。高度不占位，固定在卡片顶部，滚动时不跟着内容走。 */
+.topicTopBar {
+  position: relative;
+  z-index: 10;
+  height: 0;
+  display: flex;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.topicTopBarActions {
+  display: flex;
+  gap: var(--android-g-list-item-3);
+  /* TitleBar 到浮窗顶部的间距：Phone 16 / Pad 30 */
+  margin: var(--android-spacing-screen-margin-phone) var(--android-spacing-screen-margin-phone) 0 0;
+}
+
+.topicTopBarBtn {
+  display: grid;
+  width: var(--android-size-40);
+  height: var(--android-size-40);
+  place-items: center;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-4);
+  border-radius: var(--android-r-full);
+  background: linear-gradient(180deg, var(--color-ui-advanced-gradient-floating-overlay-s1), var(--color-ui-advanced-gradient-floating-overlay-s2));
+  box-shadow: var(--effect-shadow-floating);
+  color: var(--color-ui-basic-text-1);
+  padding: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  flex-shrink: 0;
+}
+
+.topicTopBarBtn svg {
+  display: block;
+  width: var(--android-size-26);
+  height: var(--android-size-26);
+}
+
+.topicTopBarBtn:active {
+  opacity: 0.85;
+}
+
+@media (min-width: 721px) {
+  .topicTopBarActions {
+    margin: var(--android-spacing-screen-margin-pad) var(--android-spacing-screen-margin-pad) 0 0;
+  }
+}
+
+/* 已由 topBar 替代 */
+.body {
+  padding: 28px 24px 60px;
+  font-family: var(--font-body);
+  color: var(--color-text-1, #191919);
+  background: var(--topic-sheet-bg, #ffffff);
+  will-change: opacity;
+}
+
+.paragraph {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0 0 18px;
+  color: var(--color-text-1, #191919);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.paragraph:last-child {
+  margin-bottom: 0;
+}
+
+[data-theme='dark'] .shell {
+  background: var(--color-ui-basic-bg-base-2);
+  --topic-sheet-bg: var(--color-ui-basic-bg-base-2);
+}
+
+/* 小编详情：深色下也统一 base2，不被上面的深色默认壳层覆盖。 */
+[data-theme='dark'] .shell[data-sheet='editor'] {
+  background: var(--color-ui-basic-bg-base-2);
+  --topic-sheet-bg: var(--color-ui-basic-bg-base-2);
+}
+
+[data-theme='dark'] .scroll,
+[data-theme='dark'] .body {
+  background: var(--topic-sheet-bg, #222433);
+}
+
+[data-theme='dark'] .shell[data-floating='true'] {
+  background: var(--color-ui-basic-bg-base-2);
+  --topic-sheet-bg: var(--color-ui-basic-bg-base-2);
+}
+
+/* 榜单展开：Phone 全屏与 Pad 浮窗用同一套底色口径。
+   fill_list_item_card 是半透明填充：先垫不透明页面底色，再把 token 叠上去，
+   浅色 = 不透明白，深色 = 12% 白叠页面底，与列表里那张卡同一合成结果。
+   Pad 竖屏 / 横屏走下方 data-floating 规则，Phone 全屏走这一条，两边数值一致。 */
+.shell[data-kind='ranking']:not([data-floating='true']) {
+  background-color: var(--color-bg-secondary);
+  background-image: linear-gradient(
+    var(--color-ui-advanced-fill-list-item-card),
+    var(--color-ui-advanced-fill-list-item-card)
+  );
+  --topic-sheet-bg: transparent;
+}
+
+/* 展开后的延伸区（榜单列表 / 详情）不再铺第二层，直接透出壳层的合成色。 */
+.shell[data-kind='ranking']:not([data-floating='true']) .shellScrollArea {
+  --topic-sheet-bg: transparent;
+}
+
+.shell[data-kind='ranking']:not([data-floating='true']) .shellScrollArea [class*='rankingCard'] {
+  background: transparent;
+}
+
+.shell[data-kind='ranking'][data-floating='true'],
+[data-theme='dark'] .shell[data-kind='ranking'][data-floating='true'] {
+  /* fill_list_item_card 是半透明填充：先垫不透明页面底色，再把 token 叠上去，
+     得到与列表卡片一致的合成色，同时避免背后的卡片透出浮窗。 */
+  background-color: var(--color-bg-secondary);
+  background-image: linear-gradient(
+    var(--color-ui-advanced-fill-list-item-card),
+    var(--color-ui-advanced-fill-list-item-card)
+  );
+  --topic-sheet-bg: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell,
+  .backdrop {
+    transition-duration: 0.001ms !important;
+  }
+}
+
+

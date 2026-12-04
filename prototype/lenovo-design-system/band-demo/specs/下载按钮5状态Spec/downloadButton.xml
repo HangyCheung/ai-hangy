@@ -1,0 +1,183 @@
+<!--
+  下载按钮 5 状态 Spec
+  ─────────────────────────────────
+  尺寸：60×26px
+  5 状态：默认 → 下载中 → 暂停 → 安装中 → 完成
+  交互：点击安装开始下载 → 点击暂停 → 点击继续 → 下载完成自动跳安装中 → 安装完成 → 点击打开回到默认
+-->
+<element id="downloadButton" name="下载按钮" version="1.0" size="60×26px">
+  <description>
+    单应用/多应用列表中的下载按钮。
+    尺寸固定 60×26px。文字使用 <span> 包裹确保在进度条上方。
+    进度通过 CSS 变量 --dl-progress 控制，范围 0%～100%。
+  </description>
+
+  <!-- ===================================================================== -->
+  <!--  5 状态                                                                -->
+  <!-- ===================================================================== -->
+  <states>
+    <state id="default" label="安装" desc="初始态，点击开始下载">
+      <css class="dlBtn dlDefault">
+        <prop name="background" value="rgba(168, 224, 200, 0.3)"/>
+        <prop name="color" value="#00bc53"/>
+        <prop name="border-radius" value="16px"/>
+      </css>
+      <interaction event="click" action="startDownload → state: downloading"/>
+    </state>
+
+    <state id="downloading" label="X%" desc="下载中，左侧进度条 fill">
+      <css class="dlBtn dlDownloading">
+        <prop name="background" value="rgba(168, 224, 200, 0.3)"/>
+        <prop name="color" value="#0a8e41"/>
+        <prop name="color" value="#ffffff" dark="true"/>
+        <prop name="border-radius" value="16px"/>
+        <pseudo name="::before" desc="进度条填充层">
+          <prop name="content" value="''"/>
+          <prop name="position" value="absolute"/>
+          <prop name="inset" value="0"/>
+          <prop name="z-index" value="1"/>
+          <prop name="width" value="var(--dl-progress, 0%)"/>
+          <prop name="background" value="rgba(0, 188, 83, 0.7)"/>
+          <prop name="border-radius" value="16px 0 0 16px"/>
+          <prop name="transition" value="width 0.3s ease"/>
+        </pseudo>
+      </css>
+      <interaction event="click" action="pause → state: paused"/>
+      <autoTransition to="installing" condition="progress === 100%" delay="0"/>
+    </state>
+
+    <state id="paused" label="继续" desc="暂停态，进度条冻结">
+      <css class="dlBtn dlPaused">
+        <prop name="background" value="rgba(168, 224, 200, 0.3)"/>
+        <prop name="color" value="#0a8e41"/>
+        <prop name="color" value="#ffffff" dark="true"/>
+        <prop name="border-radius" value="16px"/>
+        <pseudo name="::before" desc="进度条冻结层">
+          <prop name="content" value="''"/>
+          <prop name="position" value="absolute"/>
+          <prop name="inset" value="0"/>
+          <prop name="z-index" value="1"/>
+          <prop name="width" value="var(--dl-progress, 0%)"/>
+          <prop name="background" value="rgba(0, 188, 83, 0.7)"/>
+          <prop name="border-radius" value="16px 0 0 16px"/>
+        </pseudo>
+      </css>
+      <interaction event="click" action="resume → state: downloading"/>
+    </state>
+
+    <state id="installing" label="安装中" desc="下载完成，进入安装">
+      <css class="dlBtn dlInstalling">
+        <prop name="background" value="rgba(0, 188, 83, 0.7)"/>
+        <prop name="color" value="#ffffff"/>
+        <prop name="border-radius" value="16px"/>
+      </css>
+      <autoTransition to="done" delay="1200ms" after="state entered"/>
+    </state>
+
+    <state id="done" label="打开" desc="安装完成">
+      <css class="dlBtn dlDone">
+        <prop name="background" value="rgba(168, 224, 200, 0.3)"/>
+        <prop name="color" value="#00bc53"/>
+        <prop name="border-radius" value="32px"/>
+      </css>
+      <interaction event="click" action="reset → state: default"/>
+    </state>
+  </states>
+
+  <!-- ===================================================================== -->
+  <!--  基础样式                                                              -->
+  <!-- ===================================================================== -->
+  <baseCSS class="dlBtn">
+    <prop name="display" value="flex"/>
+    <prop name="align-items" value="center"/>
+    <prop name="justify-content" value="center"/>
+    <prop name="width" value="60px"/>
+    <prop name="height" value="26px"/>
+    <prop name="border" value="none"/>
+    <prop name="border-radius" value="16px"/>
+    <prop name="font-size" value="12px"/>
+    <prop name="font-weight" value="600"/>
+    <prop name="cursor" value="pointer"/>
+    <prop name="white-space" value="nowrap"/>
+    <prop name="flex-shrink" value="0"/>
+    <prop name="position" value="relative"/>
+    <prop name="overflow" value="hidden"/>
+    <prop name="box-sizing" value="border-box"/>
+  </baseCSS>
+
+  <!-- 文字层 -->
+  <css class="dlLabel">
+    <prop name="position" value="relative"/>
+    <prop name="z-index" value="2"/>
+  </css>
+
+  <!-- ===================================================================== -->
+  <!--  深色模式                                                              -->
+  <!-- ===================================================================== -->
+  <darkMode selector="[data-theme='dark']">
+    <prop name=".dlDownloading color" value="#ffffff"/>
+    <prop name=".dlPaused color" value="#ffffff"/>
+  </darkMode>
+
+  <!-- ===================================================================== -->
+  <!--  状态流转                                                              -->
+  <!-- ===================================================================== -->
+  <stateFlow>
+    <![CDATA[
+    idle ──click──→ downloading ──click──→ paused
+                        │                    │
+                        │ progress=100%      │ click
+                        ↓                    ↓
+                   installing           downloading (resume from frozen %)
+                        │
+                        │ 1200ms
+                        ↓
+                      done ──click──→ idle
+    ]]>
+  </stateFlow>
+
+  <!-- ===================================================================== -->
+  <!--  HTML 示例                                                             -->
+  <!-- ===================================================================== -->
+  <html id="default">
+    <![CDATA[
+<button class="dlBtn dlDefault" onclick="handleClick(this)">
+  <span class="dlLabel">安装</span>
+</button>
+    ]]>
+  </html>
+
+  <html id="downloading">
+    <![CDATA[
+<button class="dlBtn dlDownloading" style="--dl-progress: 65%">
+  <span class="dlLabel">65%</span>
+</button>
+    ]]>
+  </html>
+
+  <html id="paused">
+    <![CDATA[
+<button class="dlBtn dlPaused" style="--dl-progress: 42%">
+  <span class="dlLabel">继续</span>
+</button>
+    ]]>
+  </html>
+
+  <html id="installing">
+    <![CDATA[
+<button class="dlBtn dlInstalling">
+  <span class="dlLabel">安装中</span>
+</button>
+    ]]>
+  </html>
+
+  <html id="done">
+    <![CDATA[
+<button class="dlBtn dlDone">
+  <span class="dlLabel">打开</span>
+</button>
+    ]]>
+  </html>
+
+  <htmlFull source="reference.html"/>
+</element>

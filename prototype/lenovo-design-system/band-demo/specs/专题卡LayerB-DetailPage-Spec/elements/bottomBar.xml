@@ -1,0 +1,80 @@
+<!--
+  底部固定导航栏 Spec
+  ─────────────────────────────────
+  位置：Shell 容器最底部，flex-shrink: 0
+  3 等分网格：分享 | 收藏计数 | 点赞计数
+-->
+<element id="bottomBar" name="底部固定导航栏" version="1.0">
+  <description>
+    固定在 Shell 底部的导航栏。
+    3 等分网格布局，每格内含 16×16 SVG icon + 12px 文字。
+    整体透明度 0.6。
+    SVG 图标见 src/assets/system/bottom-bar-*.svg
+  </description>
+
+  <bar css-class="bottomBar">
+    <prop name="height" value="64px"/>
+    <prop name="display" value="grid"/>
+    <prop name="grid-template-columns" value="repeat(3, 1fr)"/>
+    <prop name="padding" value="24px 16px"/>
+    <prop name="background" value="#ffffff"/>
+    <prop name="dark:background" value="#222433"/>
+    <prop name="box-sizing" value="border-box"/>
+    <prop name="flex-shrink" value="0"/>
+  </bar>
+
+  <item css-class="bottomBarItem">
+    <prop name="display" value="flex"/>
+    <prop name="gap" value="6px"/>
+    <prop name="align-items" value="center"/>
+    <prop name="justify-content" value="center"/>
+    <prop name="opacity" value="0.6"/>
+  </item>
+
+  <icon>
+    <prop name="width" value="16px"/>
+    <prop name="height" value="16px"/>
+    <prop name="display" value="block"/>
+  </icon>
+
+  <label css-class="bottomBarLabel">
+    <prop name="font-family" value="var(--font-body)"/>
+    <prop name="font-size" value="12px"/>
+    <prop name="font-weight" value="600"/>
+    <prop name="line-height" value="normal"/>
+    <prop name="color" value="#191919"/>
+    <prop name="dark:color" value="#e0e0f0"/>
+    <prop name="white-space" value="nowrap"/>
+  </label>
+
+  <columns>
+    <col index="0" icon="bottom-bar-share.svg" label="分享"/>
+    <col index="1" icon="bottom-bar-favorite.svg" label="43" desc="收藏计数"/>
+    <col index="2" icon="bottom-bar-like.svg" label="68" desc="点赞计数"/>
+  </columns>
+
+  <icons source="src/assets/system/">
+    <file name="bottom-bar-share.svg" size="16×16" viewBox="0 0 16 16"/>
+    <file name="bottom-bar-favorite.svg" size="16×16" viewBox="0 0 16 16"/>
+    <file name="bottom-bar-like.svg" size="16×16" viewBox="0 0 16 16"/>
+  </icons>
+
+  <html>
+    <![CDATA[
+<div class="bottomBar">
+  <div class="bottomBarItem">
+    <img src="[share-icon]" alt="分享" />
+    <span class="bottomBarLabel">分享</span>
+  </div>
+  <div class="bottomBarItem">
+    <img src="[favorite-icon]" alt="收藏" />
+    <span class="bottomBarLabel">43</span>
+  </div>
+  <div class="bottomBarItem">
+    <img src="[like-icon]" alt="点赞" />
+    <span class="bottomBarLabel">68</span>
+  </div>
+</div>
+    ]]>
+  </html>
+</element>

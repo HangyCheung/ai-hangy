@@ -1,0 +1,132 @@
+const imgIcVipOutline = "https://www.figma.com/api/mcp/asset/f55f79ee-4a4c-4665-98dc-08abf59dc86c.svg";
+const imgIcHistoryOutline = "https://www.figma.com/api/mcp/asset/0f631608-3a3c-46b4-846b-5bd076e4fa25.svg";
+const imgIcFavoriteOutline = "https://www.figma.com/api/mcp/asset/7f083395-f213-4d35-b20d-e243fbe13603.svg";
+const imgIcReservationOutline = "https://www.figma.com/api/mcp/asset/b670412a-fcc5-4f37-96f2-f57eedbac3d5.svg";
+const imgIcBackupOutline = "https://www.figma.com/api/mcp/asset/8b682e0d-a520-4f61-a15b-b9d170aea108.svg";
+const imgIcMessageOutline = "https://www.figma.com/api/mcp/asset/3e6aab8b-8646-4161-9595-593d8db42b84.svg";
+const imgIcFeedbackOutline = "https://www.figma.com/api/mcp/asset/03a5da99-1a0c-44f2-8a51-7da442603234.svg";
+const imgIcUpdateOutline = "https://www.figma.com/api/mcp/asset/0f7d7fee-605f-4d45-afe5-fcd76324bede.svg";
+
+export default function Frame2147224483() {
+  return (
+    <div className="content-stretch flex items-center px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative size-full" data-node-id="5497:135000">
+      <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[var(--r_l1,20px)]" data-node-id="5497:135001" data-name="Component 70/管理">
+        <div className="content-stretch flex items-center pb-[var(--p_list_item_2,8px)] pl-[var(--spacing\/screen_margin,16px)] pr-[var(--spacing\/app_group_padding,14px)] pt-[var(--p_list_item_4,16px)] relative shrink-0 w-full" data-node-id="5552:147664" data-name="SectionTitleBar">
+          <div className="content-center flex flex-[1_0_0] flex-wrap gap-[4px] items-center min-w-px relative" data-node-id="I5552:147664;227:22074" data-name="title-group">
+            <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="I5552:147664;227:22075">
+              其他服务
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col items-start pb-[var(--p_list_item_2,8px)] px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5552:147679">
+          <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-start justify-center px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5552:155457" data-name="-AppCollectionElement">
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5552:155458" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5552:155470">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5552:155471" data-name="ic_vip_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcVipOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5552:155460">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">VIP俱乐部</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155506" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155507">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155659" data-name="ic_history_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcHistoryOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155509">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">安装历史</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155514" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155515">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155662" data-name="ic_favorite_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcFavoriteOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155517">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">我的收藏</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155498" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155499">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155665" data-name="ic_reservation_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcReservationOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155501">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">我的预约</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-start justify-center px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5562:155574" data-name="-AppCollectionElement">
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155575" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155576">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155668" data-name="ic_backup_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcBackupOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155578">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">应用备份</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155580" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155581">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155671" data-name="ic_message_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcMessageOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155583">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">我的消息</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155585" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155586">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155674" data-name="ic_feedback_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcFeedbackOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155588">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">意见反馈</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5562:155590" data-name=".GridItem">
+              <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5562:155591">
+                <div className="relative shrink-0 size-[28px]" data-node-id="5562:155677" data-name="ic_update_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcUpdateOutline} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5562:155593">
+                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">检查更新</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+====
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+====
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+====
+
+These styles are contained in the design: Title 1/bold: Font(family: "font/HYQiHei", style: weight/bold, size: size/Title/16, weight: 400, lineHeight: lineheight/22, letterSpacing: 0), SubTitle 2/regular: Font(family: "font/HYQiHei", style: weight/regular, size: size/SubTitle/12, weight: 400, lineHeight: 100, letterSpacing: 0).
+
+====
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

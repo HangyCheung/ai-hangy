@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>侧滑卡片 · 内容不足固定露边预览</title>
+  <link rel="stylesheet" href="/loading-placeholder-spec/tokens.css" />
+  <link rel="stylesheet" href="/loading-placeholder-spec/app.css" />
+  <style>
+    body { margin: 0; background: var(--color-ui-basic-bg-base-2); color: var(--color-ui-basic-text-1); font-family: var(--font-system); }
+    .page { max-width: 1500px; margin: 0 auto; padding: 28px 24px 48px; }
+    .page h1 { margin: 0 0 8px; font-size: 24px; }
+    .page > p { margin: 0 0 8px; color: var(--color-ui-basic-text-2); font-size: 13px; line-height: 1.7; }
+    .page > .note { margin: 0 0 26px; color: var(--color-ui-basic-text-3); font-size: 12px; }
+    .width-section { margin: 0 0 28px; padding: 16px; border: 1px solid var(--color-ui-basic-line-1); border-radius: var(--android-r-m3); background: var(--color-ui-basic-bg-base-1); }
+    .width-section > h2 { margin: 0 0 4px; font-size: 18px; }
+    .width-section > .sub { margin: 0 0 16px; color: var(--color-ui-basic-text-2); font-size: 12px; }
+    .row { margin: 0 0 22px; }
+    .row:last-child { margin-bottom: 0; }
+    .row-head { display: flex; gap: 10px; align-items: baseline; margin: 0 0 8px; font-size: 13px; }
+    .row-head strong { font-weight: 600; }
+    .row-head span { color: var(--color-ui-basic-text-2); font-size: 12px; }
+    .stage { position: relative; height: var(--stage-h); overflow: hidden; border-radius: var(--android-r-m2); background: var(--color-ui-basic-bg-base-2); }
+    .slots { position: absolute; top: 0; left: var(--start); display: flex; gap: var(--gap); }
+    .slot { position: relative; flex: 0 0 var(--card-w); width: var(--card-w); height: var(--card-h); }
+    .empty-slot { box-sizing: border-box; border: 1px dashed var(--color-ui-basic-line-3); border-radius: var(--android-r-l1); background: transparent; }
+    .peek { position: absolute; top: 0; right: 0; display: grid; width: var(--peek); height: var(--card-h); place-items: center; border-left: 1px dashed var(--color-functional-green-6); background: color-mix(in srgb, var(--color-functional-green-6) 14%, transparent); }
+    .peek span { writing-mode: vertical-rl; color: var(--color-functional-green-6); font-size: 10px; white-space: nowrap; }
+    .empty-label { position: absolute; bottom: 4px; left: 6px; color: var(--color-ui-basic-text-3); font-size: 9px; }
+    .real-card { position: absolute; top: 0; left: 0; }
+
+    .slot > .card-group-regular,
+    .slot > .card-group-grid-banner,
+    .slot > .ranking-three { width: 100% !important; max-width: none !important; height: 100% !important; }
+
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>侧滑卡片 · 内容不足固定露边</h1>
+    <p>真实卡按当前档位的设计 N 计算宽度；数量不足时在尾部补透明空槽，最后保留固定露边位置。旋转或切换数据条数时，卡宽不再被实际条数拉动。</p>
+    <p class="note">虚线空槽仅用于示意，实际交付中空槽透明、不可点击；绿色区域表示固定露边位置，仅用于本预览标注。</p>
+    <div id="preview"></div>
+  </main>
+  <script>
+    const gridCard = (title, art) => `<article class="card-group-grid-banner real-card" style="--grid-banner-from:var(--color-functional-red-2);--grid-banner-to:var(--color-functional-blue-2)"><span class="card-group-grid-banner-title">${title}</span><span class="card-group-grid-banner-art"><img src="${art}" alt="" /></span></article>`;
+    const contentCard = (cover) => `<article class="card-group-regular real-card"><span class="card-group-regular-media"><img src="${cover}" alt="" /></span><div class="card-group-app-row"><span class="ds-accessory-image size-50"><img src="/banner/regular-02.jpg" alt="" /></span><span class="card-group-app-copy"><strong>应用名称</strong><small>一句话描述</small></span><button class="ds-button-specimen appearance-default size-m state-default" type="button"><span>安装</span></button></div></article>`;
+    const appRow = `<article class="list-item-app-specimen is-page"><span class="list-item-app-content"><span class="list-item-app-icon "><img src="/banner/regular-03.jpg" alt="" /></span><span class="list-item-app-copy"><strong>游戏名称</strong><small>一句话描述</small></span><button class="ds-button-specimen appearance-blue size-m state-default" type="button"><span>秒玩</span></button></span></article>`;
+    const threeCard = () => `<div class="ranking-three real-card">${appRow}${appRow}${appRow}</div>`;
+    const configs = [
+      { w: 800, label: 'Pad 竖屏 800', items: [
+        { type: 'content', name: '内容卡片', N: 2, n: 1, cardW: 362, gap: 16, start: 30, peek: 14, cardH: 228 },
+        { type: 'grid', name: '田字格', N: 4, n: 2, cardW: 173, gap: 16, start: 30, peek: 14, cardH: 160 },
+        { type: 'three', name: '3 行组', N: 2, n: 1, cardW: 378, gap: 0, start: 18, peek: 26, cardH: 243 },
+      ] },
+      { w: 1280, label: 'Pad 横屏 1280', items: [
+        { type: 'content', name: '内容卡片', N: 3, n: 1, cardW: 396, gap: 16, start: 30, peek: 14, cardH: 228 },
+        { type: 'grid', name: '田字格', N: 6, n: 2, cardW: 190, gap: 16, start: 30, peek: 14, cardH: 160 },
+        { type: 'three', name: '3 行组', N: 3, n: 1, cardW: 412, gap: 0, start: 18, peek: 26, cardH: 243 },
+      ] },
+    ];
+    const renderCard = (item, index) => {
+      if (item.type === 'content') return contentCard('/banner/regular-01.jpg');
+      if (item.type === 'grid') return gridCard(index === 0 ? '游戏专区' : '新游首发', `/grid-banner/material-0${(index % 7) + 1}.png`);
+      return threeCard();
+    };
+    document.getElementById('preview').innerHTML = configs.map((section) => `
+      <section class="width-section">
+        <h2>${section.label}</h2>
+        <p class="sub">设计 N 决定卡宽；实际数量 n < N 时补空槽，露边位置固定。</p>
+        ${section.items.map((item) => `
+          <div class="row" style="--stage-h:${item.cardH + 16}px;--start:${item.start}px;--gap:${item.gap}px;--card-w:${item.cardW}px;--card-h:${item.cardH}px;--peek:${item.peek}px">
+            <div class="row-head"><strong>${item.name}</strong><span>N=${item.N} · 实际 ${item.n} 张 · 补 ${item.N - item.n} 个空槽 · 固定露边 ${item.peek}dp</span></div>
+            <div class="stage" style="width:${section.w}px">
+              <div class="slots">
+                ${Array.from({ length: item.n }, (_, i) => `<div class="slot">${renderCard(item, i)}</div>`).join('')}
+                ${Array.from({ length: item.N - item.n }, () => `<div class="slot empty-slot"><span class="empty-label">空槽</span></div>`).join('')}
+              </div>
+              <div class="peek"><span>固定露边 ${item.peek}</span></div>
+            </div>
+          </div>
+        `).join('')}
+      </section>
+    `).join('');
+  </script>
+</body>
+</html>

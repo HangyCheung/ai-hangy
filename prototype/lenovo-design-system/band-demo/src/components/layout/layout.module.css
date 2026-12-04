@@ -1,0 +1,180 @@
+/* ─── TopBar ─────────────────────────────────────────────────────────────────── */
+.topBar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-bg);
+  border-bottom: 0.5px solid var(--color-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.statusBar {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+.statusBar__time {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-1);
+  font-family: var(--font-number);
+}
+.statusBar__icons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--color-text-1);
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px 8px;
+}
+
+.searchBox {
+  flex: 1;
+  height: 32px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  cursor: text;
+}
+.searchBox__icon { font-size: 13px; color: var(--color-text-3); }
+.searchBox__placeholder { font-size: 13px; color: var(--color-text-3); }
+
+.topBar__action {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  color: var(--color-text-1);
+}
+.topBar__action:hover { background: rgba(0,0,0,0.05); }
+
+/* ─── TabNav ─────────────────────────────────────────────────────────────────── */
+.tabNav {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 0.5px solid var(--color-border);
+}
+.tabNav::-webkit-scrollbar { display: none; }
+
+.tabItem {
+  flex-shrink: 0;
+  height: 36px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-2);
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+.tabItem:hover { color: var(--color-text-1); }
+.tabItem--active {
+  font-weight: 600;
+  color: var(--color-text-1);
+}
+.tabItem--active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2.5px;
+  background: var(--color-brand);
+  border-radius: 2px;
+}
+
+/* ─── BottomNav ──────────────────────────────────────────────────────────────── */
+.bottomNav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 64px;
+  background: var(--color-bg);
+  border-top: 0.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.navItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: opacity 0.15s;
+}
+.navItem:active { opacity: 0.7; }
+
+.navItem__icon { font-size: 22px; color: var(--color-text-3); line-height: 1; }
+.navItem__label { font-size: 10px; color: var(--color-text-3); }
+
+.navItem--active .navItem__icon { color: var(--color-brand); }
+.navItem--active .navItem__label { color: var(--color-brand); font-weight: 600; }
+
+/* ─── 主题切换按钮 ────────────────────────────────────────────────────────────── */
+.themeToggle {
+  position: fixed;
+  top: 80px;
+  right: 12px;
+  z-index: 200;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-card-bg);
+  border: 0.5px solid var(--color-border);
+  box-shadow: var(--effect-shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+.themeToggle:hover { transform: scale(1.1); }
+
+/* ─── 列数指示器（调试用） ────────────────────────────────────────────────────── */
+.colsIndicator {
+  position: fixed;
+  bottom: 72px;
+  right: 12px;
+  z-index: 200;
+  background: var(--color-brand);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--font-number);
+  padding: 4px 8px;
+  border-radius: 100px;
+  pointer-events: none;
+}

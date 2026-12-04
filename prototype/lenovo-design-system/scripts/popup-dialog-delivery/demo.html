@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>应用内弹窗 · 离线 Demo</title>
+<style>
+/* THEME_TOKENS */
+*{box-sizing:border-box}
+body{margin:0;font:var(--body_size)/1.5 PopupHei,system-ui,sans-serif;color:var(--text);background:var(--page)}
+button,select,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--button_gap);padding:var(--image_inset);background:var(--panel)}
+.toolbar select,.toolbar button{border:1px solid var(--border);background:var(--field);border-radius:var(--text_gap);padding:var(--text_gap)}
+output{min-height:1.5em}
+.boards{display:flex;align-items:flex-start;gap:var(--section_gap);padding:var(--image_inset);overflow:auto}
+.board{flex:none}
+.board h2{font-size:var(--button_size);margin:0 0 var(--text_gap)}
+.stage{position:relative;display:flex;isolation:isolate;align-items:flex-end;justify-content:center;width:var(--w);height:var(--h);background:var(--page);overflow:hidden;border:1px solid var(--border);box-sizing:content-box}
+.stage.pad{align-items:center}
+.scrim{position:absolute;inset:0;border:0;background:var(--mask);backdrop-filter:blur(var(--blur));cursor:default}
+.panel{position:relative;display:flex;flex-direction:column;width:100%;max-height:var(--max);overflow:auto;padding-block-start:var(--text_gap);background:var(--panel);border-radius:var(--corner) var(--corner) 0 0}
+.pad .panel{width:var(--card-w);max-width:calc(100% - var(--pad_inset)*2);border-radius:var(--corner);padding-block-start:var(--image_inset)}
+.art{display:block;flex:none;width:calc(100% - var(--image_inset)*2);aspect-ratio:var(--ratio);margin:var(--text_gap) auto 0;border-radius:var(--art_corner);object-fit:cover}
+.pad .art{margin-block-start:0}
+.heading{position:relative;flex:none;margin:0;padding:var(--section_gap) var(--inset) var(--text_gap);font-size:var(--title_size);font-weight:var(--title_weight);line-height:1.2;text-align:center}
+.pad .detail .heading{display:grid;place-items:center;height:var(--titlebar_height);padding-block:0;font-size:var(--detail_title)}
+.close{position:absolute;inset-inline-end:var(--inset);width:var(--button_height);height:var(--button_height);border:var(--stroke) solid var(--float_line);border-radius:50%;background:linear-gradient(180deg,var(--float_start),var(--float_end));box-shadow:var(--shadow_floating);color:var(--text);font-size:var(--title_size)}
+/* 关闭按钮按压态按 ButtonFloating：底色 / 描边 / 阴影不变，只把图标由 text/1 收到 text/2。
+   用 .is-pressed（pointerdown 驱动）而不是 :active —— 触摸设备上 :active 不可靠。 */
+.close.is-pressed{color:var(--secondary)}
+.body{flex:0 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;margin:0;padding:0 var(--inset) var(--section_gap);white-space:pre-line}
+.body p{margin:0}
+.body p+p{margin-block-start:var(--text_gap)}
+.body.center{text-align:center}
+.info{display:flex;flex:none;align-items:center;gap:var(--text_gap);padding:0 var(--inset) var(--text_gap)}
+.info img,.warning{width:var(--icon_size);height:var(--icon_size);border-radius:var(--text_gap)}
+.warning{align-self:center}
+.info small,.hint,.review-meta,.editor small{color:var(--secondary)}
+.preferences{flex:none;padding:0 var(--inset) var(--action_inset)}
+.preferences label{display:flex;align-items:center;gap:var(--checkbox_gap)}
+.preferences input{appearance:none;display:grid;place-items:center;width:var(--checkbox_size);height:var(--checkbox_size);margin:0;border:2px solid var(--border);border-radius:50%;cursor:pointer}
+.preferences input:checked{background:var(--accent);border-color:var(--accent)}
+.preferences input:checked::before{content:"✓";font-size:var(--hint_size);color:var(--on_accent)}
+.hint{display:block;font-size:var(--hint_size)}
+.actions{display:flex;flex:none;gap:var(--button_gap);padding:0 var(--action-inset) var(--bottom_gap)}
+.pad .actions{padding:0 var(--pad_inset) var(--action_inset)}
+.phone .stack{flex-direction:column}
+.actions button{flex:1;min-width:0;min-height:var(--button_height);border:0;border-radius:100vmax;background:var(--neutral);font-weight:var(--title_weight);font-size:var(--button_size)}
+.actions .primary{background:var(--accent);color:var(--on_accent)}
+.actions .ghost{flex:0 1 auto;background:transparent;color:var(--accent)}
+.actions button:disabled{opacity:.5;cursor:default}
+.stage.editor-stage{align-items:stretch}
+.editor-stack{position:relative;width:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center}
+.pad .editor-stack .panel{align-self:center}
+.phone .editor-stack .panel{align-self:end}
+.editor-stack .keyboard{display:block;width:100%;height:var(--keyboard-height);object-fit:fill}
+.editor textarea{display:block;resize:none;width:100%;min-height:calc(var(--button_height)*2);padding:var(--text_gap);border:0;border-radius:var(--art_corner);background:var(--field)}
+.rating{display:flex;justify-content:space-between;align-items:center;gap:var(--text_gap);margin-bottom:var(--text_gap)}
+.rating button{padding:0;background:none;border:0;color:var(--secondary);font-size:var(--rating_size)}
+.rating button[aria-pressed="true"]{color:var(--accent)}
+.pad .editor .actions button{flex:0 1 var(--panel_width);margin:auto}
+.note{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:var(--pad_inset);color:var(--secondary)}
+.survey .heading{font-size:var(--survey_title);min-height:var(--survey_header);padding-inline:var(--survey_header)}
+.survey .close{inset-block-start:0}
+.survey-body{padding:var(--image_inset) var(--inset)}
+.faces,.scores,.reasons{display:grid;gap:var(--text_gap);grid-template-columns:repeat(3,minmax(0,1fr))}
+.faces button{display:grid;justify-items:center;gap:var(--survey_gap);border:0;background:transparent;color:var(--secondary);padding:0}
+.faces img{width:calc(var(--checkbox_size)*2)}
+.scores{grid-template-columns:repeat(11,minmax(0,1fr));gap:calc(var(--bottom_gap)/2)}
+.reasons{grid-template-columns:repeat(4,minmax(0,1fr));padding-block-end:var(--image_inset)}
+.chip{min-width:0;height:var(--chip_height);border:0;border-radius:100vmax;background:var(--neutral);font-size:var(--chip_size);color:var(--secondary);padding:0}
+.chip[aria-pressed=true]{color:var(--accent);font-weight:var(--title_weight)}
+.scale{display:flex;justify-content:space-between;margin-block-start:var(--image_inset);font-size:var(--chip_size);color:var(--secondary)}
+.scale span{display:flex;align-items:center;gap:var(--bottom_gap)}.scale img{width:var(--chip_size)}
+.survey-field{width:100%;min-height:calc(var(--button_height)*2);resize:none;border:0;border-radius:var(--art_corner);padding:var(--text_gap);background:var(--field)}
+.survey-count{display:block;color:var(--secondary);text-align:end}.survey-count.invalid{color:var(--accent)}
+.review-count{display:block;color:var(--secondary);text-align:end}.review-count .at-limit{color:var(--error)}
+</style>
+<body>
+<div class="toolbar">
+  <label>弹窗 <select id="case" aria-label="弹窗"></select></label>
+  <label>画板 <select id="frame" aria-label="画板"></select></label>
+  <label>模式 <select id="theme" aria-label="模式"><option value="light">浅色</option><option value="dark">深色</option></select></label>
+  <button type="button" id="open">重新打开</button>
+  <output id="notice" aria-live="polite"></output>
+</div>
+<main id="boards" class="boards"></main>
+<script>
+/* CASE_DATA */
+const $=id=>document.getElementById(id);
+const node=(tag,cl,text)=>{const el=document.createElement(tag);if(cl)el.className=cl;if(text!==undefined)el.textContent=text;return el;};
+const add=(parent,tag,cl,text)=>parent.appendChild(node(tag,cl,text));
+const act=(parent,cl,text,click)=>{const b=add(parent,"button",cl,text);b.type="button";b.onclick=click;return b;};
+/* 关闭浮钮按压态：pointerdown 点亮 .is-pressed，抬起 / 移出 / 超过 8px 撤销。
+   触摸设备上 CSS :active 不可靠，所以用 pointer 事件驱动。 */
+const pressable=(b,startCl="is-pressed")=>{let origin=null;
+  const off=()=>{origin=null;b.classList.remove(startCl);};
+  b.addEventListener("pointerdown",(e)=>{origin={x:e.clientX,y:e.clientY};b.classList.add(startCl);});
+  b.addEventListener("pointermove",(e)=>{if(origin&&(Math.abs(e.clientX-origin.x)>8||Math.abs(e.clientY-origin.y)>8))off();});
+  for(const t of ["pointerup","pointercancel","pointerleave"])b.addEventListener(t,off);
+  return b;
+};
+const img=(parent,cl,id)=>{const i=add(parent,"img",cl);i.src=DATA.images[id];i.alt="";return i;};
+const option=(control,value,label)=>{const o=add(control,"option",null,label);o.value=value;};
+const {cases,frames,defaults:rules}=DATA;
+cases.forEach(c=>option($("case"),c.id,c.label));
+option($("frame"),"all","全部画板平铺");
+frames.forEach(f=>option($("frame"),f.id,f.label));
+$("frame").value=DATA.frame;
+function render(){
+  $("boards").replaceChildren();
+  const c=cases.find(x=>x.id===$("case").value);
+  const theme=$("theme").value,dark=theme==="dark";
+  document.body.dataset.theme=theme;
+  const selected=$("frame").value;
+  for(const f of frames.filter(f=>selected==="all"||selected===f.id)){
+    const pad=f.kind==="pad";
+    const board=add($("boards"),"section","board");
+    add(board,"h2",null,f.label+" · "+f.width+" × "+f.height+" dp");
+    const stage=add(board,"div","stage "+(pad?"pad":"phone")+(c.editor?" editor-stage":""));
+    const max=pad&&c.detail?rules.padDetailMaxHeight:!pad&&!c.screen?f.height*rules.phoneRatio:f.height;
+    const cardW=c.detail?f.width*(f.id==="pad-portrait"?rules.padPortraitRatio:rules.padLandscapeRatio):rules.standardWidth;
+    const mask=c.id==="update-detail"?"rgb(0 0 0 / "+rules.updateDetailAlpha+")":
+      c.id==="view-review"?"var(--alert)":
+      dark?"rgb(from var(--alert) r g b / "+rules.previewDarkAlpha+")":
+      !pad&&c.requiredCheck?"rgb(0 0 0 / "+rules.phoneUninstallAlpha+")":"var(--sheet)";
+    const blur=c.id==="update-detail"?rules.updateBlur:c.id==="view-review"||c.editor&&!pad?rules.reviewBlur:0;
+    const keyboardHeight=f.id==="phone"?294:f.id==="pad-portrait"?435:249;
+    stage.style.cssText="--w:"+f.width+"px;--h:"+f.height+"px;--card-w:"+cardW+"px;--max:"+max+"px;--mask:"+mask+";--blur:"+blur+"px;--keyboard-height:"+keyboardHeight+"px;";
+    if(!pad&&c.padOnly){add(stage,"p","note","此场景在 Phone 原位展开；请切换到 Pad 查看弹窗。");continue;}
+    const dismiss=label=>{stage.replaceChildren();add(stage,"p","note","弹窗已关闭");$("notice").textContent=f.label+" · "+label;};
+    const scrim=act(stage,"scrim","",()=>dismiss("关闭"));
+    scrim.setAttribute("aria-label","关闭弹窗");
+    const mount=c.editor?add(stage,"div","editor-stack"):stage;
+    const panel=add(mount,"section","panel"+(c.detail?" detail":"")+(c.editor?" editor":""));
+    panel.setAttribute("role","dialog");panel.setAttribute("aria-modal","true");panel.setAttribute("aria-label",c.title);
+    panel.onkeydown=e=>{if(e.key==="Escape")dismiss("关闭");};
+    panel.style.setProperty("--inset",pad?"var(--pad_inset)":c.id.startsWith("privacy")?"var(--section_gap)":c.screen?"var(--action_inset)":"calc(var(--action_inset) + var(--text_gap))");
+    panel.style.setProperty("--action-inset",c.phoneActionInset===16?"var(--image_inset)":"var(--action_inset)");
+    if(c.image)img(panel,"art",dark?c.dark:c.light).style.setProperty("--ratio","328 / "+c.artHeight);
+    if(c.requiredCheck)img(panel,"warning","warning");
+    const title=add(panel,"h3","heading",c.title);
+    if(pad&&c.detail)pressable(act(title,"close","×",()=>dismiss("关闭"))).setAttribute("aria-label","关闭");
+    if(c.id==="satisfaction"||c.id==="nps"){
+      panel.classList.add("survey");
+      const survey=add(panel,"div","survey-body");
+      let score=-1;
+      act(title,"close","×",()=>dismiss(c.id==="nps"?"关闭 · 评分 "+score:"关闭"));
+      pressable(title.querySelector(".close")).setAttribute("aria-label","关闭");
+      if(c.id==="satisfaction"){
+        const faces=add(survey,"div","faces");
+        DATA.surveyOptions.SATISFACTION_OPTIONS.forEach((label,index)=>{
+          const b=act(faces,null,"",()=>{
+            if(index===2){dismiss(label);return;}
+            survey.replaceChildren();title.firstChild.textContent="请指出不足，我来改善";
+            const reasons=add(survey,"div","reasons"),selected=new Set();
+            DATA.surveyOptions.FEEDBACK_REASONS.forEach(reason=>{
+              const b=act(reasons,"chip",reason,()=>{selected.has(reason)?selected.delete(reason):selected.add(reason);b.setAttribute("aria-pressed",selected.has(reason));});b.setAttribute("aria-pressed","false");
+            });
+            const field=add(survey,"textarea","survey-field");field.placeholder="您可以把不满意的地方写出来，我们会认真对待并改善";field.setAttribute("aria-label","补充反馈");
+            const count=add(survey,"small","survey-count","不超过200字 · 0/200");
+            const actions=add(panel,"div","actions"),submit=act(actions,"primary","提交反馈",()=>dismiss("提交反馈 · "+[...selected].join("、")+" · "+field.value));
+            field.oninput=()=>{const n=Array.from(field.value).length,over=n>DATA.surveyOptions.FEEDBACK_LIMIT;count.textContent="不超过200字 · "+n+"/200";count.classList.toggle("invalid",over);field.setAttribute("aria-invalid",over);submit.disabled=over;};
+            stage.classList.add("editor-stage");const stack=add(stage,"div","editor-stack");stack.append(panel);img(stack,"keyboard",f.id);field.focus({preventScroll:true});
+          });img(b,null,"survey-face-"+index+".svg");add(b,"span",null,label);
+        });
+      }else{
+        const scores=add(survey,"div","scores");scores.setAttribute("aria-label","推荐意愿评分");
+        for(let i=0;i<=10;i++){const b=act(scores,"chip",i,()=>{score=i;[...scores.children].forEach((el,index)=>el.setAttribute("aria-pressed",index===score));});b.setAttribute("aria-pressed","false");}
+        const scale=add(survey,"div","scale");for(const [i,label] of [[3,"非常不愿意"],[4,"非常愿意"]]){const span=add(scale,"span");img(span,null,"survey-face-"+i+".svg");span.append(label);}
+      }
+    }
+    if(c.releaseNotes){
+      const info=add(panel,"div","info");img(info,null,"store-0.png");
+      const meta=add(info,"div");
+      add(meta,"strong",null,"应用商店");
+      const sub=add(meta,"div");
+      add(sub,"small",null,"119M｜新版本7.8.47");
+    }
+    if(c.copy||c.releaseNotes||c.editor){
+      const body=add(panel,"div","body"+(c.left||c.releaseNotes||c.editor?"":" center"));
+      body.tabIndex=0;
+      if(c.review)add(body,"p","review-meta",c.review.author+" · "+c.review.rating+" 分 · "+c.review.date);
+      if(c.copy)add(body,"p",null,c.copy);
+      if(c.releaseNotes){add(body,"p",null,"更新说明：");add(body,"p",null,c.releaseNotes.map((t,i)=>(i+1)+". "+t).join("\n"));}
+      if(c.editor){
+        const rating=add(body,"div","rating");add(rating,"strong",null,"点击星星评分");
+        const group=add(rating,"div");group.setAttribute("role","group");group.setAttribute("aria-label","评分");
+        const stars=[];
+        for(let i=1;i<=5;i++){const star=act(group,null,"★",()=>stars.forEach((el,index)=>el.setAttribute("aria-pressed",index<i)));star.setAttribute("aria-label",i+" 星");star.setAttribute("aria-pressed","false");stars.push(star);}
+        const comment=add(body,"textarea");comment.placeholder="我要说几句";comment.maxLength=140;comment.setAttribute("aria-label","评论内容");
+        /* 计数为「已输入/140」，满 140 时前段数字转红、后段 /140 保持灰；写满即截断。 */
+        const count=add(body,"small","review-count");
+        /* 计数「已输入/140」满额时只染前段数字，/140 保持 text/2。 */
+        const renderReviewCount=(len)=>{count.textContent="";const head=document.createElement("span");head.textContent=len;head.className=len>=140?"at-limit":"";const tail=document.createElement("span");tail.textContent="/140";count.append(head,tail);};
+        renderReviewCount(0);
+        comment.oninput=()=>{const chars=Array.from(comment.value);if(chars.length>140)comment.value=chars.slice(0,140).join("");renderReviewCount(Array.from(comment.value).length);};
+      }
+    }
+    let check;
+    if(c.checkLabel){
+      const prefs=add(panel,"div","preferences");
+      const label=add(prefs,"label");
+      check=add(label,"input");check.type="checkbox";
+      add(label,"span",null,c.checkLabel);
+      if(c.hint)add(prefs,"small","hint",c.hint);
+    }
+    if(c.buttons.length){
+      const stack=!pad&&c.stack;
+      const actions=add(panel,"div","actions"+(stack?" stack":""));
+      const order=c.buttons.map((_,i)=>i);
+      if(order.length===2&&(stack?c.primary===1:c.primary===0))order.reverse();
+      order.forEach(i=>{
+        const b=act(actions,c.id==="update-detail"?"ghost":i===c.primary?"primary":"",c.buttons[i],()=>dismiss(c.buttons[i]));
+        if(c.requiredCheck&&i===c.primary){b.disabled=true;check.onchange=()=>{b.disabled=!check.checked;};}
+      });
+    }
+    if(c.editor)img(mount,"keyboard",f.id);
+  }
+}
+for(const id of ["case","frame","theme"])$(id).onchange=render;
+$("open").onclick=render;
+render();
+</script>
+</body>
+</html>

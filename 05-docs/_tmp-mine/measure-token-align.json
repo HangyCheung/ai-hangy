@@ -1,0 +1,73 @@
+{
+  "title": {
+    "fontFamily": "HYQiHei, HYQiHei, \"Microsoft YaHei\", \"PingFang SC\", system-ui, sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "22px",
+    "color": "rgba(0, 0, 0, 0.898)"
+  },
+  "small": {
+    "fontFamily": "HYQiHei, HYQiHei, \"Microsoft YaHei\", \"PingFang SC\", system-ui, sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "color": "rgba(0, 0, 0, 0.45)"
+  },
+  "storageBody": {
+    "gap": "8px",
+    "paddingTop": "8px",
+    "paddingBottom": "16px",
+    "paddingLeft": "16px",
+    "paddingRight": "16px"
+  },
+  "storageMain": {
+    "gap": "10px"
+  },
+  "storageArt": {
+    "width": "36px",
+    "height": "36px"
+  },
+  "storageCopyStrong": {
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "color": "rgba(0, 0, 0, 0.45)"
+  },
+  "storageCopySmall": {
+    "fontSize": "10px",
+    "fontWeight": "400",
+    "color": "rgba(0, 0, 0, 0.45)"
+  },
+  "serviceSmall": {
+    "fontFamily": "HYQiHei, HYQiHei, \"Microsoft YaHei\", \"PingFang SC\", system-ui, sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "color": "rgba(0, 0, 0, 0.898)"
+  },
+  "iconShelfSmall": {
+    "fontFamily": "HYQiHei, HYQiHei, \"Microsoft YaHei\", \"PingFang SC\", system-ui, sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "500",
+    "color": "rgba(0, 0, 0, 0.898)"
+  },
+  "minePanel": {
+    "boxShadow": "none",
+    "borderTopWidth": "1px",
+    "borderRadius": "20px",
+    "backgroundColor": "rgb(255, 255, 255)"
+  },
+  "statTiles": {
+    "boxShadow": "none",
+    "borderTopWidth": "1px",
+    "borderRadius": "20px",
+    "backgroundColor": "rgb(255, 255, 255)"
+  },
+  "cssVars": {
+    "title1MediumWeight": "500",
+    "title1BoldWeight": "600",
+    "subtitle2RegularWeight": "400",
+    "subtitle2MediumWeight": "500",
+    "g3": "8px",
+    "g2": "6px",
+    "g1": "4px"
+  }
+}

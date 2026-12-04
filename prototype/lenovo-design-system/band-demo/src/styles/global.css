@@ -1,0 +1,270 @@
+/* ─── 字体声明 ─────────────────────────────────────────────────────────────── */
+@font-face {
+  font-family: 'HYQiHei';
+  src: url('../assets/fonts/HYQiHei-55S-7.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HYQiHei';
+  src: url('../assets/fonts/HYQiHei-70S-10.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'D-DIN Exp Bold';
+  src: url('../assets/fonts/D-DIN Exp Bold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─── CSS 变量（Design Tokens） ───────────────────────────────────────────────
+ * 与 src/tokens/index.ts 对齐；源头见 design/tokens/android-variables-full.json（Figma 导出）
+ * 浅色：
+ *   --color-bg            → bg.default      #FFFFFF  主表面（顶栏、需纯白底的容器）
+ *   --color-bg-secondary  → bg/base-1       #F7F8F9  页面通栏 / 列表衬底（Band 区）
+ *   --color-card-bg       → card.app        #FFFFFF  卡片面
+ */
+:root {
+  /* 颜色（十六进制与 tokens 一致，仅大小写不同） */
+  --color-bg: #ffffff;
+  --color-bg-secondary: var(--color-ui-basic-bg-base-1);
+  --color-text-1: var(--color-ui-basic-text-1);
+  --color-text-2: var(--color-ui-basic-text-2);
+  --color-text-3: var(--color-ui-basic-text-3);
+  --color-text-disabled: var(--color-ui-basic-text-4);
+  --color-brand: #00bc53;
+  --color-brand-dark: #038338;
+  --color-brand-light: #19cb81;
+  --color-mini-game: #208ef4;
+  --color-reserve: #fb942f;
+  --color-update: #f86868;
+  --color-gold: #af701f;
+  --color-card-bg: var(--color-ui-advanced-fill-list-item-card);
+  --color-border: var(--color-ui-basic-line-1);
+  /* 卡片描边专用（与通用 border 区分） */
+  --color-border-card: var(--color-ui-basic-line-1);
+  --color-overlay: rgba(0, 0, 0, 0.7);
+
+  /* 字体 */
+  --font-body: 'HYQiHei', 'PingFang SC', sans-serif;
+  --font-number: 'D-DIN Exp Bold', monospace;
+
+  /* 圆角 */
+  --radius-app: 16px;
+  /* 卡片圆角 = 站点 --android-r-l1（generated/tokens.css，光 / 暗、phone / pad 同值） */
+  --radius-card-1: var(--android-r-l1);
+  --radius-card-2: 8px;
+  --radius-card-3: 4px;
+  /* BandGrid 动态圆角（由 JS useGridLayout 覆盖，此为首帧 fallback） */
+  --band-card-radius: var(--android-r-l1);
+
+  /* ─── 站点 token 镜像 ────────────────────────────────────────────────────
+   * 「探索」屏在真机预览里是嵌入页（iframe），站点的 CSS 变量进不去，
+   * 这一组按 prototype/lenovo-design-system/generated/tokens.css 复写同源数值，
+   * 站点变量改名或改值，这里跟着改。
+   *   --android-r-l1         卡片圆角 20px
+   *   Button · M 规格        mw-button-m3 / h-m2 / button-14 / size-12 / r-full
+   *   Button · v02 默认      fill-element-2 底 + functional-green-6 字
+   *   Button · v04 蓝色      同底 + functional-blue-6 字（秒玩 / 秒开）
+   * ──────────────────────────────────────────────────────────────────────── */
+  --android-r-l1: 20px;
+  --android-r-m2: 14px;
+  --android-r-m3: 16px;
+  --android-r-l2: 24px;
+  --android-r-full: 999px;
+  --android-stroke-width: 0.6px;
+  --android-mw-button-m3: 66px;
+  --android-mw-button-l: 150px;
+  --android-h-m2: 32px;
+  --android-h-l1: 48px;
+  --android-h-xl: 80px;
+  --android-size-12: 12px;
+  --android-size-20: 20px;
+  --android-size-26: 26px;
+  --android-size-40: 40px;
+  --android-size-50: 50px;
+  --android-size-56: 56px;
+  --android-size-title-18: 18px;
+  --android-size-subtitle-12: 12px;
+  --android-size-button-16: 16px;
+  --android-size-button-14: 14px;
+  --android-lineheight-22: 22px;
+  --android-p-list-item-1: 4px;
+  --android-p-list-item-2: 8px;
+  --android-p-list-item-5: 18px;
+  --android-g-list-item-1: 4px;
+  --android-g-list-item-3: 8px;
+  --android-g-list-item-4: 12px;
+  --android-g-list-item-5: 16px;
+  --android-p-button-m1: 6px;
+  --android-p-button-m2: 12px;
+  --android-p-button-l1: 16px;
+  --android-spacing-screen-margin-phone: 16px;
+  --android-spacing-app-group-padding-phone: 14px;
+  --android-spacing-screen-margin-pad: 30px;
+  --android-spacing-app-grid-padding-phone: 4px;
+  --android-spacing-app-grid-padding-pad: 18px;
+  /* responsive/list_item_padding：内容区上下内距（Phone 8 / Pad 16） */
+  --android-spacing-list-item-padding-phone: 8px;
+  --android-spacing-list-item-padding-pad: 16px;
+  --android-style-type-title3-bold-font-size: 20px;
+  --android-style-type-title3-bold-font-weight: 600;
+  --android-style-type-title2-bold-font-weight: 600;
+  --android-style-type-title1-bold-font-size: 16px;
+  --android-style-type-title1-bold-line-height: 22px;
+  --android-style-type-title1-bold-font-weight: 600;
+  --android-style-type-body1-bold-font-size: 14px;
+  --android-style-type-body1-bold-font-weight: 600;
+  --android-style-type-subtitle2-bold-font-size: 12px;
+  --android-style-type-subtitle2-bold-font-weight: 600;
+  --android-style-type-subtitle2-regular-font-size: 12px;
+  --android-style-type-subtitle2-regular-font-weight: 400;
+  --android-style-type-button3-bold-font-size: 16px;
+  --android-style-type-button3-bold-line-height: 22px;
+  --android-style-type-button3-bold-font-weight: 600;
+  --android-style-type-button2-regular-font-weight: 400;
+  --color-functional-green-6: #02c376;
+  --color-functional-blue-6: #0d72ff;
+  --color-ui-basic-text-1: #000000e5;
+  --color-ui-basic-text-2: #00000073;
+  --color-ui-basic-text-3: #0000004d;
+  --color-ui-basic-line-1: #0000000f;
+  --color-ui-basic-line-4: #ffffff;
+  /* 站点 V05 专题栏的浮层底色与阴影（与 generated/tokens.css 同源） */
+  --color-ui-advanced-gradient-floating-overlay-s1: #fffffffa;
+  --color-ui-advanced-gradient-floating-overlay-s2: #ffffffd9;
+  /* ui_advanced/scrim_sheet：浮窗打开后的遮罩色 */
+  --color-ui-advanced-scrim-sheet: #00000029;
+  /* ui_advanced/scrim_dialog_alert：探索频道二级展开层的遮罩色 */
+  --color-ui-advanced-scrim-dialog-alert: #00000052;
+  /* Floating state shadow · 与 generated/tokens.css 的 effect/shadow/floating 同值 */
+  --effect-shadow-floating: 0px 6px 20px 0px rgba(0, 0, 0, 0.051), 0px 2px 10px 0px rgba(0, 0, 0, 0.02);
+  /* Floating panel shadow · 与 generated/tokens.css 的 effect/shadow/card 同值（0 11 50 / #0000001a） */
+  --effect-shadow-card: 0px 11px 50px 0px rgba(0, 0, 0, 0.102);
+  --color-ui-basic-fill-element-2: rgba(0, 0, 0, 0.04);
+  --color-ui-basic-fill-element-3: rgba(0, 0, 0, 0.06);
+  /* ui_basic/bg/base-2：浮窗 / 通栏衬底 */
+  --color-ui-basic-bg-base-2: #f7f8f9;
+  /* ui_basic/bg/base-3：抬升容器 / 小编推荐详情卡片（浅色为白） */
+  --color-ui-basic-bg-base-3: #ffffff;
+  /* ui_basic/bg/base-1 的 rgb 三元组：图片取色完成前的卡片兜底色 */
+  --card-accent-fallback-rgb: 247, 248, 249;
+  /* ui_basic/bg/base-1：页面底色（同 generated/tokens.css 浅色组） */
+  --color-ui-basic-bg-base-1: #f7f8f9;
+  /* ui_advanced/fill_list_item_card：列表 / 榜单卡底，深色为白色 12% 叠加（同 Figma 变量） */
+  --color-ui-advanced-fill-list-item-card: #ffffff;
+  /* Button · v07 白色（图片 / 渐变沉浸卡）：fill-button-white-1 底 + on-accent 字 */
+  --color-on-accent-default: #ffffff;
+  --color-ui-basic-fill-button-white-1: #ffffff66;
+  --color-ui-basic-fill-button-white-2: #ffffff80;
+  /* 图片 / 渐变卡上的固定反白文字：卡片封面本身是暗色，
+     深浅模式都不翻转。值取 tokens/index.ts 的 brand.white / brand.white80，
+     语义与站点 on-accent 一致，单独命名避免引用处写死色值。 */
+  --color-on-accent-secondary: rgba(255, 255, 255, 0.8);
+  /* 轮播标准卡的渐变底是固定浅色（不随主题翻转），文字因此固定用深色。
+     值取 tokens/index.ts 的 text.primary（#191919）与 brand.black40。 */
+  --color-on-light-surface-1: #191919;
+  --color-on-light-surface-2: rgba(0, 0, 0, 0.7);
+  /* 中性色（站点 --color-neutral-6）：仅用于封面加载前的占位底色 */
+  --color-neutral-6: #999999;
+
+  /* 间距 */
+  --spacing-page: 16px;
+  --spacing-module: 30px;
+  --spacing-element-1: 16px;
+  --spacing-element-2: 8px;
+  --spacing-element-3: 4px;
+
+  /* 固定容器高度 */
+  --height-status-bar: 20px;
+  --height-top-bar: 48px;
+  --height-search-bar: 32px;
+  --height-bottom-nav: 64px;
+}
+
+/* 暗模式 */
+[data-theme='dark'] {
+  --color-bg: var(--color-ui-basic-bg-base-1);
+  --color-bg-secondary: var(--color-ui-basic-bg-base-1);
+  /* 站点 token 镜像 · 暗色（generated/tokens.css 的暗色组） */
+  --color-functional-green-6: #35d894;
+  --color-functional-blue-6: #0a85ff;
+  --color-ui-basic-text-1: #ffffffe5;
+  --color-ui-basic-text-2: #ffffff80;
+  --color-ui-basic-text-3: #ffffff66;
+  --color-ui-basic-line-1: #ffffff1a;
+  --color-ui-basic-line-4: #ffffff1a;
+  --color-ui-advanced-gradient-floating-overlay-s1: #333333fa;
+  --color-ui-advanced-gradient-floating-overlay-s2: #333333d9;
+  --color-ui-advanced-scrim-sheet: #00000052;
+  --color-ui-advanced-scrim-dialog-alert: #00000099;
+  --color-ui-basic-fill-element-2: rgba(255, 255, 255, 0.12);
+  --color-ui-basic-fill-element-3: rgba(255, 255, 255, 0.14);
+  --color-ui-basic-bg-base-1: #000000;
+  --color-ui-basic-bg-base-2: #292929;
+  --color-ui-basic-bg-base-3: #333333;
+  /* base-1（页面底色）的 rgb 三元组，深色为纯黑 */
+  --card-accent-fallback-rgb: 0, 0, 0;
+  --color-ui-advanced-fill-list-item-card: #ffffff1f;
+  --color-on-accent-default: #ffffff;
+  --color-ui-basic-fill-button-white-1: #ffffff66;
+  --color-ui-basic-fill-button-white-2: #ffffff80;
+}
+
+/* ─── Reset & Base ──────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  /* 嵌入真机预览时页面自己滚动：隐藏文档滚动条，避免在机身右侧露出一条灰条。 */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--color-text-1);
+  /* 与 Band / 列表页一致：通栏用 secondary，避免与 shell 分层色差 */
+  background-color: var(--color-bg-secondary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

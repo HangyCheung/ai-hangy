@@ -1,0 +1,829 @@
+const imgOicBachelorCapFill = "https://www.figma.com/api/mcp/asset/3f639a64-b664-4125-bad6-03f8f46499da.svg";
+const imgIcon = "https://www.figma.com/api/mcp/asset/75ae2ecb-4bec-4781-a2a7-5d9e60732baa.svg";
+const imgIcon1 = "https://www.figma.com/api/mcp/asset/23497c17-dd8e-4b64-a08e-4255810c0e6d.svg";
+const imgIcon2 = "https://www.figma.com/api/mcp/asset/10f15a93-862a-42c1-96b8-beb773b25533.svg";
+const imgEllipse3000 = "https://www.figma.com/api/mcp/asset/0e6f96bb-512b-4e7f-be0f-240be7ec2aaf.png";
+const imgAppLogo = "https://www.figma.com/api/mcp/asset/fd931da1-4e01-47f1-91e3-6ef45c350721.png";
+const imgAppLogo1 = "https://www.figma.com/api/mcp/asset/79c50163-8638-42c4-badd-e80987b7ad28.png";
+const imgAppLogo2 = "https://www.figma.com/api/mcp/asset/0c8ac886-2527-4981-b21d-99f03e3af7df.png";
+const img2024AppLogoIconAnnray = "https://www.figma.com/api/mcp/asset/b8aa154a-ee86-4a4f-a460-5d8ab5cba208.png";
+const img = "https://www.figma.com/api/mcp/asset/cc9d4e4a-dead-4059-82a6-5c65e6cab043.png";
+const img2024AppLogoIconAnnray1 = "https://www.figma.com/api/mcp/asset/d22d283d-f993-43ef-bfdd-b456ecb06bdd.png";
+const img2024AppLogoIconAnnray2 = "https://www.figma.com/api/mcp/asset/e72dd6a5-ef8f-4228-8ba0-6974e8e5d78a.png";
+const img2024AppLogoIconAnnray3 = "https://www.figma.com/api/mcp/asset/90207ae0-134d-4cf4-bdce-d2fb3d166f78.png";
+const img2024AppLogoIconAnnray4 = "https://www.figma.com/api/mcp/asset/09080190-d38a-4e23-872c-40ee8410c703.png";
+const img2024AppLogoIconAnnray5 = "https://www.figma.com/api/mcp/asset/c952babd-0b21-4206-8a06-7d93c2876cef.png";
+const imgRectangle1 = "https://www.figma.com/api/mcp/asset/63bb6797-1432-444b-bdbe-93fd091e0fd1.png";
+const imgRectangle2 = "https://www.figma.com/api/mcp/asset/8ace1636-e7ab-4e15-aa80-35aa027f9f03.png";
+const imgRectangle3 = "https://www.figma.com/api/mcp/asset/63dd0f73-30ab-4552-9b0f-e1117fc32723.png";
+const imgRectangle4 = "https://www.figma.com/api/mcp/asset/9ff464c6-2b01-4f5e-858b-b10806b437dc.png";
+const imgAppLogo3 = "https://www.figma.com/api/mcp/asset/0f629748-194a-4b1c-83c0-6e8b4f5b40ba.png";
+const imgAppLogo4 = "https://www.figma.com/api/mcp/asset/8e0c1735-fa5e-48dd-85de-b20777d02e66.png";
+const imgAppLogo5 = "https://www.figma.com/api/mcp/asset/dac37130-4222-4886-b34b-e96fe2f79dea.png";
+const imgDividerInRow = "https://www.figma.com/api/mcp/asset/0406aa8c-6937-4d73-8b7a-20686a88b118.svg";
+const imgIcChevronRightOutline = "https://www.figma.com/api/mcp/asset/f8ce364a-d647-4d93-855c-fdaa3f568d53.svg";
+const imgIcVipOutline = "https://www.figma.com/api/mcp/asset/b9aba976-4c9c-4627-8d3d-18afc3cf76b7.svg";
+const imgIcHistoryOutline = "https://www.figma.com/api/mcp/asset/f7708959-0813-459b-9144-0ce2f4fe3918.svg";
+const imgIcFavoriteOutline = "https://www.figma.com/api/mcp/asset/4ed48dff-914d-45cc-9f60-8de7e08c2c39.svg";
+const imgIcReservationOutline = "https://www.figma.com/api/mcp/asset/80b2dc80-9034-49bc-84dc-0b224611f39b.svg";
+const imgIcBackupOutline = "https://www.figma.com/api/mcp/asset/c7143922-27ae-4ad7-9356-7ec6543af007.svg";
+const imgIcMessageOutline = "https://www.figma.com/api/mcp/asset/7029ea15-3994-4f7d-9285-46d2c04e90fd.svg";
+const imgIcFeedbackOutline = "https://www.figma.com/api/mcp/asset/780026ea-1a18-43c7-852b-09d02a4b5081.svg";
+const imgIcUpdateOutline = "https://www.figma.com/api/mcp/asset/bc79dac0-59a3-4474-ac1b-3dd2a61b7749.svg";
+const imgDividerInRow1 = "https://www.figma.com/api/mcp/asset/10139663-4036-4840-84b6-e49cc0476e85.svg";
+const imgIcHomeFilled = "https://www.figma.com/api/mcp/asset/ac209bf1-a61d-4b25-9df2-4dae86ef6f72.svg";
+const imgIcGameFilled = "https://www.figma.com/api/mcp/asset/60de1eb7-4502-4e20-afd1-1c9d73d6e5c1.svg";
+const imgIcEducationFilled = "https://www.figma.com/api/mcp/asset/e4cbdd69-7d93-4dd0-9bce-96ae1f18ff4c.svg";
+const imgIcBoltFilled = "https://www.figma.com/api/mcp/asset/c06ebb7f-925f-4713-9ad8-c16f11e33a66.svg";
+const imgIcPeopleFilled = "https://www.figma.com/api/mcp/asset/724563ff-79ed-4965-8423-4d32271e21a7.svg";
+const imgIcon3 = "https://www.figma.com/api/mcp/asset/06bd8492-7c61-483d-8aa2-9746bfd0de5c.svg";
+const imgIcSettingsOutline = "https://www.figma.com/api/mcp/asset/399b66f0-e9d6-4dee-9a6c-25751e4cc1ef.svg";
+const imgIc = "https://www.figma.com/api/mcp/asset/ecc2fb99-abd6-4dca-8003-a573af48b9a7.svg";
+const imgIc1 = "https://www.figma.com/api/mcp/asset/96199629-5bdb-4253-9a5e-68b507e36228.svg";
+const imgOicTranslateAiFill = "https://www.figma.com/api/mcp/asset/9c156f75-7beb-40cf-a14a-aa413c63af10.svg";
+const imgUnion = "https://www.figma.com/api/mcp/asset/7bcfce89-a022-40d1-a3c0-b9cedf04f9ab.svg";
+
+function HomeIndicator({ className }: { className?: string }) {
+  return (
+    <div className={className || "content-stretch flex h-[16px] items-center justify-between px-[24px] relative w-[360px]"} data-node-id="848:155138" data-name="HomeIndicator">
+      <div className="-translate-x-1/2 absolute backdrop-blur-[10px] bg-[var(--ui_basic\/text\/3,rgba(0,0,0,0.3))] bottom-[4px] h-[4px] left-1/2 rounded-[111px] w-[72px]" data-node-id="848:155137" />
+    </div>
+  );
+}
+
+function OicBachelorCapFill({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="365:30714" data-name="oic_bachelor_cap_fill">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOicBachelorCapFill} />
+    </div>
+  );
+}
+
+function StatusBar({ className }: { className?: string }) {
+  return (
+    <div className={className || "content-stretch flex gap-[249.903px] items-start justify-center pb-[4px] pt-[8px] px-[20px] relative w-[360px]"} data-node-id="187:12513" data-name="Status Bar">
+      <div className="content-stretch flex flex-[1_0_0] items-center justify-between min-w-px relative" data-node-id="187:12497" data-name="Frame">
+        <div className="[word-break:break-word] flex flex-col font-['Rookery_New:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[12.233px] text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] tracking-[0.0874px] whitespace-nowrap" data-node-id="187:12498">
+          <p className="leading-[17.476px]">11:35</p>
+        </div>
+        <div className="content-stretch flex gap-[0.874px] items-center justify-end relative shrink-0 w-[43.689px]" data-node-id="187:12499" data-name="right icons">
+          <div className="relative shrink-0 size-[13.981px]" data-node-id="187:12500" data-name="wifi">
+            <div className="absolute left-0 size-[13.981px] top-0" data-node-id="187:12501" data-name="icon">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+            </div>
+          </div>
+          <div className="relative shrink-0 size-[13.981px]" data-node-id="187:12504" data-name="cell">
+            <div className="absolute left-0 size-[13.981px] top-0" data-node-id="187:12505" data-name="icon">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon1} />
+            </div>
+          </div>
+          <div className="relative shrink-0 size-[13.981px]" data-node-id="187:12508" data-name="battery">
+            <div className="absolute left-0 size-[13.981px] top-0" data-node-id="187:12509" data-name="icon">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon2} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function Phone() {
+  return (
+    <div className="bg-[var(--u-base\/bg\/base-2,#f7f8f9)] border-8 border-black border-solid overflow-clip relative rounded-[24px] size-full" data-node-id="5570:155949" data-name="我的_phone">
+      <div className="absolute bg-[var(--u-base\/bg\/base-2,#f7f8f9)] border-8 border-black border-solid h-[1364px] left-0 overflow-clip rounded-[24px] top-0 w-[360px]" data-node-id="5570:155954" data-name="我的">
+        <div className="absolute content-stretch flex flex-col items-center left-0 overflow-x-clip overflow-y-auto pt-[86px] top-0 w-[360px]" data-node-id="5570:155959">
+          <div className="content-stretch flex gap-[12px] items-center px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-[360px]" data-node-id="5570:155960">
+            <div className="relative shrink-0 size-[56px]" data-node-id="5570:155961">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" height="56" src={imgEllipse3000} width="56" />
+            </div>
+            <div className="content-stretch flex gap-[8px] items-start relative shrink-0" data-node-id="5570:155962">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[4px] items-start justify-center not-italic pr-[8px] relative shrink-0 whitespace-nowrap" data-node-id="5570:155964">
+                <p className="font-['HYQiHei:70S'] leading-[normal] min-w-full overflow-hidden relative shrink-0 text-[#111] text-[16px] text-ellipsis w-[min-content]" data-node-id="5570:155965">
+                  Hangy
+                </p>
+                <div className="flex flex-col font-[family-name:var(--文字\/字体\/文本,'HYQiHei:60S')] justify-center leading-[0] opacity-80 relative shrink-0 text-[color:var(--u-base\/text\/text-1,#707070)] text-[length:var(--文字\/字号\/正文\/2级正文12-16,12px)]" data-node-id="5570:155966">
+                  <p className="leading-[normal]">u***@website.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[142.2px] items-start px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:155967">
+            <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex flex-[1_0_0] items-center justify-center min-h-px relative rounded-[var(--r_l1,20px)] w-full" data-node-id="5570:155968" data-name="Component 70/管理">
+              <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px pl-[var(--spacing\/screen_margin,16px)] py-[var(--p_list_item_4,16px)] relative" data-node-id="5570:155969">
+                <div className="content-stretch flex flex-col gap-[2px] items-start pb-[var(--p_button_m2,12px)] relative shrink-0" data-node-id="5570:155970">
+                  <div className="content-stretch flex gap-[4px] items-center justify-center relative shrink-0 w-full" data-node-id="5570:155971">
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="5570:155972">
+                      <p className="leading-[var(--lineheight\/22,22px)]">待更新</p>
+                    </div>
+                    <div className="bg-[var(--functional\/red\/6,#f33)] content-stretch flex items-center justify-center max-h-[18px] max-w-[18px] min-h-[18px] min-w-[18px] overflow-clip px-[var(--p_list_item_1,4px)] relative rounded-[var(--r_full,999px)] shrink-0 size-[18px]" data-node-id="5570:155973" data-name="Badge">
+                      <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/d_din-exp,'D-DIN_Exp:DINExp-Bold')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--on_accent_default,white)] text-[length:var(--size\/subtitle\/12,12px)] text-center whitespace-nowrap" data-node-id="I5570:155973;736:80944">
+                        <p className="leading-[normal]">6</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] w-full" data-node-id="5570:155974">
+                    <p className="leading-[normal]">2个应用</p>
+                  </div>
+                </div>
+                <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="5570:155975">
+                  <div className="col-1 ml-[25.6px] mt-[10.07px] relative rounded-[10px] row-1 size-[32px]" data-node-id="5570:155976" data-name="抖音 App Logo">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[10px] size-full" src={imgAppLogo} />
+                  </div>
+                  <div className="col-1 ml-0 mt-0 relative rounded-[10px] row-1 size-[42px]" data-node-id="5570:155977" data-name="小红书 App Logo">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[10px] size-full" src={imgAppLogo1} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex h-full items-center py-[16px] relative shrink-0 w-0" data-node-id="5570:155978">
+                <div className="flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="5570:155979" style={{ containerType: "size" }}>
+                  <div className="flex-none h-[100cqw] rotate-90 w-[100cqh]">
+                    <div className="relative size-full" data-name="DividerInRow">
+                      <div className="absolute inset-[0_0_-0.8px_0]">
+                        <img alt="" className="block max-w-none size-full" src={imgDividerInRow} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between leading-[0] min-w-px pl-[var(--spacing\/screen_margin,16px)] py-[var(--p_list_item_4,16px)] relative" data-node-id="5570:155980">
+                <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start pb-[var(--p_button_m2,12px)] relative shrink-0" data-node-id="5570:155981">
+                  <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] w-full" data-node-id="5570:155982">
+                    <p className="leading-[var(--lineheight\/22,22px)]">下载管理</p>
+                  </div>
+                  <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] w-full" data-node-id="5570:155983">
+                    <p className="leading-[normal]">2个任务</p>
+                  </div>
+                </div>
+                <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid place-items-start relative shrink-0" data-node-id="5570:155984">
+                  <div className="border-[0.343px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid col-1 h-[32px] ml-[26px] mt-[10px] overflow-clip relative rounded-[16px] row-1 w-[var(--56,32px)]" data-node-id="5570:155985" data-name="Accessory/imageAppicon">
+                    <div className="absolute inset-[-0.34px]" data-node-id="I5570:155985;227:23817" data-name="高德地图 App Logo">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo2} />
+                    </div>
+                  </div>
+                  <div className="border-[0.504px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid col-1 h-[42px] ml-0 mt-0 overflow-clip relative rounded-[14px] row-1 w-[var(--50,42px)]" data-node-id="5570:155986" data-name="Accessory/imageAppicon">
+                    <div className="absolute inset-[-0.5px]" data-node-id="I5570:155986;227:23811" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img2024AppLogoIconAnnray} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-center px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:155987">
+            <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[var(--r_l1,20px)] shrink-0 w-full" data-node-id="5570:155988" data-name="空间清理">
+              <div className="content-stretch flex items-center pb-[var(--p_list_item_2,8px)] pl-[var(--spacing\/screen_margin,16px)] pr-[var(--spacing\/app_group_padding,14px)] pt-[var(--p_list_item_4,16px)] relative shrink-0 w-full" data-node-id="5570:155989" data-name="SectionTitleBar">
+                <div className="content-center flex flex-[1_0_0] flex-wrap gap-[4px] items-center min-w-px relative" data-node-id="I5570:155989;227:22074" data-name="title-group">
+                  <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="I5570:155989;227:22075">
+                    空间管理
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-col items-end justify-center relative shrink-0" data-node-id="I5570:155989;227:22125" data-name="-SectionTitleBarRight / Disclosure">
+                  <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="I5570:155989;227:22126" data-name="🟡 ButtonDisclosure">
+                    <div className="content-stretch flex items-center justify-center relative shrink-0 size-[20px]" data-node-id="I5570:155989;227:22128">
+                      <div className="relative shrink-0 size-[16px]" data-node-id="I5570:155989;1013:92505" data-name="ic_chevron-right_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcChevronRightOutline} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[8px] items-center overflow-clip pb-[var(--p_list_item_4,16px)] pt-[var(--p_list_item_2,8px)] px-[var(--spacing\/screen_margin,16px)] relative shrink-0 w-full" data-node-id="5570:155990" data-name="存储信息">
+                <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-center min-w-px relative" data-node-id="5570:155991">
+                  <div className="relative shrink-0 size-[36px]" data-node-id="5570:155992" data-name="清理图标素材">
+                    <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                      <img alt="" className="absolute left-[-22.09%] max-w-none size-[145.12%] top-[-22.09%]" src={img} />
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col h-[35px] items-start min-w-px overflow-clip relative" data-node-id="5570:155993" data-name="空间统计">
+                    <div className="content-stretch flex flex-[1_0_0] gap-[2px] items-center min-h-px relative w-full" data-node-id="5570:155994">
+                      <div className="content-stretch flex flex-col items-center justify-center pb-[2px] relative shrink-0 w-[11px]" data-node-id="5570:155995">
+                        <div className="[word-break:break-word] flex flex-col font-['D-DIN_Exp:DINExp-Bold'] justify-end leading-[0] not-italic relative shrink-0 text-[18px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-center w-full" data-node-id="5570:155996">
+                          <p className="leading-[normal]">6</p>
+                        </div>
+                      </div>
+                      <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)]" data-node-id="5570:155997">
+                        <p className="leading-[normal]">个应用推荐卸载，共172MB</p>
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/10,10px)] w-full" data-node-id="5570:155998">
+                      <p className="leading-[1.2]">存储空间：88GB可用 / 128GB</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="5570:155999" data-name="Button">
+                  <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:155999;815:79033">
+                    <p className="leading-[normal]">去清理</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[150.2px] items-center px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:156000">
+            <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[var(--r_l1,20px)] shrink-0 w-[328px]" data-node-id="5570:156001" data-name="空间清理">
+              <div className="content-stretch flex items-center pb-[var(--p_list_item_2,8px)] pl-[var(--spacing\/screen_margin,16px)] pr-[var(--spacing\/app_group_padding,14px)] pt-[var(--p_list_item_4,16px)] relative shrink-0 w-full" data-node-id="5570:156002" data-name="SectionTitleBar">
+                <div className="content-center flex flex-[1_0_0] flex-wrap gap-[4px] items-center min-w-px relative" data-node-id="I5570:156002;227:22074" data-name="title-group">
+                  <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="I5570:156002;227:22075">
+                    我的小游戏
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-col items-end justify-center relative shrink-0" data-node-id="I5570:156002;227:22125" data-name="-SectionTitleBarRight / Disclosure">
+                  <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="I5570:156002;227:22126" data-name="🟡 ButtonDisclosure">
+                    <div className="content-stretch flex items-center justify-center relative shrink-0 size-[20px]" data-node-id="I5570:156002;227:22128">
+                      <div className="relative shrink-0 size-[16px]" data-node-id="I5570:156002;1013:92505" data-name="ic_chevron-right_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcChevronRightOutline} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex items-start pb-[var(--p_list_item_2,8px)] px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:156003">
+                <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_4,12px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156004" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-col gap-[var(--g_list_item_3,8px)] items-center relative shrink-0" data-node-id="I5570:156004;1320:147490" data-name=".GridItem">
+                    <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid h-[50px] overflow-clip relative rounded-[var(--r_full,999px)] shrink-0 w-[40px]" data-node-id="I5570:156004;1320:147491" data-name="Accessory/imageAppicon">
+                      <div className="absolute inset-[-0.6px] rounded-[147.273px]" data-node-id="I5570:156004;1320:147491;736:75326" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[147.273px] size-full" src={img2024AppLogoIconAnnray1} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="I5570:156004;1320:147492">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">英雄联盟</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_4,12px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156005" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-col gap-[var(--g_list_item_3,8px)] items-center relative shrink-0" data-node-id="I5570:156005;1320:147490" data-name=".GridItem">
+                    <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid h-[50px] overflow-clip relative rounded-[var(--r_full,999px)] shrink-0 w-[40px]" data-node-id="I5570:156005;1320:147491" data-name="Accessory/imageAppicon">
+                      <div className="absolute inset-[-0.6px] rounded-[152.727px]" data-node-id="I5570:156005;1320:147491;736:75326" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[152.727px] size-full" src={img2024AppLogoIconAnnray2} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="I5570:156005;1320:147492">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">地下城与勇士</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_4,12px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156006" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-col gap-[var(--g_list_item_3,8px)] items-center relative shrink-0" data-node-id="I5570:156006;1320:147490" data-name=".GridItem">
+                    <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid h-[50px] overflow-clip relative rounded-[var(--r_full,999px)] shrink-0 w-[40px]" data-node-id="I5570:156006;1320:147491" data-name="Accessory/imageAppicon">
+                      <div className="absolute inset-[-0.6px] rounded-[147.273px]" data-node-id="I5570:156006;1320:147491;736:75326" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[147.273px] size-full" src={img2024AppLogoIconAnnray3} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="I5570:156006;1320:147492">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">魔兽世界</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_4,12px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156007" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-col gap-[var(--g_list_item_3,8px)] items-center relative shrink-0" data-node-id="I5570:156007;1320:147490" data-name=".GridItem">
+                    <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid h-[50px] overflow-clip relative rounded-[var(--r_full,999px)] shrink-0 w-[40px]" data-node-id="I5570:156007;1320:147491" data-name="Accessory/imageAppicon">
+                      <div className="absolute inset-[-0.6px] rounded-[147.273px]" data-node-id="I5570:156007;1320:147491;736:75326" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[147.273px] size-full" src={img2024AppLogoIconAnnray4} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="I5570:156007;1320:147492">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">果冻碰撞</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_4,12px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156008" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-col gap-[var(--g_list_item_3,8px)] items-center relative shrink-0" data-node-id="I5570:156008;1320:147490" data-name=".GridItem">
+                    <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid h-[50px] overflow-clip relative rounded-[var(--r_full,999px)] shrink-0 w-[40px]" data-node-id="I5570:156008;1320:147491" data-name="Accessory/imageAppicon">
+                      <div className="absolute inset-[-0.6px] rounded-[147.273px]" data-node-id="I5570:156008;1320:147491;736:75326" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[147.273px] size-full" src={img2024AppLogoIconAnnray5} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="I5570:156008;1320:147492">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">火影忍者</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-center px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-[360px]" data-node-id="5570:156009">
+            <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[var(--r_l1,20px)] shrink-0 w-[328px]" data-node-id="5570:156010" data-name="空间清理">
+              <div className="content-stretch flex items-center pb-[var(--p_list_item_2,8px)] pl-[var(--spacing\/screen_margin,16px)] pr-[var(--spacing\/app_group_padding,14px)] pt-[var(--p_list_item_4,16px)] relative shrink-0 w-full" data-node-id="5570:156011" data-name="SectionTitleBar">
+                <div className="content-center flex flex-[1_0_0] flex-wrap gap-[4px] items-center min-w-px relative" data-node-id="I5570:156011;227:22074" data-name="title-group">
+                  <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="I5570:156011;227:22075">
+                    我的壁纸
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-col items-end justify-center relative shrink-0" data-node-id="I5570:156011;227:22125" data-name="-SectionTitleBarRight / Disclosure">
+                  <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="I5570:156011;227:22126" data-name="🟡 ButtonDisclosure">
+                    <div className="content-stretch flex items-center justify-center relative shrink-0 size-[20px]" data-node-id="I5570:156011;227:22128">
+                      <div className="relative shrink-0 size-[16px]" data-node-id="I5570:156011;1013:92505" data-name="ic_chevron-right_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcChevronRightOutline} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[var(--spacing\/app_item_padding,8px)] items-start pb-[var(--p_list_item_4,16px)] pt-[var(--p_list_item_2,8px)] px-[var(--spacing\/screen_margin,16px)] relative shrink-0 w-full" data-node-id="5570:156012" data-name="详情图">
+                <div className="aspect-[102/186] border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid flex-[1_0_0] min-w-px overflow-clip relative rounded-[var(--r_m3,16px)]" data-node-id="I5570:156012;315:97662">
+                  <div className="absolute bg-size-[220.11834383010864px_124.00000035762787px] bg-top-left h-[186px] left-[-0.6px] rounded-[8px] top-[-0.6px] w-[103px]" data-node-id="I5570:156012;315:97663" style={{ backgroundImage: `url("${imgRectangle1}")` }} />
+                </div>
+                <div className="aspect-[102/186] border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid flex-[1_0_0] min-w-px overflow-clip relative rounded-[var(--r_m3,16px)]" data-node-id="I5570:156012;315:97691">
+                  <div className="absolute h-[186px] left-[-0.6px] rounded-[8px] top-[-0.6px] w-[103px]" data-node-id="I5570:156012;315:97692">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgRectangle2} />
+                  </div>
+                </div>
+                <div className="aspect-[102/186] border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid flex-[1_0_0] min-w-px overflow-clip relative rounded-[var(--r_m3,16px)]" data-node-id="I5570:156012;315:97694">
+                  <div className="absolute h-[186px] left-[-0.6px] rounded-[8px] top-[-0.6px] w-[103px]" data-node-id="I5570:156012;315:97695">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgRectangle3} />
+                  </div>
+                </div>
+                <div className="aspect-[102/186] border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid flex-[1_0_0] min-w-px overflow-clip relative rounded-[var(--r_m3,16px)]" data-node-id="I5570:156012;5552:147227">
+                  <div className="absolute bg-size-[84.43935513496399px_122.99999397993088px] bg-top-left h-[186px] left-[-0.6px] rounded-[8px] top-[-0.6px] w-[103px]" data-node-id="I5570:156012;5552:147228" style={{ backgroundImage: `url("${imgRectangle4}")` }} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-[360px]" data-node-id="5570:156013">
+            <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[var(--r_l1,20px)]" data-node-id="5570:156014" data-name="Component 70/管理">
+              <div className="content-stretch flex items-center pb-[var(--p_list_item_2,8px)] pl-[var(--spacing\/screen_margin,16px)] pr-[var(--spacing\/app_group_padding,14px)] pt-[var(--p_list_item_4,16px)] relative shrink-0 w-full" data-node-id="5570:156015" data-name="SectionTitleBar">
+                <div className="content-center flex flex-[1_0_0] flex-wrap gap-[4px] items-center min-w-px relative" data-node-id="I5570:156015;227:22074" data-name="title-group">
+                  <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="I5570:156015;227:22075">
+                    其他服务
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col items-start pb-[var(--p_list_item_2,8px)] px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:156016">
+                <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-start justify-center px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:156017" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156018" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156019">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156020" data-name="ic_vip_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcVipOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156021">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">VIP俱乐部</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156023" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156024">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156025" data-name="ic_history_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcHistoryOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156026">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">安装历史</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156028" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156029">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156030" data-name="ic_favorite_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcFavoriteOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156031">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">我的收藏</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156033" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156034">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156035" data-name="ic_reservation_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcReservationOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156036">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">我的预约</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-start justify-center px-[var(--spacing\/app_item_padding,8px)] relative shrink-0 w-full" data-node-id="5570:156038" data-name="-AppCollectionElement">
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156039" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156040">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156041" data-name="ic_backup_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcBackupOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156042">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">应用备份</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156044" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156045">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156046" data-name="ic_message_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcMessageOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156047">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">我的消息</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156049" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156050">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156051" data-name="ic_feedback_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcFeedbackOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156052">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">意见反馈</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g_list_item_1,4px)] items-center min-w-px px-[var(--spacing\/app_item_padding,8px)] py-[var(--p_list_item_2,8px)] relative" data-node-id="5570:156054" data-name=".GridItem">
+                    <div className="content-stretch flex items-center overflow-clip p-[6px] relative shrink-0" data-node-id="5570:156055">
+                      <div className="relative shrink-0 size-[28px]" data-node-id="5570:156056" data-name="ic_update_outline">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcUpdateOutline} />
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/subtitle\/12,12px)] text-center text-ellipsis w-[60px] whitespace-nowrap" data-node-id="5570:156057">
+                      <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">检查更新</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start pt-[var(--spacing\/list_item_padding,8px)] relative shrink-0 w-[360px]" data-node-id="5570:156059" data-name="应用列表组">
+            <div className="content-stretch flex h-[40px] items-center pl-[var(--spacing\/screen_margin,16px)] pr-[var(--spacing\/app_group_padding,14px)] py-[var(--p_list_item_2,8px)] relative shrink-0 w-full" data-node-id="I5570:156059;227:22420" data-name="SectionTitleBar">
+              <div className="content-center flex flex-[1_0_0] flex-wrap gap-[4px] h-[24px] items-center min-w-px relative" data-node-id="I5570:156059;227:22420;227:22074" data-name="title-group">
+                <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="I5570:156059;227:22420;227:22075">
+                  在这里，继续探索
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col items-end justify-center relative shrink-0" data-node-id="I5570:156059;227:22420;227:22125" data-name="-SectionTitleBarRight / Disclosure">
+                <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="I5570:156059;227:22420;227:22126" data-name="🟡 ButtonDisclosure">
+                  <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-right whitespace-nowrap" data-node-id="I5570:156059;227:22420;227:22127">
+                    <p className="leading-[normal]">更多</p>
+                  </div>
+                  <div className="content-stretch flex items-center justify-center relative shrink-0 size-[20px]" data-node-id="I5570:156059;227:22420;227:22128">
+                    <div className="relative shrink-0 size-[16px]" data-node-id="I5570:156059;227:22420;1013:92505" data-name="ic_chevron-right_outline">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcChevronRightOutline} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="h-[240px] overflow-clip relative shrink-0 w-full" data-node-id="I5570:156059;227:22421">
+              <div className="absolute content-stretch flex gap-[2px] items-start left-0 pl-[var(--spacing\/app_grid_padding,4px)] pr-[var(--p_list_item_1,4px)] right-[20px] top-0" data-node-id="I5570:156059;956:319824" data-name="三行应用集">
+                <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="I5570:156059;227:22422" data-name="1 列">
+                  <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="I5570:156059;227:22423">
+                    <div className="content-stretch flex h-[80px] items-center relative rounded-[var(--r_m3,16px)] shrink-0 w-full" data-node-id="I5570:156059;227:22423;956:253257">
+                      <div className="content-stretch flex items-center p-[12px] relative shrink-0" data-node-id="I5570:156059;227:22423;956:204247">
+                        <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid overflow-clip relative rounded-[16px] shrink-0 size-[56px]" data-node-id="I5570:156059;227:22423;227:23898" data-name="Accessory/imageAppicon">
+                          <div className="absolute inset-[-0.6px]" data-node-id="I5570:156059;227:22423;227:23898;227:23817" data-name="美团 App Logo">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo1} />
+                          </div>
+                        </div>
+                      </div>
+                      <div className="content-stretch flex flex-[1_0_0] gap-[8px] h-full items-center min-w-px pr-[12px] relative" data-node-id="I5570:156059;227:22423;227:24506">
+                        <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px relative" data-node-id="I5570:156059;227:22423;972:85324">
+                          <div className="content-stretch flex h-[80px] items-center justify-between relative shrink-0 w-full" data-node-id="I5570:156059;227:22423;5102:269374">
+                            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start justify-center min-w-px relative" data-node-id="I5570:156059;227:22423;227:23515">
+                              <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[var(--lineheight\/22,22px)] min-w-full overflow-hidden relative shrink-0 text-[16px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156059;227:22423;227:23516">
+                                微信
+                              </p>
+                              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-full overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156059;227:22423;227:23517">
+                                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">随时联系，分享生活</p>
+                              </div>
+                              <div className="content-stretch flex gap-[4px] items-start relative shrink-0" data-node-id="I5570:156059;227:22423;312:74769">
+                                <div className="bg-[var(--functional\/purple\/1,rgba(157,71,255,0.1))] content-stretch flex items-center justify-center p-[3px] relative rounded-[4px] shrink-0" data-node-id="I5570:156059;227:22423;312:70943" data-name="text_tag">
+                                  <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--functional\/purple\/6,#9d47ff)] text-[length:var(--size\/subtitle\/10,10px)] whitespace-nowrap" data-node-id="I5570:156059;227:22423;312:70943;240:28742">
+                                    <p className="leading-[1.2]">50%用户在用</p>
+                                  </div>
+                                </div>
+                                <div className="bg-[var(--functional\/red\/1,rgba(255,51,51,0.1))] content-stretch flex items-center justify-center p-[3px] relative rounded-[4px] shrink-0" data-node-id="I5570:156059;227:22423;312:72856">
+                                  <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--functional\/red\/6,#f33)] text-[length:var(--size\/subtitle\/10,10px)] whitespace-nowrap" data-node-id="I5570:156059;227:22423;312:72856;240:28736">
+                                    <p className="leading-[1.2]">本周飙升</p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-center relative shrink-0" data-node-id="I5570:156059;227:22423;4360:156751">
+                              <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="I5570:156059;227:22423;956:249796" data-name="Button">
+                                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:156059;227:22423;956:249796;815:79033">
+                                  <p className="leading-[normal]">安装</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="h-0 relative shrink-0 w-full" data-node-id="I5570:156059;227:22423;972:81813" data-name="DividerInRow">
+                            <div className="absolute inset-[-0.3px_0]">
+                              <img alt="" className="block max-w-none size-full" src={imgDividerInRow1} />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="I5570:156059;227:22424">
+                    <div className="content-stretch flex h-[80px] items-center justify-between relative rounded-[var(--r_m3,16px)] shrink-0 w-full" data-node-id="I5570:156059;227:22424;956:253257">
+                      <div className="content-stretch flex items-center p-[12px] relative shrink-0" data-node-id="I5570:156059;227:22424;956:204247">
+                        <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid overflow-clip relative rounded-[16px] shrink-0 size-[56px]" data-node-id="I5570:156059;227:22424;227:23898" data-name="Accessory/imageAppicon">
+                          <div className="absolute inset-[-0.6px]" data-node-id="I5570:156059;227:22424;227:23898;227:23817" data-name="高德地图 App Logo">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo2} />
+                          </div>
+                        </div>
+                      </div>
+                      <div className="content-stretch flex flex-[1_0_0] gap-[8px] h-full items-center min-w-px pr-[12px] relative" data-node-id="I5570:156059;227:22424;227:24506">
+                        <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px relative" data-node-id="I5570:156059;227:22424;972:85324">
+                          <div className="content-stretch flex h-[80px] items-center justify-between relative shrink-0 w-full" data-node-id="I5570:156059;227:22424;5102:269374">
+                            <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start justify-center min-w-px relative whitespace-nowrap" data-node-id="I5570:156059;227:22424;227:23515">
+                              <p className="font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[var(--lineheight\/22,22px)] min-w-full overflow-hidden relative shrink-0 text-[16px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-ellipsis w-[min-content]" data-node-id="I5570:156059;227:22424;227:23516">
+                                支付宝
+                              </p>
+                              <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-full overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-ellipsis w-[min-content]" data-node-id="I5570:156059;227:22424;227:23517">
+                                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">支付便捷，生活省心</p>
+                              </div>
+                            </div>
+                            <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-center relative shrink-0" data-node-id="I5570:156059;227:22424;4360:156751">
+                              <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="I5570:156059;227:22424;956:249796" data-name="Button">
+                                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:156059;227:22424;956:249796;815:79033">
+                                  <p className="leading-[normal]">安装</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="h-0 relative shrink-0 w-full" data-node-id="I5570:156059;227:22424;972:81813" data-name="DividerInRow">
+                            <div className="absolute inset-[-0.3px_0]">
+                              <img alt="" className="block max-w-none size-full" src={imgDividerInRow1} />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="I5570:156059;227:22425">
+                    <div className="content-stretch flex h-[80px] items-center justify-between relative rounded-[var(--r_m3,16px)] shrink-0 w-full" data-node-id="I5570:156059;227:22425;956:253257">
+                      <div className="content-stretch flex items-center p-[12px] relative shrink-0" data-node-id="I5570:156059;227:22425;956:204247">
+                        <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid overflow-clip relative rounded-[16px] shrink-0 size-[56px]" data-node-id="I5570:156059;227:22425;227:23898" data-name="Accessory/imageAppicon">
+                          <div className="absolute inset-[-0.6px]" data-node-id="I5570:156059;227:22425;227:23898;227:23817" data-name="京东 App Logo">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo3} />
+                          </div>
+                        </div>
+                      </div>
+                      <div className="content-stretch flex flex-[1_0_0] gap-[8px] h-full items-center min-w-px pr-[12px] relative" data-node-id="I5570:156059;227:22425;227:24506">
+                        <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px relative" data-node-id="I5570:156059;227:22425;972:85324">
+                          <div className="content-stretch flex h-[80px] items-center justify-between relative shrink-0 w-full" data-node-id="I5570:156059;227:22425;5102:269374">
+                            <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start justify-center min-w-px relative whitespace-nowrap" data-node-id="I5570:156059;227:22425;227:23515">
+                              <p className="font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[var(--lineheight\/22,22px)] min-w-full overflow-hidden relative shrink-0 text-[16px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-ellipsis w-[min-content]" data-node-id="I5570:156059;227:22425;227:23516">
+                                淘宝
+                              </p>
+                              <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-full overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-ellipsis w-[min-content]" data-node-id="I5570:156059;227:22425;227:23517">
+                                <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">发现好物，轻松选购</p>
+                              </div>
+                            </div>
+                            <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-center relative shrink-0" data-node-id="I5570:156059;227:22425;4360:156751">
+                              <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="I5570:156059;227:22425;956:249796" data-name="Button">
+                                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:156059;227:22425;956:249796;815:79033">
+                                  <p className="leading-[normal]">安装</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="h-0 relative shrink-0 w-full" data-node-id="I5570:156059;227:22425;972:81813" data-name="DividerInRow">
+                            <div className="absolute inset-[-0.3px_0]">
+                              <img alt="" className="block max-w-none size-full" src={imgDividerInRow1} />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute content-stretch flex flex-col items-start right-[-312px] top-0" data-node-id="I5570:156059;956:307320">
+                <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-[332px]" data-node-id="I5570:156059;956:307321">
+                  <div className="content-stretch flex h-[80px] items-center justify-between relative rounded-[var(--r_m3,16px)] shrink-0 w-full" data-node-id="I5570:156059;956:307321;956:253257">
+                    <div className="content-stretch flex items-center p-[12px] relative shrink-0" data-node-id="I5570:156059;956:307321;956:204247">
+                      <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid overflow-clip relative rounded-[16px] shrink-0 size-[56px]" data-node-id="I5570:156059;956:307321;227:23898" data-name="Accessory/imageAppicon">
+                        <div className="absolute inset-[-0.6px]" data-node-id="I5570:156059;956:307321;227:23898;227:23817" data-name="QQ音乐 App Logo">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo} />
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-[1_0_0] gap-[8px] h-full items-center min-w-px pr-[12px] relative" data-node-id="I5570:156059;956:307321;227:24506">
+                      <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px relative" data-node-id="I5570:156059;956:307321;972:85324">
+                        <div className="content-stretch flex h-[80px] items-center justify-between relative shrink-0 w-full" data-node-id="I5570:156059;956:307321;5102:269374">
+                          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start justify-center min-w-px relative whitespace-nowrap" data-node-id="I5570:156059;956:307321;227:23515">
+                            <p className="font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[var(--lineheight\/22,22px)] min-w-full overflow-hidden relative shrink-0 text-[16px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-ellipsis w-[min-content]" data-node-id="I5570:156059;956:307321;227:23516">
+                              抖音
+                            </p>
+                            <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-full overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-ellipsis w-[min-content]" data-node-id="I5570:156059;956:307321;227:23517">
+                              <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">看短视频，发现精彩</p>
+                            </div>
+                          </div>
+                          <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-center relative shrink-0" data-node-id="I5570:156059;956:307321;4360:156751">
+                            <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="I5570:156059;956:307321;956:249796" data-name="Button">
+                              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:156059;956:307321;956:249796;815:79033">
+                                <p className="leading-[normal]">安装</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="h-0 relative shrink-0 w-full" data-node-id="I5570:156059;956:307321;972:81813" data-name="DividerInRow">
+                          <div className="absolute inset-[-0.3px_0]">
+                            <img alt="" className="block max-w-none size-full" src={imgDividerInRow1} />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-[332px]" data-node-id="I5570:156059;956:307322">
+                  <div className="content-stretch flex h-[80px] items-center justify-between relative rounded-[var(--r_m3,16px)] shrink-0 w-full" data-node-id="I5570:156059;956:307322;956:253257">
+                    <div className="content-stretch flex items-center p-[12px] relative shrink-0" data-node-id="I5570:156059;956:307322;956:204247">
+                      <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid overflow-clip relative rounded-[16px] shrink-0 size-[56px]" data-node-id="I5570:156059;956:307322;227:23898" data-name="Accessory/imageAppicon">
+                        <div className="absolute inset-[-0.6px]" data-node-id="I5570:156059;956:307322;227:23898;227:23817" data-name="哔哩哔哩 App Logo">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo4} />
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-[1_0_0] gap-[8px] h-full items-center min-w-px pr-[12px] relative" data-node-id="I5570:156059;956:307322;227:24506">
+                      <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px relative" data-node-id="I5570:156059;956:307322;972:85324">
+                        <div className="content-stretch flex h-[80px] items-center justify-between relative shrink-0 w-full" data-node-id="I5570:156059;956:307322;5102:269374">
+                          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start justify-center min-w-px relative whitespace-nowrap" data-node-id="I5570:156059;956:307322;227:23515">
+                            <p className="font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[var(--lineheight\/22,22px)] min-w-full overflow-hidden relative shrink-0 text-[16px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-ellipsis w-[min-content]" data-node-id="I5570:156059;956:307322;227:23516">
+                              小红书
+                            </p>
+                            <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-full overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-ellipsis w-[min-content]" data-node-id="I5570:156059;956:307322;227:23517">
+                              <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">发现灵感，记录生活</p>
+                            </div>
+                          </div>
+                          <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-center relative shrink-0" data-node-id="I5570:156059;956:307322;4360:156751">
+                            <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="I5570:156059;956:307322;956:249796" data-name="Button">
+                              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:156059;956:307322;956:249796;815:79033">
+                                <p className="leading-[normal]">安装</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="h-0 relative shrink-0 w-full" data-node-id="I5570:156059;956:307322;972:81813" data-name="DividerInRow">
+                          <div className="absolute inset-[-0.3px_0]">
+                            <img alt="" className="block max-w-none size-full" src={imgDividerInRow1} />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-[332px]" data-node-id="I5570:156059;956:307323">
+                  <div className="content-stretch flex h-[80px] items-center justify-between relative rounded-[var(--r_m3,16px)] shrink-0 w-full" data-node-id="I5570:156059;956:307323;956:253257">
+                    <div className="content-stretch flex items-center p-[12px] relative shrink-0" data-node-id="I5570:156059;956:307323;956:204247">
+                      <div className="border-[0.6px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid overflow-clip relative rounded-[16px] shrink-0 size-[56px]" data-node-id="I5570:156059;956:307323;227:23898" data-name="Accessory/imageAppicon">
+                        <div className="absolute inset-[-0.6px]" data-node-id="I5570:156059;956:307323;227:23898;227:23817" data-name="知乎 App Logo">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo5} />
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-[1_0_0] gap-[8px] h-full items-center min-w-px pr-[12px] relative" data-node-id="I5570:156059;956:307323;227:24506">
+                      <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px relative" data-node-id="I5570:156059;956:307323;972:85324">
+                        <div className="content-stretch flex h-[80px] items-center justify-between relative shrink-0 w-full" data-node-id="I5570:156059;956:307323;5102:269374">
+                          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start justify-center min-w-px relative whitespace-nowrap" data-node-id="I5570:156059;956:307323;227:23515">
+                            <p className="font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[var(--lineheight\/22,22px)] min-w-full overflow-hidden relative shrink-0 text-[16px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-ellipsis w-[min-content]" data-node-id="I5570:156059;956:307323;227:23516">
+                              美团
+                            </p>
+                            <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-full overflow-hidden relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] text-ellipsis w-[min-content]" data-node-id="I5570:156059;956:307323;227:23517">
+                              <p className="leading-[normal] overflow-hidden text-[12px] text-ellipsis">吃喝玩乐，一站安排</p>
+                            </div>
+                          </div>
+                          <div className="content-stretch flex gap-[var(--g_list_item_4,12px)] items-center relative shrink-0" data-node-id="I5570:156059;956:307323;4360:156751">
+                            <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex h-[32px] items-center justify-center min-w-[66px] px-[var(--p_button_m1,6px)] relative rounded-[var(--r_full,999px)] shrink-0 w-[66px]" data-node-id="I5570:156059;956:307323;956:249796" data-name="Button">
+                              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] justify-center leading-[0] min-w-px relative text-[color:var(--functional\/green\/6,#02c376)] text-[length:var(--size\/button\/14,14px)] text-center" data-node-id="I5570:156059;956:307323;956:249796;815:79033">
+                                <p className="leading-[normal]">安装</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="h-0 relative shrink-0 w-full" data-node-id="I5570:156059;956:307323;972:81813" data-name="DividerInRow">
+                          <div className="absolute inset-[-0.3px_0]">
+                            <img alt="" className="block max-w-none size-full" src={imgDividerInRow1} />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-gradient-to-b bottom-0 content-stretch flex flex-col from-[rgba(247,248,249,0)] gap-[4px] items-center justify-end left-0 to-[rgba(247,248,249,0.9)] via-[70%] via-[rgba(247,248,249,0.4)]" data-node-id="5570:156060" data-name="P-BottomNavigationBar">
+          <div className="absolute bottom-[0.01px] h-[88px] left-0 right-0" data-node-id="5570:156061" data-name="ScrollOverlay-Bottom-to-Top">
+            <div className="absolute bg-gradient-to-b from-[var(--ui_advanced\/gradient\/scroll_overlay_s1,rgba(247,248,249,0))] inset-0 to-[var(--ui_advanced\/gradient\/scroll_overlay_s3,rgba(247,248,249,0.39))] via-1/2 via-[var(--ui_advanced\/gradient\/scroll_overlay_s2,rgba(247,248,249,0.24))]" data-node-id="I5570:156061;214:5969" />
+          </div>
+          <div className="bg-gradient-to-b border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch drop-shadow-[0px_2px_5px_rgba(0,0,0,0.02),0px_6px_10px_rgba(0,0,0,0.05)] flex from-[var(--ui_advanced\/gradient\/floating_overlay_s1,rgba(255,255,255,0.98))] gap-[8px] h-[56px] items-center px-[4px] relative rounded-[100px] shrink-0 to-[var(--ui_advanced\/gradient\/floating_overlay_s2,rgba(255,255,255,0.85))] w-[320px]" data-node-id="5570:156062" data-name="-BottomNavigationBar-element">
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g-text-icon-1,2px)] h-[48px] items-center justify-center min-w-px relative" data-node-id="5570:156063" data-name="-BottomNavigationltem">
+              <div className="relative shrink-0 size-[26px]" data-node-id="I5570:156063;848:144416" data-name="icon-leading">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcHomeFilled} />
+              </div>
+              <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] leading-[1.2] overflow-hidden relative shrink-0 text-[10px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-center text-ellipsis w-[56px] whitespace-nowrap" data-node-id="I5570:156063;825:140849">
+                推荐
+              </p>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g-text-icon-1,2px)] h-[48px] items-center justify-center min-w-px relative" data-node-id="5570:156064" data-name="-BottomNavigationltem">
+              <div className="relative shrink-0 size-[26px]" data-node-id="I5570:156064;848:144416" data-name="icon-leading">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcGameFilled} />
+              </div>
+              <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] leading-[1.2] overflow-hidden relative shrink-0 text-[10px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-center text-ellipsis w-[56px] whitespace-nowrap" data-node-id="I5570:156064;825:140849">
+                游戏
+              </p>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g-text-icon-1,2px)] h-[48px] items-center justify-center min-w-px relative" data-node-id="5570:156065" data-name="-BottomNavigationltem">
+              <div className="relative shrink-0 size-[26px]" data-node-id="I5570:156065;848:144416" data-name="icon-leading">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcEducationFilled} />
+              </div>
+              <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] leading-[1.2] overflow-hidden relative shrink-0 text-[10px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-center text-ellipsis w-[56px] whitespace-nowrap" data-node-id="I5570:156065;825:140849">
+                学习
+              </p>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--g-text-icon-1,2px)] h-[48px] items-center justify-center min-w-px relative" data-node-id="5570:156066" data-name="-BottomNavigationltem">
+              <div className="relative shrink-0 size-[26px]" data-node-id="I5570:156066;848:144416" data-name="icon-leading">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcBoltFilled} />
+              </div>
+              <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:60S')] font-[var(--weight\/regular,normal)] leading-[1.2] overflow-hidden relative shrink-0 text-[10px] text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-center text-ellipsis w-[56px] whitespace-nowrap" data-node-id="I5570:156066;825:140849">
+                秒玩
+              </p>
+            </div>
+            <div className="bg-[var(--ui_basic\/fill\/element_2,rgba(0,0,0,0.04))] content-stretch flex flex-[1_0_0] flex-col gap-[var(--g-text-icon-1,2px)] h-[48px] items-center justify-center min-w-px relative rounded-[var(--r_full,999px)]" data-node-id="5570:156067" data-name="-BottomNavigationltem">
+              <div className="relative shrink-0 size-[26px]" data-node-id="I5570:156067;825:140898" data-name="icon-leading">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcPeopleFilled} />
+              </div>
+              <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] leading-[1.2] overflow-hidden relative shrink-0 text-[10px] text-[color:var(--functional\/green\/6,#02c376)] text-center text-ellipsis w-[56px] whitespace-nowrap" data-node-id="I5570:156067;825:140899">
+                我的
+              </p>
+              <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-[var(--functional\/red\/6,#f33)] content-stretch flex items-center justify-center left-[calc(50%+11px)] max-h-[18px] max-w-[18px] min-h-[18px] min-w-[18px] overflow-clip px-[var(--p_list_item_1,4px)] rounded-[var(--r_full,999px)] size-[18px] top-[calc(50%-17px)]" data-node-id="I5570:156067;825:140907" data-name="Badge">
+                <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/d_din-exp,'D-DIN_Exp:DINExp-Bold')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--on_accent_default,white)] text-[length:var(--size\/subtitle\/12,12px)] text-center whitespace-nowrap" data-node-id="I5570:156067;825:140907;736:80944">
+                  <p className="leading-[normal]">6</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <HomeIndicator className="content-stretch flex h-[16px] items-center justify-between px-[24px] relative shrink-0 w-[360px]" />
+        </div>
+        <div className="absolute bg-gradient-to-b content-stretch flex flex-col from-[31.795%] from-[var(--ui_advanced\/gradient\/scroll_overlay_s3,rgba(247,248,249,0.98))] items-start left-0 to-[var(--ui_advanced\/gradient\/scroll_overlay_s1,rgba(247,248,249,0.01))] top-0 via-[67.788%] via-[var(--ui_advanced\/gradient\/scroll_overlay_s2,rgba(247,248,249,0.6))] w-[360px]" data-node-id="5570:156069">
+          <StatusBar className="content-stretch flex gap-[249.903px] items-start justify-center pb-[4px] pt-[8px] px-[20px] relative shrink-0 w-full" />
+          <div className="content-stretch flex items-center justify-end px-[16px] py-[8px] relative shrink-0 w-full" data-node-id="5570:156071">
+            <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="5570:156072">
+              <div className="bg-gradient-to-b border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch drop-shadow-[0px_2px_5px_rgba(0,0,0,0.02),0px_6px_10px_rgba(0,0,0,0.05)] flex from-[var(--ui_advanced\/gradient\/floating_overlay_s1,rgba(255,255,255,0.98))] items-center justify-center relative rounded-[var(--r_full,999px)] shrink-0 size-[40px] to-[var(--ui_advanced\/gradient\/floating_overlay_s2,rgba(255,255,255,0.85))]" data-node-id="5570:156073" data-name=".search_s">
+                <div className="relative shrink-0 size-[24px]" data-node-id="5570:156074" data-name="icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon3} />
+                </div>
+              </div>
+              <div className="bg-gradient-to-b border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch drop-shadow-[0px_2px_5px_rgba(0,0,0,0.02),0px_6px_10px_rgba(0,0,0,0.05)] flex from-[var(--ui_advanced\/gradient\/floating_overlay_s1,rgba(255,255,255,0.98))] items-center justify-center relative rounded-[var(--r_full,999px)] shrink-0 size-[40px] to-[var(--ui_advanced\/gradient\/floating_overlay_s2,rgba(255,255,255,0.85))]" data-node-id="5570:156075" data-name=".search_s">
+                <div className="relative shrink-0 size-[24px]" data-node-id="5570:156076" data-name="ic_settings_outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcSettingsOutline} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-gradient-to-b bottom-0 content-stretch flex flex-col from-[rgba(247,248,249,0)] gap-[4px] h-[88px] items-center justify-end left-0 to-[rgba(247,248,249,0.9)] via-[70%] via-[rgba(247,248,249,0.4)] w-[360px]" data-node-id="5570:156077" data-name="导航条/Variant2">
+        <div className="absolute bottom-[0.01px] h-[88px] left-0 right-0" data-node-id="I5570:156077;365:30141" data-name="ScrollOverlay/down">
+          <div className="absolute bg-gradient-to-b from-[var(--ui_advanced\/gradient\/scroll_overlay_s1,rgba(247,248,249,0))] inset-0 to-[var(--ui_advanced\/gradient\/scroll_overlay_s3,rgba(247,248,249,0.39))] via-1/2 via-[var(--ui_advanced\/gradient\/scroll_overlay_s2,rgba(247,248,249,0.24))]" data-node-id="I5570:156077;365:30141;214:5969" />
+        </div>
+        <div className="backdrop-blur-[9.2px] bg-[rgba(255,255,255,0.8)] border border-[rgba(255,255,255,0.9)] border-solid grid grid-cols-[repeat(5,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] h-[64px] px-[20px] relative rounded-[100px] shadow-[0px_0px_40px_0px_rgba(0,0,0,0.05)] shrink-0 w-[320px]" data-node-id="I5570:156077;365:30142" data-name="分类">
+          <div className="col-1 content-stretch flex flex-col gap-[var(--间距\/默认\/2级文字列表4-6,4px)] items-center justify-center justify-self-stretch max-h-[80px] max-w-[80px] relative row-1 self-stretch shrink-0" data-node-id="I5570:156077;365:30143" data-name="导航/底部导航/首页">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I5570:156077;365:30143;1129:13165" data-name="ic_导航_精选">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIc} />
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--文字\/字体\/文本,'HYQiHei:70s')] font-[var(--文字\/字重\/强调,normal)] leading-[normal] min-w-full overflow-hidden relative shrink-0 text-[#111] text-[11px] text-center text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156077;365:30143;586:28180">
+              首页
+            </p>
+          </div>
+          <div className="col-2 content-stretch flex flex-col gap-[var(--间距\/默认\/2级文字列表4-6,4px)] items-center justify-center justify-self-stretch max-h-[80px] max-w-[80px] relative row-1 self-stretch shrink-0" data-node-id="I5570:156077;365:30144" data-name="导航/底部导航/游戏">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I5570:156077;365:30144;586:28272" data-name="ic_导航_游戏">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIc1} />
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--文字\/字体\/文本,'HYQiHei:70s')] font-[var(--文字\/字重\/强调,normal)] leading-[normal] min-w-full overflow-hidden relative shrink-0 text-[#111] text-[11px] text-center text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156077;365:30144;586:28273">
+              游戏
+            </p>
+          </div>
+          <div className="col-4 content-stretch flex flex-col gap-[var(--间距\/默认\/2级文字列表4-6,4px)] items-center justify-center justify-self-stretch max-h-[80px] max-w-[80px] relative row-1 self-stretch shrink-0" data-node-id="I5570:156077;365:30145" data-name="导航/底部导航/应用">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I5570:156077;365:30145;586:28275" data-name="ic_导航_分类">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOicTranslateAiFill} />
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--文字\/字体\/文本,'HYQiHei:70s')] font-[var(--文字\/字重\/强调,normal)] leading-[normal] min-w-full overflow-hidden relative shrink-0 text-[#111] text-[11px] text-center text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156077;365:30145;586:28276">
+              秒玩
+            </p>
+          </div>
+          <div className="col-5 content-stretch flex flex-col gap-[var(--间距\/默认\/2级文字列表4-6,4px)] items-center justify-center justify-self-stretch max-h-[80px] max-w-[80px] relative row-1 self-stretch shrink-0" data-node-id="I5570:156077;365:30146" data-name="导航/底部导航/我的">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I5570:156077;365:30147" data-name="ic_导航_我的">
+              <div className="absolute inset-[4.17%_7.33%_3.22%_8.33%]" data-node-id="I5570:156077;365:30148" data-name="Union">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgUnion} />
+              </div>
+              <div className="absolute bg-[var(--functional\/red-6,#f33)] bottom-[49.98%] content-stretch flex items-center justify-center left-1/2 max-h-[18px] max-w-[18px] min-h-[18px] min-w-[18px] overflow-clip px-[5px] right-[-25%] rounded-[200px] top-[-24.98%]" data-node-id="I5570:156077;365:30151" data-name="Badge">
+                <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/d_din-exp,'D-DIN_Exp:DINExp-Bold')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[9.333px] text-[color:var(--on_accent_default,white)] text-center whitespace-nowrap" data-node-id="I5570:156077;365:30151;40253:71224">
+                  <p className="leading-[normal]">2</p>
+                </div>
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--文字\/字体\/文本,'HYQiHei:70s')] font-[var(--文字\/字重\/强调,normal)] leading-[normal] min-w-full overflow-hidden relative shrink-0 text-[11px] text-[color:var(--u-base\/fill\/on-accent,#02c376)] text-center text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156077;365:30152">
+              我的
+            </p>
+          </div>
+          <div className="col-3 content-stretch flex flex-col gap-[var(--间距\/默认\/2级文字列表4-6,4px)] items-center justify-center justify-self-stretch max-h-[80px] max-w-[80px] relative row-1 self-stretch shrink-0" data-node-id="I5570:156077;365:30707" data-name="导航/底部导航/游戏">
+            <OicBachelorCapFill className="relative shrink-0 size-[24px]" />
+            <p className="[word-break:break-word] font-[family-name:var(--文字\/字体\/文本,'HYQiHei:70s')] font-[var(--文字\/字重\/强调,normal)] leading-[normal] min-w-full overflow-hidden relative shrink-0 text-[#111] text-[11px] text-center text-ellipsis w-[min-content] whitespace-nowrap" data-node-id="I5570:156077;365:30709">
+              学习
+            </p>
+          </div>
+        </div>
+        <HomeIndicator className="content-stretch flex h-[16px] items-center justify-between px-[24px] relative shrink-0 w-[360px]" />
+      </div>
+    </div>
+  );
+}

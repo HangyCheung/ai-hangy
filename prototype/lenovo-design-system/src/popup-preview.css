@@ -1,0 +1,358 @@
+/* 弹窗预览是独立页面，不加载 device-preview.css，
+   因此遮罩色 / 出入场基元必须在本文件里自带一份，取值与全站一致。 */
+.popup-preview-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  /* 颜色统一 scrim_dialog_alert；确认 / 提示类遮罩无模糊，入场 base 250ms。 */
+  background: var(--color-ui-advanced-scrim-dialog-alert);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  animation: dp-scrim-in var(--dp-motion-base, 250ms) var(--dp-ease-standard, cubic-bezier(0.2, 0, 0, 1)) both;
+}
+@keyframes dp-scrim-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes dp-scrim-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+/* 与 device-preview.css 同一组弹层基元：满入 base 250ms、快出 exit 250ms。 */
+@keyframes dp-sheet-in {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes dp-sheet-out {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+@keyframes dp-dialog-in {
+  from { opacity: 0; transform: scale(.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes dp-dialog-out {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(.96); }
+}
+.popup-preview-backdrop[data-kind="pad"] {
+  align-items: center;
+}
+.popup-preview-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: 100%;
+  overflow: auto;
+  padding-block-start: var(--android-spacing-list-item-padding-phone);
+  border-radius: var(--android-r-l2) var(--android-r-l2) 0 0;
+  background: var(--color-ui-basic-bg-base-2);
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-hyqihei, var(--font-system));
+  font-size: var(--android-size-body-14);
+  font-weight: var(--android-style-type-body1-regular-font-weight);
+  line-height: 1.5;
+  box-shadow: var(--effect-shadow-floating);
+  animation: dp-sheet-in var(--dp-motion-base) var(--dp-ease-standard) both;
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-card {
+  width: calc(var(--android-width-button-progress) + var(--android-width-button-progress-half));
+  max-width: calc(100% - var(--android-spacing-screen-margin-pad) * 2);
+  max-height: calc(100% - var(--android-spacing-screen-margin-pad) * 2);
+  border-radius: var(--android-r-l2);
+  padding-block-start: var(--android-size-16);
+  box-shadow: none;
+  /* Pad 居中弹窗与 Phone 贴底弹窗同一档时长，形态换成缩放。 */
+  animation: dp-dialog-in var(--dp-motion-base) var(--dp-ease-standard) both;
+}
+/* 退场：Phone 收回贴底；Pad 缩回 .96。
+   data-closing 挂在 .popup-preview-backdrop 自身，选择器要写成「自身 + 后代」。 */
+.popup-preview-backdrop[data-kind="phone"][data-closing="true"] .popup-preview-card {
+  animation: dp-sheet-out var(--dp-motion-exit) var(--dp-ease-exit) both;
+}
+.popup-preview-backdrop[data-kind="pad"][data-closing="true"] .popup-preview-card {
+  animation: dp-dialog-out var(--dp-motion-exit) var(--dp-ease-exit) both;
+}
+/* 遮罩自身的退场：data-closing 就在遮罩上，直接命中。 */
+.popup-preview-backdrop[data-closing="true"] {
+  animation: dp-scrim-out var(--dp-motion-exit) var(--dp-ease-exit) both;
+}
+.popup-preview-card:focus { outline: none; }
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-card {
+  max-height: var(--popup-preview-max-height);
+  overflow: hidden;
+}
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-actions {
+  flex-shrink: 0;
+  padding-block-start: var(--android-size-24);
+}
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-card:not(:has(.popup-preview-preference)) .popup-preview-header {
+  padding-block-end: 0;
+}
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-card[data-popup="update"] .popup-preview-header {
+  min-height: 0;
+  overflow: hidden;
+}
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-header > h2,
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-app { flex-shrink: 0; }
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-release {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+}
+.popup-preview-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--android-size-8);
+  padding: var(--android-size-24) var(--android-size-20);
+}
+.popup-preview-header h2 {
+  margin: 0;
+  font-size: var(--android-size-title-20);
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+  line-height: 1.2;
+  text-align: center;
+}
+.popup-preview-header > p {
+  width: 100%;
+  padding-inline: var(--android-size-8);
+  margin: 0;
+  box-sizing: border-box;
+}
+.popup-preview-card:is(:has(.popup-preview-art), [data-popup="gift-claim"]) .popup-preview-header > p { text-align: center; }
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-header {
+  flex-shrink: 0;
+  padding-inline: var(--android-spacing-screen-margin-pad);
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-header h2 {
+  font-family: var(--android-style-type-title3-bold-font-family);
+  line-height: var(--android-size-24);
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-header > p {
+  padding-inline: 0;
+  font-family: var(--android-style-type-button2-regular-font-family);
+  text-align: center;
+}
+.popup-preview-card:is([data-popup="promotion"], [data-popup="mobile-data"], [data-popup="notification"]) .popup-preview-header > p,
+.popup-preview-card:is([data-popup="promotion"], [data-popup="mobile-data"]) .popup-preview-preference {
+  text-align: left;
+}
+.popup-preview-art {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  aspect-ratio: 9 / 4;
+  overflow: hidden;
+}
+.popup-preview-art:is(.is-tools, .is-games, .is-wallpaper, .is-themes) {
+  width: calc(100% - var(--android-spacing-screen-margin-phone) * 2);
+  aspect-ratio: 328 / 160;
+  margin: var(--android-spacing-list-item-padding-phone) auto 0;
+  border-radius: var(--android-r-l1);
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-art:is(.is-tools, .is-games, .is-wallpaper, .is-themes) {
+  margin-block-start: 0;
+}
+.popup-preview-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dpv-device[data-theme="dark"] .popup-preview-art,
+.dpv-device[data-theme="dark"] .popup-preview-app .list-item-app-icon {
+  background: var(--color-ui-basic-bg-base-2);
+  isolation: isolate;
+}
+.popup-preview-art.is-tools { aspect-ratio: 328 / 185; }
+.popup-preview-actions {
+  display: flex;
+  gap: var(--android-g-list-item-4);
+  padding-inline: var(--android-size-20);
+  padding-block-end: var(--android-g-list-item-1);
+}
+.popup-preview-actions .ds-button-specimen { flex: 1; min-width: 0; font-family: inherit; }
+.popup-preview-card[data-popup="tools"] .popup-preview-actions,
+.popup-preview-card[data-popup="update"] .popup-preview-actions { padding-inline: var(--android-size-16); }
+.popup-preview-card[data-popup="update"] .popup-preview-actions { flex-direction: column; }
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-card .popup-preview-actions {
+  flex-shrink: 0;
+  flex-direction: row;
+  padding: 0 var(--android-spacing-screen-margin-pad) var(--android-size-20);
+}
+.popup-preview-card .dp-shell-home { flex-shrink: 0; background: transparent; }
+.popup-preview-app { display: flex; align-items: center; width: 100%; height: var(--android-h-xl); padding-inline: var(--android-size-8); box-sizing: border-box; }
+.popup-preview-app .list-item-app-specimen { width: 100%; }
+.popup-preview-app .list-item-app-specimen { padding: 0; background: transparent; cursor: default; pointer-events: none; }
+.dpv-device .popup-preview-app .list-item-app-specimen.is-card { background: transparent !important; }
+.popup-preview-app .install-action-slot { display: none; }
+.popup-preview-release { width: 100%; box-sizing: border-box; padding-inline: var(--android-size-8); }
+.popup-preview-backdrop[data-kind="pad"] :is(.popup-preview-app, .popup-preview-release) { padding-inline: 0; }
+.popup-preview-release p { margin: 0; }
+.popup-preview-release p + p { margin-block-start: var(--android-size-8); }
+.popup-preview-preference {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0 calc(var(--android-size-20) + var(--android-size-8)) var(--android-size-20);
+}
+.popup-preview-preference > div { display: flex; align-items: center; gap: var(--android-p-list-item-1); min-height: calc(var(--android-size-body-14) * 1.5 + var(--android-g-list-item-2) * 2); }
+.popup-preview-preference .dp-checkbox {
+  width: calc(var(--android-size-26) - var(--android-p-list-item-1));
+  margin-inline-start: 0;
+  padding-inline-start: 0;
+  justify-items: start;
+}
+.popup-preview-card[data-popup="mobile-data"] .popup-preview-preference { padding-block-end: calc(var(--android-size-20) + var(--android-size-8)); }
+.popup-preview-backdrop[data-kind="phone"] .popup-preview-preference { padding-block-end: 0; }
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-preference { padding-inline: var(--android-spacing-screen-margin-pad); }
+.popup-preview-preference small { color: var(--color-ui-basic-text-2); font-size: var(--android-size-subtitle-10); }
+.popup-preview-dock .tabs-demo-chips {
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
+  overflow: visible;
+  justify-content: center;
+}
+.dpv-stage:has(> .popup-preview-dock) {
+  padding-block-end: var(--dpv-popup-dock-height, calc(var(--android-h-m2) + var(--android-size-16) * 2 + var(--android-g-list-item-1) * 2));
+}
+.dpv-screen:has(.popup-preview-backdrop) { position: relative; }
+
+.popup-preview-survey-header {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: var(--android-h-l3);
+  padding-inline: var(--android-h-l3);
+}
+.popup-preview-survey-header h2 {
+  margin: 0;
+  text-align: center;
+  font-size: var(--android-size-16);
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+  line-height: var(--android-size-22);
+}
+.popup-preview-survey-header .titlebar-demo-floating {
+  position: absolute;
+  inset-inline-end: var(--android-p-list-item-3);
+}
+.popup-preview-survey-body { padding-inline: var(--android-p-list-item-3); }
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-survey-body { padding-inline: var(--android-spacing-screen-margin-pad); }
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-survey-header .titlebar-demo-floating { inset-inline-end: var(--android-spacing-screen-margin-pad); }
+.popup-preview-survey-faces {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: var(--android-size-8) calc(var(--android-p-list-item-3) + var(--android-size-24)) var(--android-size-16);
+}
+.popup-preview-survey-faces button {
+  display: grid;
+  justify-items: center;
+  gap: var(--android-size-12);
+  border: 0;
+  border-radius: var(--android-r-m1);
+  background: transparent;
+  color: var(--color-ui-basic-text-1);
+  font: inherit;
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+  line-height: 1.2;
+  padding: 0;
+  cursor: pointer;
+  transition:
+    background-color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1)),
+    color var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1));
+}
+.popup-preview-survey-faces button:active {
+  background: var(--color-functional-blue-6);
+  color: var(--color-on-accent-default);
+}
+.popup-preview-survey-faces img { width: calc(var(--android-size-18) * 2); display: block; }
+.popup-preview-survey-reasons,
+.popup-preview-survey-scores {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(var(--android-g-list-item-1) + var(--android-g-list-item-2));
+}
+.popup-preview-survey-reasons { padding-block: var(--android-size-16); }
+.popup-preview-survey-scores { grid-template-columns: repeat(11, minmax(0, 1fr)); gap: calc(var(--android-g-list-item-2) / 2); }
+.popup-preview-survey-body .tabs-demo-chip-s {
+  min-width: 0;
+  height: var(--android-h-m1);
+  padding-inline: 0;
+  font-size: var(--android-size-subtitle-12);
+}
+.popup-preview-survey-body .tabs-demo-chip-s:not(.active) { color: var(--color-ui-basic-text-2); }
+.popup-preview-survey-body .tabs-demo-chip-s.active { font-weight: var(--android-style-type-title3-bold-font-weight); }
+.popup-preview-survey-nps { padding-block: var(--android-size-16); }
+.popup-preview-survey-scale {
+  display: flex;
+  justify-content: space-between;
+  margin-block-start: var(--android-size-16);
+  color: var(--color-ui-basic-text-2);
+  font-size: var(--android-size-subtitle-12);
+  line-height: 1.25;
+}
+.popup-preview-survey-scale span { display: flex; align-items: center; gap: var(--android-g-list-item-1); }
+.popup-preview-survey-scale img { width: var(--android-size-subtitle-12); display: block; }
+.popup-preview-survey-field {
+  display: flex;
+  min-height: 0;
+  padding-block: var(--android-size-8) 0;
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-survey-field {
+  --dp-write-field-height: calc(var(--android-h-xl) * 2);
+}
+.popup-preview-card:has(.popup-preview-survey-field) :is(.popup-preview-survey-header, .popup-preview-survey-reasons) {
+  flex-shrink: 0;
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-card:is([data-popup="satisfaction"], [data-search-feedback]) .popup-preview-actions {
+  padding-block-start: var(--android-size-24);
+}
+.popup-preview-card[data-search-feedback] .popup-preview-survey-header h2 {
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+}
+.popup-preview-card[data-search-feedback] .popup-preview-survey-reasons {
+  display: flex;
+  flex-wrap: wrap;
+}
+.popup-preview-card[data-search-feedback] .popup-preview-survey-reasons .tabs-demo-chip-s {
+  padding-inline: var(--android-p-button-m2);
+}
+.popup-preview-card[data-search-feedback] .popup-preview-survey-field {
+  padding-block-end: var(--android-size-8);
+}
+.popup-preview-card[data-search-feedback] .popup-preview-actions .ds-button-specimen {
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+}
+
+.popup-preview-backdrop[data-keyboard] {
+  padding-block-end: var(--popup-preview-keyboard-height);
+}
+.popup-preview-backdrop[data-keyboard][data-kind="phone"] .popup-preview-card {
+  max-height: 100%;
+}
+.popup-preview-backdrop[data-keyboard] .popup-preview-keyboard {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  height: var(--popup-preview-keyboard-height);
+}
+
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-card[data-popup="update"] {
+  box-sizing: border-box;
+  max-height: min(var(--popup-preview-pad-update-max-height), 100% - var(--android-spacing-screen-margin-pad) * 2);
+  overflow: hidden;
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-card[data-popup="update"] .popup-preview-header {
+  flex-shrink: 1;
+  min-height: 0;
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-card[data-popup="update"] :is(h2, .popup-preview-app, .popup-preview-actions) {
+  flex-shrink: 0;
+}
+.popup-preview-backdrop[data-kind="pad"] .popup-preview-release {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+}

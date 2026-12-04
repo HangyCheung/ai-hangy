@@ -1,0 +1,532 @@
+{
+  "$metadata": {
+    "tokenSetOrder": [
+      "global",
+      "light",
+      "dark"
+    ]
+  },
+  "global": {
+    "primitive": {
+      "brand": {
+        "green-50": {
+          "value": "#E9FFF5",
+          "type": "color",
+          "description": "品牌浅绿色，用于浅底选中态、轻提示背景。"
+        },
+        "green-100": {
+          "value": "#C9F8E5",
+          "type": "color",
+          "description": "品牌浅绿色，用于弱强调背景。"
+        },
+        "green-300": {
+          "value": "#6BE4B2",
+          "type": "color",
+          "description": "品牌辅助绿色，用于轻量装饰和进度状态。"
+        },
+        "green-500": {
+          "value": "#02C376",
+          "type": "color",
+          "description": "联想应用商店 3.0 核心品牌行动色，用于安装、更新、完成等正向操作。"
+        },
+        "green-600": {
+          "value": "#00B86F",
+          "type": "color",
+          "description": "品牌绿色按压态，用于主要按钮 pressed 状态。"
+        },
+        "green-700": {
+          "value": "#008F57",
+          "type": "color",
+          "description": "品牌深绿色，用于高对比文字或深色背景上的强调。"
+        },
+        "green-dark": {
+          "value": "#35D894",
+          "type": "color",
+          "description": "深色模式品牌绿色，保证暗底可读性。"
+        }
+      },
+      "blue": {
+        "50": {
+          "value": "#EAF3FF",
+          "type": "color",
+          "description": "动态蓝浅色背景，用于信息提示或弱选中态。"
+        },
+        "500": {
+          "value": "#0D72FF",
+          "type": "color",
+          "description": "动态蓝基础色，用于链接、信息态、辅助操作。"
+        },
+        "600": {
+          "value": "#005EE6",
+          "type": "color",
+          "description": "动态蓝按压态。"
+        }
+      },
+      "neutral": {
+        "0": {
+          "value": "#FFFFFF",
+          "type": "color",
+          "description": "纯白，用于最高层卡片、弹窗和反白文字。"
+        },
+        "50": {
+          "value": "#F7F8F9",
+          "type": "color",
+          "description": "页面基础底色，带轻微冷灰倾向。"
+        },
+        "100": {
+          "value": "#F1F3F5",
+          "type": "color",
+          "description": "浅灰容器底色，用于搜索框、弱卡片、分组背景。"
+        },
+        "200": {
+          "value": "#E5E8EC",
+          "type": "color",
+          "description": "浅描边、分割线、禁用背景。"
+        },
+        "300": {
+          "value": "#D5DAE1",
+          "type": "color",
+          "description": "较强描边、控件边界。"
+        },
+        "500": {
+          "value": "#9AA3AF",
+          "type": "color",
+          "description": "辅助图标、占位符文字。"
+        },
+        "600": {
+          "value": "#6B7280",
+          "type": "color",
+          "description": "二级文字。"
+        },
+        "700": {
+          "value": "#3F4652",
+          "type": "color",
+          "description": "强调说明文字、弱标题。"
+        },
+        "900": {
+          "value": "#171A1F",
+          "type": "color",
+          "description": "主标题和正文主文字。"
+        },
+        "950": {
+          "value": "#0B0D10",
+          "type": "color",
+          "description": "深色模式基础背景。"
+        }
+      },
+      "semantic": {
+        "success": {
+          "value": "#02C376",
+          "type": "color",
+          "description": "成功、完成、安全状态。"
+        },
+        "warning": {
+          "value": "#FFB020",
+          "type": "color",
+          "description": "提醒、注意、待处理状态。"
+        },
+        "error": {
+          "value": "#FF3037",
+          "type": "color",
+          "description": "错误、失败、风险状态。"
+        },
+        "orange": {
+          "value": "#FF7A1A",
+          "type": "color",
+          "description": "运营活动、游戏频道热度、NEW & HOT 辅助色。"
+        },
+        "purple": {
+          "value": "#7B61FF",
+          "type": "color",
+          "description": "专题、壁纸、内容氛围辅助色，避免大面积使用。"
+        }
+      }
+    }
+  },
+  "light": {
+    "color": {
+      "brand": {
+        "primary": {
+          "value": "{global.primitive.brand.green-500}",
+          "type": "color",
+          "description": "品牌主色。"
+        },
+        "primary-hover": {
+          "value": "{global.primitive.brand.green-300}",
+          "type": "color",
+          "description": "品牌主色 hover / 轻触反馈。"
+        },
+        "primary-pressed": {
+          "value": "{global.primitive.brand.green-600}",
+          "type": "color",
+          "description": "品牌主色按压态。"
+        },
+        "primary-bg": {
+          "value": "{global.primitive.brand.green-50}",
+          "type": "color",
+          "description": "品牌浅底。"
+        },
+        "primary-text": {
+          "value": "{global.primitive.brand.green-700}",
+          "type": "color",
+          "description": "浅底上的品牌文字。"
+        }
+      },
+      "surface": {
+        "page": {
+          "value": "{global.primitive.neutral.50}",
+          "type": "color",
+          "description": "页面底色。"
+        },
+        "card": {
+          "value": "{global.primitive.neutral.0}",
+          "type": "color",
+          "description": "普通卡片底色。"
+        },
+        "card-subtle": {
+          "value": "{global.primitive.neutral.100}",
+          "type": "color",
+          "description": "弱卡片、搜索框、浅层容器底色。"
+        },
+        "elevated": {
+          "value": "{global.primitive.neutral.0}",
+          "type": "color",
+          "description": "弹窗、浮层、吸顶搜索栏底色。"
+        },
+        "inverse": {
+          "value": "{global.primitive.neutral.950}",
+          "type": "color",
+          "description": "反色背景。"
+        },
+        "mask": {
+          "value": "#00000066",
+          "type": "color",
+          "description": "弹窗遮罩。"
+        }
+      },
+      "text": {
+        "primary": {
+          "value": "{global.primitive.neutral.900}",
+          "type": "color",
+          "description": "一级文字。"
+        },
+        "secondary": {
+          "value": "{global.primitive.neutral.600}",
+          "type": "color",
+          "description": "二级文字。"
+        },
+        "tertiary": {
+          "value": "{global.primitive.neutral.500}",
+          "type": "color",
+          "description": "三级文字、辅助说明。"
+        },
+        "disabled": {
+          "value": "{global.primitive.neutral.300}",
+          "type": "color",
+          "description": "禁用文字。"
+        },
+        "inverse": {
+          "value": "{global.primitive.neutral.0}",
+          "type": "color",
+          "description": "深色背景上的文字。"
+        },
+        "link": {
+          "value": "{global.primitive.blue.500}",
+          "type": "color",
+          "description": "链接文字、信息入口。"
+        }
+      },
+      "border": {
+        "subtle": {
+          "value": "{global.primitive.neutral.200}",
+          "type": "color",
+          "description": "弱描边和分割线。"
+        },
+        "default": {
+          "value": "{global.primitive.neutral.300}",
+          "type": "color",
+          "description": "普通控件描边。"
+        },
+        "selected": {
+          "value": "{global.primitive.brand.green-500}",
+          "type": "color",
+          "description": "选中描边。"
+        }
+      },
+      "action": {
+        "install-bg": {
+          "value": "{global.primitive.brand.green-500}",
+          "type": "color",
+          "description": "安装按钮背景。"
+        },
+        "install-text": {
+          "value": "{global.primitive.neutral.0}",
+          "type": "color",
+          "description": "安装按钮文字。"
+        },
+        "install-subtle-bg": {
+          "value": "{global.primitive.brand.green-50}",
+          "type": "color",
+          "description": "弱安装按钮、已安装标签背景。"
+        },
+        "install-subtle-text": {
+          "value": "{global.primitive.brand.green-700}",
+          "type": "color",
+          "description": "弱安装按钮文字。"
+        },
+        "secondary-bg": {
+          "value": "{global.primitive.neutral.100}",
+          "type": "color",
+          "description": "次级按钮背景。"
+        },
+        "secondary-text": {
+          "value": "{global.primitive.neutral.900}",
+          "type": "color",
+          "description": "次级按钮文字。"
+        },
+        "disabled-bg": {
+          "value": "{global.primitive.neutral.200}",
+          "type": "color",
+          "description": "禁用按钮背景。"
+        },
+        "disabled-text": {
+          "value": "{global.primitive.neutral.500}",
+          "type": "color",
+          "description": "禁用按钮文字。"
+        }
+      },
+      "state": {
+        "success": {
+          "value": "{global.primitive.semantic.success}",
+          "type": "color",
+          "description": "成功状态。"
+        },
+        "warning": {
+          "value": "{global.primitive.semantic.warning}",
+          "type": "color",
+          "description": "提醒状态。"
+        },
+        "error": {
+          "value": "{global.primitive.semantic.error}",
+          "type": "color",
+          "description": "错误状态。"
+        },
+        "info": {
+          "value": "{global.primitive.blue.500}",
+          "type": "color",
+          "description": "信息状态。"
+        }
+      },
+      "channel": {
+        "game": {
+          "value": "{global.primitive.semantic.orange}",
+          "type": "color",
+          "description": "游戏频道热度、活动与 NEW & HOT 辅助色。"
+        },
+        "wallpaper": {
+          "value": "{global.primitive.semantic.purple}",
+          "type": "color",
+          "description": "壁纸频道和视觉内容辅助色。"
+        },
+        "info": {
+          "value": "{global.primitive.blue.500}",
+          "type": "color",
+          "description": "信息类入口辅助色。"
+        }
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "brand": {
+        "primary": {
+          "value": "{global.primitive.brand.green-dark}",
+          "type": "color",
+          "description": "深色模式品牌主色。"
+        },
+        "primary-hover": {
+          "value": "{global.primitive.brand.green-300}",
+          "type": "color",
+          "description": "深色模式品牌 hover / 轻触反馈。"
+        },
+        "primary-pressed": {
+          "value": "{global.primitive.brand.green-600}",
+          "type": "color",
+          "description": "深色模式品牌按压态。"
+        },
+        "primary-bg": {
+          "value": "#123D2B",
+          "type": "color",
+          "description": "深色模式品牌浅底。"
+        },
+        "primary-text": {
+          "value": "{global.primitive.brand.green-dark}",
+          "type": "color",
+          "description": "深色模式品牌文字。"
+        }
+      },
+      "surface": {
+        "page": {
+          "value": "{global.primitive.neutral.950}",
+          "type": "color",
+          "description": "深色页面底色。"
+        },
+        "card": {
+          "value": "#171A1F",
+          "type": "color",
+          "description": "深色卡片底色。"
+        },
+        "card-subtle": {
+          "value": "#20242B",
+          "type": "color",
+          "description": "深色弱容器底色。"
+        },
+        "elevated": {
+          "value": "#242932",
+          "type": "color",
+          "description": "深色浮层底色。"
+        },
+        "inverse": {
+          "value": "{global.primitive.neutral.0}",
+          "type": "color",
+          "description": "深色模式反色背景。"
+        },
+        "mask": {
+          "value": "#00000099",
+          "type": "color",
+          "description": "深色模式弹窗遮罩。"
+        }
+      },
+      "text": {
+        "primary": {
+          "value": "#F7F8F9",
+          "type": "color",
+          "description": "深色模式一级文字。"
+        },
+        "secondary": {
+          "value": "#C8CED6",
+          "type": "color",
+          "description": "深色模式二级文字。"
+        },
+        "tertiary": {
+          "value": "#9AA3AF",
+          "type": "color",
+          "description": "深色模式三级文字。"
+        },
+        "disabled": {
+          "value": "#5C6470",
+          "type": "color",
+          "description": "深色模式禁用文字。"
+        },
+        "inverse": {
+          "value": "{global.primitive.neutral.900}",
+          "type": "color",
+          "description": "浅色背景上的反色文字。"
+        },
+        "link": {
+          "value": "#66A8FF",
+          "type": "color",
+          "description": "深色模式链接文字。"
+        }
+      },
+      "border": {
+        "subtle": {
+          "value": "#303640",
+          "type": "color",
+          "description": "深色弱描边和分割线。"
+        },
+        "default": {
+          "value": "#3F4652",
+          "type": "color",
+          "description": "深色普通控件描边。"
+        },
+        "selected": {
+          "value": "{global.primitive.brand.green-dark}",
+          "type": "color",
+          "description": "深色选中描边。"
+        }
+      },
+      "action": {
+        "install-bg": {
+          "value": "{global.primitive.brand.green-dark}",
+          "type": "color",
+          "description": "深色安装按钮背景。"
+        },
+        "install-text": {
+          "value": "{global.primitive.neutral.950}",
+          "type": "color",
+          "description": "深色安装按钮文字。"
+        },
+        "install-subtle-bg": {
+          "value": "#123D2B",
+          "type": "color",
+          "description": "深色弱安装按钮背景。"
+        },
+        "install-subtle-text": {
+          "value": "{global.primitive.brand.green-dark}",
+          "type": "color",
+          "description": "深色弱安装按钮文字。"
+        },
+        "secondary-bg": {
+          "value": "#20242B",
+          "type": "color",
+          "description": "深色次级按钮背景。"
+        },
+        "secondary-text": {
+          "value": "#F7F8F9",
+          "type": "color",
+          "description": "深色次级按钮文字。"
+        },
+        "disabled-bg": {
+          "value": "#303640",
+          "type": "color",
+          "description": "深色禁用按钮背景。"
+        },
+        "disabled-text": {
+          "value": "#6B7280",
+          "type": "color",
+          "description": "深色禁用按钮文字。"
+        }
+      },
+      "state": {
+        "success": {
+          "value": "{global.primitive.brand.green-dark}",
+          "type": "color",
+          "description": "深色成功状态。"
+        },
+        "warning": {
+          "value": "#FFC24D",
+          "type": "color",
+          "description": "深色提醒状态。"
+        },
+        "error": {
+          "value": "#FF6670",
+          "type": "color",
+          "description": "深色错误状态。"
+        },
+        "info": {
+          "value": "#66A8FF",
+          "type": "color",
+          "description": "深色信息状态。"
+        }
+      },
+      "channel": {
+        "game": {
+          "value": "#FF9A4D",
+          "type": "color",
+          "description": "深色游戏频道辅助色。"
+        },
+        "wallpaper": {
+          "value": "#A694FF",
+          "type": "color",
+          "description": "深色壁纸频道辅助色。"
+        },
+        "info": {
+          "value": "#66A8FF",
+          "type": "color",
+          "description": "深色信息类入口辅助色。"
+        }
+      }
+    }
+  }
+}

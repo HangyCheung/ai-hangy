@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect x="0" y="0" width="1200" height="760" fill="#F5F7F6"/>
+
+  <rect x="48" y="48" width="8" height="52" rx="4" fill="#4A8F2C"/>
+  <text x="76" y="75" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#17231C">竞品能力网格矩阵</text>
+  <text x="76" y="101" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" fill="#66736C">七家应用商店在六项关键能力上的横向评分，满分 5 分</text>
+
+  <rect x="760" y="50" width="392" height="50" rx="6" fill="#EEF6EA" stroke="#CFE3C5"/>
+  <circle cx="784" cy="75" r="7" fill="#4A8F2C"/>
+  <text x="802" y="81" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#365A27">联想 0 项进入良好区间，补齐空间明确</text>
+
+  <rect x="48" y="128" width="1104" height="486" rx="8" fill="#FFFFFF" stroke="#DCE3DF"/>
+
+  <text x="145" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="600" fill="#7A8680">品牌 / 平台</text>
+  <text x="306" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#304138">品牌感知</text>
+  <text x="450" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#304138">信息层级</text>
+  <text x="594" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#304138">内容发现</text>
+  <text x="738" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#304138">视觉一致性</text>
+  <text x="882" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#304138">详情决策</text>
+  <text x="1026" y="168" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#304138">管理组织</text>
+
+  <rect x="62" y="184" width="1042" height="60" rx="6" fill="#F1F8ED" stroke="#8CBB76" stroke-width="2"/>
+  <rect x="72" y="196" width="6" height="36" rx="3" fill="#4A8F2C"/>
+  <text x="98" y="221" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#4A8F2C">联想</text>
+  <rect x="240" y="190" width="132" height="48" rx="5" fill="#FBE3E1"/>
+  <text x="306" y="221" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#8F433E">2.5</text>
+  <rect x="384" y="190" width="132" height="48" rx="5" fill="#FBE3E1"/>
+  <text x="450" y="221" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#8F433E">2.5</text>
+  <rect x="528" y="190" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="594" y="221" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="672" y="190" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="738" y="221" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="816" y="190" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="882" y="221" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="960" y="190" width="132" height="48" rx="5" fill="#FBE3E1"/>
+  <text x="1026" y="221" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#8F433E">2.5</text>
+
+  <text x="98" y="279" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="600" fill="#304138">OPPO</text>
+  <rect x="240" y="248" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="306" y="279" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="384" y="248" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="450" y="279" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="528" y="248" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="594" y="279" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="672" y="248" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="738" y="279" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="816" y="248" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="882" y="279" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="960" y="248" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="1026" y="279" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+
+  <text x="98" y="337" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="600" fill="#304138">华为</text>
+  <rect x="240" y="306" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="306" y="337" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="384" y="306" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="450" y="337" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="528" y="306" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="594" y="337" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="672" y="306" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="738" y="337" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.5</text>
+  <rect x="816" y="306" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="882" y="337" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.5</text>
+  <rect x="960" y="306" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="1026" y="337" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+
+  <text x="98" y="395" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="600" fill="#304138">小米</text>
+  <rect x="240" y="364" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="306" y="395" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="384" y="364" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="450" y="395" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="528" y="364" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="594" y="395" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="672" y="364" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="738" y="395" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="816" y="364" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="882" y="395" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="960" y="364" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="1026" y="395" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.5</text>
+
+  <text x="98" y="453" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="600" fill="#304138">vivo</text>
+  <rect x="240" y="422" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="306" y="453" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="384" y="422" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="450" y="453" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="528" y="422" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="594" y="453" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="672" y="422" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="738" y="453" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="816" y="422" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="882" y="453" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="960" y="422" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="1026" y="453" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+
+  <text x="98" y="511" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="600" fill="#304138">应用宝</text>
+  <rect x="240" y="480" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="306" y="511" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="384" y="480" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="450" y="511" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="528" y="480" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="594" y="511" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.0</text>
+  <rect x="672" y="480" width="132" height="48" rx="5" fill="#FFF2C7"/>
+  <text x="738" y="511" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#795D13">3.0</text>
+  <rect x="816" y="480" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="882" y="511" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+  <rect x="960" y="480" width="132" height="48" rx="5" fill="#E4EFFD"/>
+  <text x="1026" y="511" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#315E91">3.5</text>
+
+  <text x="98" y="569" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#263238">苹果</text>
+  <rect x="240" y="538" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="306" y="569" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">5.0</text>
+  <rect x="384" y="538" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="450" y="569" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">5.0</text>
+  <rect x="528" y="538" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="594" y="569" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">5.0</text>
+  <rect x="672" y="538" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="738" y="569" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">5.0</text>
+  <rect x="816" y="538" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="882" y="569" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">5.0</text>
+  <rect x="960" y="538" width="132" height="48" rx="5" fill="#DDF2E6"/>
+  <text x="1026" y="569" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#2E6A49">4.5</text>
+
+  <text x="50" y="652" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#4A5750">评分图例</text>
+
+  <rect x="132" y="634" width="48" height="28" rx="4" fill="#FBE3E1" stroke="#F1C4C0"/>
+  <text x="192" y="654" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" fill="#5C6861">≤2.9 短板</text>
+
+  <rect x="312" y="634" width="48" height="28" rx="4" fill="#FFF2C7" stroke="#ECD98D"/>
+  <text x="372" y="654" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" fill="#5C6861">3.0-3.4 达标</text>
+
+  <rect x="520" y="634" width="48" height="28" rx="4" fill="#E4EFFD" stroke="#C5D9F2"/>
+  <text x="580" y="654" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" fill="#5C6861">3.5-3.9 良好</text>
+
+  <rect x="744" y="634" width="48" height="28" rx="4" fill="#DDF2E6" stroke="#BFDCCB"/>
+  <text x="804" y="654" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" fill="#5C6861">≥4.0 领先</text>
+
+  <line x1="50" y1="686" x2="1150" y2="686" stroke="#DCE3DF"/>
+  <text x="50" y="716" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14" fill="#66736C">观察：联想六维均未进入 3.5+ 区间；品牌感知、信息层级与管理组织是首批补齐项。</text>
+</svg>

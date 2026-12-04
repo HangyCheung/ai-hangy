@@ -1,0 +1,16 @@
+/* Figma 6189:127597 · Tag / 推荐。标签文字为设计稿提供的矢量资源。 */
+.ds-tag-recommend {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: var(--android-tag-recommend-width);
+  height: var(--android-size-16);
+  border-top-left-radius: var(--android-r-s1);
+  border-bottom-right-radius: var(--android-r-s);
+  background: linear-gradient(161.075351deg, var(--color-tag-recommend-start) 14.22%, var(--color-tag-recommend-end) 89.22%);
+}
+.ds-tag-recommend img {
+  display: block;
+}

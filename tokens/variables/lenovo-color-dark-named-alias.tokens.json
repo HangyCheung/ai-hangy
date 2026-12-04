@@ -1,0 +1,692 @@
+{
+  "gradient_red": {
+    "$type": "color",
+    "$value": "#FF3037",
+    "$description": "Overview red for dark."
+  },
+  "gradient_orange": {
+    "$type": "color",
+    "$value": "#FF850F",
+    "$description": "Overview orange for dark."
+  },
+  "gradient_green": {
+    "$type": "color",
+    "$value": "#35D894",
+    "$description": "Overview green for dark."
+  },
+  "gradient_yellow": {
+    "$type": "color",
+    "$value": "#FFD85A",
+    "$description": "Overview yellow for dark."
+  },
+  "gradient_blue": {
+    "$type": "color",
+    "$value": "#1A8FF5",
+    "$description": "Overview blue for dark."
+  },
+  "gradient_teal": {
+    "$type": "color",
+    "$value": "#1BD6CF",
+    "$description": "Overview teal for dark."
+  },
+  "gradient_purple": {
+    "$type": "color",
+    "$value": "#A95BF5",
+    "$description": "Overview purple for dark."
+  },
+  "gradient_vividred": {
+    "$type": "color",
+    "$value": "#FF3D78",
+    "$description": "Overview vividred for dark."
+  },
+  "gradient_graphite": {
+    "$type": "color",
+    "$value": "#A6B2C4",
+    "$description": "Overview graphite for dark."
+  },
+  "red-1": {
+    "$type": "color",
+    "$value": "#240708",
+    "$description": "red-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-2": {
+    "$type": "color",
+    "$value": "#420C0E",
+    "$description": "red-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-3": {
+    "$type": "color",
+    "$value": "#6B1417",
+    "$description": "red-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-4": {
+    "$type": "color",
+    "$value": "#A31F23",
+    "$description": "red-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-5": {
+    "$type": "color",
+    "$value": "#DB292F",
+    "$description": "red-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-6": {
+    "$type": "color",
+    "$value": "#FF3037",
+    "$description": "red-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-7": {
+    "$type": "color",
+    "$value": "#FF6267",
+    "$description": "red-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "red-8": {
+    "$type": "color",
+    "$value": "#FF878B",
+    "$description": "red-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-1": {
+    "$type": "color",
+    "$value": "#241302",
+    "$description": "orange-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-2": {
+    "$type": "color",
+    "$value": "#422304",
+    "$description": "orange-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-3": {
+    "$type": "color",
+    "$value": "#6B3806",
+    "$description": "orange-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-4": {
+    "$type": "color",
+    "$value": "#A3550A",
+    "$description": "orange-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-5": {
+    "$type": "color",
+    "$value": "#DB720D",
+    "$description": "orange-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-6": {
+    "$type": "color",
+    "$value": "#FF850F",
+    "$description": "orange-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-7": {
+    "$type": "color",
+    "$value": "#FFA249",
+    "$description": "orange-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "orange-8": {
+    "$type": "color",
+    "$value": "#FFB874",
+    "$description": "orange-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-1": {
+    "$type": "color",
+    "$value": "#062017",
+    "$description": "green-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-2": {
+    "$type": "color",
+    "$value": "#013D28",
+    "$description": "green-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-3": {
+    "$type": "color",
+    "$value": "#02633E",
+    "$description": "green-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-4": {
+    "$type": "color",
+    "$value": "#02965C",
+    "$description": "green-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-5": {
+    "$type": "color",
+    "$value": "#02C376",
+    "$description": "green-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-6": {
+    "$type": "color",
+    "$value": "#35D894",
+    "$description": "green-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-7": {
+    "$type": "color",
+    "$value": "#62E1AD",
+    "$description": "green-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "green-8": {
+    "$type": "color",
+    "$value": "#8BEBC3",
+    "$description": "green-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-1": {
+    "$type": "color",
+    "$value": "#241E0D",
+    "$description": "yellow-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-2": {
+    "$type": "color",
+    "$value": "#423817",
+    "$description": "yellow-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-3": {
+    "$type": "color",
+    "$value": "#6B5B26",
+    "$description": "yellow-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-4": {
+    "$type": "color",
+    "$value": "#A38A3A",
+    "$description": "yellow-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-5": {
+    "$type": "color",
+    "$value": "#DBBA4D",
+    "$description": "yellow-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-6": {
+    "$type": "color",
+    "$value": "#FFD85A",
+    "$description": "yellow-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-7": {
+    "$type": "color",
+    "$value": "#FFE182",
+    "$description": "yellow-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "yellow-8": {
+    "$type": "color",
+    "$value": "#FFE89F",
+    "$description": "yellow-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-1": {
+    "$type": "color",
+    "$value": "#041422",
+    "$description": "blue-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-2": {
+    "$type": "color",
+    "$value": "#072540",
+    "$description": "blue-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-3": {
+    "$type": "color",
+    "$value": "#0B3C67",
+    "$description": "blue-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-4": {
+    "$type": "color",
+    "$value": "#115C9D",
+    "$description": "blue-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-5": {
+    "$type": "color",
+    "$value": "#167BD3",
+    "$description": "blue-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-6": {
+    "$type": "color",
+    "$value": "#1A8FF5",
+    "$description": "blue-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-7": {
+    "$type": "color",
+    "$value": "#51AAF7",
+    "$description": "blue-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "blue-8": {
+    "$type": "color",
+    "$value": "#7ABEF9",
+    "$description": "blue-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-1": {
+    "$type": "color",
+    "$value": "#041E1D",
+    "$description": "teal-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-2": {
+    "$type": "color",
+    "$value": "#073836",
+    "$description": "teal-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-3": {
+    "$type": "color",
+    "$value": "#0B5A57",
+    "$description": "teal-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-4": {
+    "$type": "color",
+    "$value": "#118984",
+    "$description": "teal-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-5": {
+    "$type": "color",
+    "$value": "#17B8B2",
+    "$description": "teal-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-6": {
+    "$type": "color",
+    "$value": "#1BD6CF",
+    "$description": "teal-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-7": {
+    "$type": "color",
+    "$value": "#52E0DB",
+    "$description": "teal-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "teal-8": {
+    "$type": "color",
+    "$value": "#7BE7E3",
+    "$description": "teal-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-1": {
+    "$type": "color",
+    "$value": "#180D22",
+    "$description": "purple-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-2": {
+    "$type": "color",
+    "$value": "#2C1840",
+    "$description": "purple-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-3": {
+    "$type": "color",
+    "$value": "#472667",
+    "$description": "purple-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-4": {
+    "$type": "color",
+    "$value": "#6C3A9D",
+    "$description": "purple-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-5": {
+    "$type": "color",
+    "$value": "#914ED3",
+    "$description": "purple-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-6": {
+    "$type": "color",
+    "$value": "#A95BF5",
+    "$description": "purple-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-7": {
+    "$type": "color",
+    "$value": "#BE82F7",
+    "$description": "purple-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "purple-8": {
+    "$type": "color",
+    "$value": "#CDA0F9",
+    "$description": "purple-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-1": {
+    "$type": "color",
+    "$value": "#240911",
+    "$description": "vividred-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-2": {
+    "$type": "color",
+    "$value": "#42101F",
+    "$description": "vividred-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-3": {
+    "$type": "color",
+    "$value": "#6B1A32",
+    "$description": "vividred-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-4": {
+    "$type": "color",
+    "$value": "#A3274D",
+    "$description": "vividred-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-5": {
+    "$type": "color",
+    "$value": "#DB3467",
+    "$description": "vividred-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-6": {
+    "$type": "color",
+    "$value": "#FF3D78",
+    "$description": "vividred-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-7": {
+    "$type": "color",
+    "$value": "#FF6C98",
+    "$description": "vividred-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "vividred-8": {
+    "$type": "color",
+    "$value": "#FF8EB1",
+    "$description": "vividred-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-1": {
+    "$type": "color",
+    "$value": "#17191B",
+    "$description": "graphite-1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-2": {
+    "$type": "color",
+    "$value": "#2B2E33",
+    "$description": "graphite-2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-3": {
+    "$type": "color",
+    "$value": "#464B52",
+    "$description": "graphite-3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-4": {
+    "$type": "color",
+    "$value": "#6A727D",
+    "$description": "graphite-4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-5": {
+    "$type": "color",
+    "$value": "#8F99A9",
+    "$description": "graphite-5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-6": {
+    "$type": "color",
+    "$value": "#A6B2C4",
+    "$description": "graphite-6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-7": {
+    "$type": "color",
+    "$value": "#BBC4D2",
+    "$description": "graphite-7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "graphite-8": {
+    "$type": "color",
+    "$value": "#CBD2DD",
+    "$description": "graphite-8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+  },
+  "neutral-1": {
+    "$type": "color",
+    "$value": "#050505",
+    "$description": "neutral-1."
+  },
+  "neutral-2": {
+    "$type": "color",
+    "$value": "#111111",
+    "$description": "neutral-2."
+  },
+  "neutral-3": {
+    "$type": "color",
+    "$value": "#242424",
+    "$description": "neutral-3."
+  },
+  "neutral-4": {
+    "$type": "color",
+    "$value": "#383838",
+    "$description": "neutral-4."
+  },
+  "neutral-5": {
+    "$type": "color",
+    "$value": "#525252",
+    "$description": "neutral-5."
+  },
+  "neutral-6": {
+    "$type": "color",
+    "$value": "#707070",
+    "$description": "neutral-6."
+  },
+  "neutral-7": {
+    "$type": "color",
+    "$value": "#999999",
+    "$description": "neutral-7."
+  },
+  "neutral-8": {
+    "$type": "color",
+    "$value": "#C8C8C8",
+    "$description": "neutral-8."
+  },
+  "brand-green-1": {
+    "$type": "color",
+    "$value": "#083B38",
+    "$description": "brand green-1."
+  },
+  "brand-green-2": {
+    "$type": "color",
+    "$value": "#07564B",
+    "$description": "brand green-2."
+  },
+  "brand-green-3": {
+    "$type": "color",
+    "$value": "#08745A",
+    "$description": "brand green-3."
+  },
+  "brand-green-4": {
+    "$type": "color",
+    "$value": "#02965C",
+    "$description": "brand green-4."
+  },
+  "brand-green-5": {
+    "$type": "color",
+    "$value": "#02C376",
+    "$description": "brand green-5."
+  },
+  "brand-green-6": {
+    "$type": "color",
+    "$value": "#35D894",
+    "$description": "brand green-6."
+  },
+  "brand-green-7": {
+    "$type": "color",
+    "$value": "#72EAC0",
+    "$description": "brand green-7."
+  },
+  "brand-green-8": {
+    "$type": "color",
+    "$value": "#A5F5DC",
+    "$description": "brand green-8."
+  },
+  "bg-base-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Page base background."
+  },
+  "bg-base-2": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Container background."
+  },
+  "bg-base-3": {
+    "$type": "color",
+    "$value": "{neutral-3}",
+    "$description": "Elevated or secondary container background."
+  },
+  "text-0": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Primary title/body text."
+  },
+  "text-1": {
+    "$type": "color",
+    "$value": "{neutral-7}",
+    "$description": "Secondary title/body text."
+  },
+  "text-2": {
+    "$type": "color",
+    "$value": "{neutral-6}",
+    "$description": "Auxiliary text."
+  },
+  "text-3": {
+    "$type": "color",
+    "$value": "{neutral-5}",
+    "$description": "Hint text."
+  },
+  "text-4": {
+    "$type": "color",
+    "$value": "{neutral-4}",
+    "$description": "Disabled text."
+  },
+  "line-1": {
+    "$type": "color",
+    "$value": "{neutral-3}",
+    "$description": "Weak separator."
+  },
+  "line-2": {
+    "$type": "color",
+    "$value": "{neutral-4}",
+    "$description": "Default separator."
+  },
+  "line-3": {
+    "$type": "color",
+    "$value": "{neutral-5}",
+    "$description": "Strong separator."
+  },
+  "fill-element-1": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Weak element fill."
+  },
+  "fill-element-2": {
+    "$type": "color",
+    "$value": "{neutral-3}",
+    "$description": "Default element fill."
+  },
+  "fill-element-3": {
+    "$type": "color",
+    "$value": "{neutral-4}",
+    "$description": "Strong element fill."
+  },
+  "fill-on-accent": {
+    "$type": "color",
+    "$value": "{brand-green-6}",
+    "$description": "Accent fill, install/update/success."
+  },
+  "fill-on-light-card": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Card fill on light."
+  },
+  "fill-on-light-element": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Element fill on light."
+  },
+  "on-light-on-accent": {
+    "$type": "color",
+    "$value": "{brand-green-6}",
+    "$description": "Action on light surface."
+  },
+  "on-light-contrast-bg-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "High contrast background level 1."
+  },
+  "on-light-contrast-bg-2": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "High contrast background level 2."
+  },
+  "on-light-contrast-text-1": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "High contrast text level 1."
+  },
+  "image-overlay-regular": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Regular image overlay."
+  },
+  "image-overlay-thick": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Thick image overlay."
+  },
+  "image-overlay-gradient": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Gradient image overlay."
+  },
+  "image-overlay-gradient-top": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Top gradient image overlay."
+  },
+  "gradient-immersive-s1": {
+    "$type": "color",
+    "$value": "{green-3}",
+    "$description": "Immersive soft green gradient stop 1."
+  },
+  "gradient-immersive-s2": {
+    "$type": "color",
+    "$value": "{green-5}",
+    "$description": "Immersive soft green gradient stop 2."
+  },
+  "gradient-immersive-s3": {
+    "$type": "color",
+    "$value": "{blue-3}",
+    "$description": "Immersive auxiliary blue gradient stop 3."
+  },
+  "accent-1-bg-light-large-area": {
+    "$type": "color",
+    "$value": "{green-1}",
+    "$description": "Large area accent background."
+  },
+  "accent-2-bg-light": {
+    "$type": "color",
+    "$value": "{green-2}",
+    "$description": "Light accent background."
+  },
+  "accent-3-bg-light-small-area": {
+    "$type": "color",
+    "$value": "{green-3}",
+    "$description": "Small area accent background."
+  },
+  "accent-4-bg-light": {
+    "$type": "color",
+    "$value": "{green-4}",
+    "$description": "Accent disabled/soft fill."
+  },
+  "accent-5-bg": {
+    "$type": "color",
+    "$value": "{green-5}",
+    "$description": "Accent variant."
+  },
+  "accent-6-bg": {
+    "$type": "color",
+    "$value": "{green-6}",
+    "$description": "Accent base/action."
+  },
+  "accent-7-fg": {
+    "$type": "color",
+    "$value": "{green-7}",
+    "$description": "Accent click/active text."
+  },
+  "on-accent-default": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Text/icon on accent."
+  },
+  "on-lightcolor": {
+    "$type": "color",
+    "$value": "{neutral-8}",
+    "$description": "Text/icon on light color."
+  },
+  "on-accent-text-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Primary text on accent."
+  },
+  "on-accent-text-2": {
+    "$type": "color",
+    "$value": "{neutral-2}",
+    "$description": "Secondary text on accent."
+  },
+  "on-accent-icon-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Primary icon on accent."
+  },
+  "on-accent-fill-element-1": {
+    "$type": "color",
+    "$value": "{neutral-1}",
+    "$description": "Fill element on accent."
+  }
+}

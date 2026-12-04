@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>专题卡完整交互 — 高精度还原参考页</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif; background: #f0f0f0; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 40px 0; }
+  .theme-bar { position: fixed; top: 10px; right: 20px; z-index: 9999; display: flex; gap: 8px; }
+  .theme-btn { padding: 6px 14px; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; font-size: 12px; }
+  .theme-btn.active { background: #333; color: #fff; border-color: #333; }
+  .viewport-tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+  .vp-tab { padding: 8px 16px; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; font-size: 12px; background: #fff; }
+  .vp-tab.active { background: #333; color: #fff; border-color: #333; }
+  .page-note { margin-top: 20px; font-size: 13px; color: #888; text-align: center; line-height: 1.6; max-width: 400px; }
+
+  /* ── Card (cards.module.css) ── */
+  .card-wrapper { cursor: pointer; margin: 20px; transition: transform 180ms cubic-bezier(0.22,1,0.36,1); width: 328px; height: 386px; }
+  .card-wrapper:active .card-inner { transform: scale(0.96); }
+  .card-inner { height: 100%; width: 100%; transition: transform 180ms cubic-bezier(0.22,1,0.36,1); }
+
+  .topic-card { width: 100%; height: 100%; border-radius: 16px; box-shadow: 0 2px 20px 4px rgba(0,0,0,0.05); overflow: hidden; position: relative; color: #fff; background: linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), rgb(96,128,160); }
+
+  .topic-stage { position: absolute; top: 0; left: 0; right: 0; height: 304px; }
+  .hero-img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; background: linear-gradient(135deg, #667eea, #764ba2); }
+
+  .topic-shade { position: absolute; bottom: 0; left: 0; right: 0; height: 150px; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.5) 100%), linear-gradient(180deg, rgba(96,128,160,0) 0%, rgba(96,128,160,1) 100%); pointer-events: none; }
+
+  .topic-text { position: absolute; bottom: 0; left: 0; right: 0; z-index: 1; padding: 0 16px 16px; display: flex; flex-direction: column; gap: 4px; }
+  .topic-eyebrow { display: block; font-size: 12px; font-weight: 600; line-height: 16px; color: rgba(255,255,255,0.72); margin: 0; mix-blend-mode: overlay; }
+  .topic-title { margin-top: 0; font-size: 20px; font-weight: 600; line-height: 24px; color: #fff; font-family: inherit; }
+  .topic-desc { font-size: 12px; font-weight: 600; line-height: 16px; color: rgba(255,255,255,0.8); font-family: inherit; margin: 0; }
+
+  .topic-footer { position: absolute; top: 304px; left: 0; right: 0; height: 82px; display: flex; align-items: center; padding: 0 16px; }
+  .topic-footer::before { content: ''; position: absolute; top: 0; left: 16px; right: 16px; height: 1px; background: rgba(255,255,255,0.1); }
+
+  .topic-icons { display: grid; grid-template-columns: repeat(4, 1fr); justify-items: center; width: 100%; }
+  .topic-icon-cell { display: flex; align-items: center; justify-content: center; position: relative; flex: none; width: 50px; height: 50px; background: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.5) 100%); padding: 1px; border-radius: 14px; box-shadow: 0 4px 16px 0 rgba(0,0,0,0.1); }
+  .topic-icon-cell img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+
+  /* ── Expand overlay ── */
+  .expand-overlay { display: none; position: fixed; inset: 0; z-index: 10000; }
+  .expand-overlay.open { display: block; }
+
+  .backdrop { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,0); backdrop-filter: blur(0px); -webkit-backdrop-filter: blur(0px); transition: background 0.28s ease, backdrop-filter 0.28s ease; pointer-events: none; cursor: pointer; }
+  .backdrop.open { background: rgba(0,0,0,0.25); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+
+  .shell { position: fixed; z-index: 1001; display: flex; flex-direction: column; overflow: hidden; background: #fff; box-shadow: 0 8px 48px rgba(0,0,0,0.25); transition: box-shadow 0.18s ease, background-color 0.18s ease; }
+  .shell-scroll { flex: 1; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; min-height: 0; }
+
+  .close-btn-wrap { position: relative; z-index: 10; height: 0; display: flex; justify-content: flex-end; flex-shrink: 0; }
+  .close-btn { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin: 30px 30px 0 0; border: none; border-radius: 50%; cursor: pointer; background: rgba(0,0,0,0.45); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  .close-btn:active { background: rgba(0,0,0,0.6); }
+
+  .shell-hero { overflow: hidden; background: transparent; flex-shrink: 0; position: relative; height: 386px; }
+
+  .webview-placeholder { background: #fff; min-height: 600px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 60px 20px 180px; color: #999; font-size: 16px; }
+  .ph-box { border: 2px dashed rgba(0,0,0,0.1); border-radius: 12px; padding: 40px 20px; text-align: center; max-width: 280px; line-height: 1.8; }
+
+  /* ── Floating Card (TopicDetailBody.module.css) ── */
+  .floating-card { position: absolute; bottom: 84px; left: 16px; right: 16px; height: 74px; padding: 12px; border-radius: 20px; z-index: 5; background: rgba(255,255,255,0.8); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px); box-shadow: 0 4px 17px 0 rgba(0,0,0,0.25); display: flex; align-items: center; gap: 12px; transition: transform 0.3s ease, opacity 0.3s ease; opacity: 0; transform: translateY(120px); pointer-events: none; }
+  .floating-card.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  .fl-icon { width: 50px; height: 50px; border-radius: 14px; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.05); background: #ddd; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+  .fl-info { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+  .fl-title { font-size: 16px; font-weight: 600; line-height: normal; color: #191919; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fl-desc { font-size: 12px; font-weight: 600; line-height: normal; color: #666; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fl-btn { width: 60px; height: 26px; border: none; border-radius: 100px; flex-shrink: 0; background: #19cb81; color: #fff; font-size: 12px; font-weight: 600; cursor: pointer; }
+
+  /* ── Dark Mode ── */
+  [data-theme='dark'] body { background: #111; }
+  [data-theme='dark'] .shell { background: #222433; }
+  [data-theme='dark'] .webview-placeholder { background: #222433; color: rgba(224,224,240,0.4); }
+  [data-theme='dark'] .ph-box { border-color: rgba(255,255,255,0.1); }
+  [data-theme='dark'] .floating-card { background: rgba(34,36,51,0.8); }
+  [data-theme='dark'] .fl-title { color: #e0e0f0; }
+  [data-theme='dark'] .fl-desc { color: rgba(224,224,240,0.6); }
+  [data-theme='dark'] .fl-icon { border-color: rgba(255,255,255,0.05); }
+</style>
+</head>
+<body>
+
+<div class="theme-bar">
+  <button class="theme-btn" onclick="setTheme('')">☀ 浅色</button>
+  <button class="theme-btn" onclick="setTheme('dark')">🌙 深色</button>
+</div>
+
+<div style="text-align:center;margin:10px 0">
+  <div class="viewport-tabs">
+    <button class="vp-tab active" onclick="setViewport(this,'mobile')">📱 1col 全屏</button>
+    <button class="vp-tab" onclick="setViewport(this,'tablet')">💻 3/7col 浮窗</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- CARD — TopicFeaturedCard                                            -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<div class="card-wrapper" id="topicCard" onclick="openTopic()">
+  <div class="card-inner">
+    <article class="topic-card">
+      <div class="topic-stage">
+        <div class="hero-img"></div>
+        <div class="topic-shade"></div>
+        <div class="topic-text">
+          <span class="topic-eyebrow">小编推荐</span>
+          <h3 class="topic-title">校园自我提升</h3>
+          <p class="topic-desc">我们挑选了12款高效工具与内容应用</p>
+        </div>
+      </div>
+      <div class="topic-footer">
+        <div class="topic-icons">
+          <div class="topic-icon-cell"><div class="hero-img"></div></div>
+          <div class="topic-icon-cell"><div class="hero-img"></div></div>
+          <div class="topic-icon-cell"><div class="hero-img"></div></div>
+          <div class="topic-icon-cell"><div class="hero-img"></div></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- EXPAND OVERLAY                                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<div class="expand-overlay" id="expandOverlay">
+  <div class="backdrop" id="backdrop" onclick="closeTopic()"></div>
+
+  <div class="shell" id="shell">
+    <div class="close-btn-wrap">
+      <button class="close-btn" onclick="closeTopic()">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M4 4L12 12M12 4L4 12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="shell-scroll" id="shellScroll">
+      <div class="shell-hero" id="shellHero">
+        <article class="topic-card" style="box-shadow:none!important;border-radius:0!important">
+          <div class="topic-stage">
+            <div class="hero-img"></div>
+            <div class="topic-shade"></div>
+            <div class="topic-text">
+              <span class="topic-eyebrow">小编推荐</span>
+              <h3 class="topic-title">校园自我提升</h3>
+              <p class="topic-desc">我们挑选了12款高效工具与内容应用</p>
+            </div>
+          </div>
+          <div class="topic-footer">
+            <div class="topic-icons">
+              <div class="topic-icon-cell"><div class="hero-img"></div></div>
+              <div class="topic-icon-cell"><div class="hero-img"></div></div>
+              <div class="topic-icon-cell"><div class="hero-img"></div></div>
+              <div class="topic-icon-cell"><div class="hero-img"></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="webview-placeholder" id="webviewPlaceholder">
+        <div class="ph-box">
+          <div style="font-size:48px;margin-bottom:16px">🌐</div>
+          <div style="font-weight: 600;color:#555;margin-bottom:8px">WebView H5 占位区</div>
+          <div style="font-size:13px">H5内容规范见：<code>专题卡LayerB-DetailPage-Spec</code><br><br>三模块结构：前言 → 内容 → 底部应用</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="floating-card" id="floatingCard">
+      <div class="fl-icon">🚗</div>
+      <div class="fl-info">
+        <div class="fl-title">汽车之家</div>
+        <div class="fl-desc">买车查价不踩坑</div>
+      </div>
+      <button class="fl-btn">安装</button>
+    </div>
+  </div>
+</div>
+
+<div class="page-note">
+  <b>快捷键：</b> 点击卡片展开 | 遮罩/✕关闭 | <b>D</b> 切换主题<br>
+  <b>展开：</b> 400ms cubic-bezier(0,0,0.2,1) | <b>收起：</b> 500ms cubic-bezier(0.22,1,0.36,1)
+</div>
+
+<script>
+var viewportMode='mobile';
+function setTheme(t){ document.documentElement.dataset.theme=t; }
+function setViewport(el,m){ viewportMode=m; document.querySelectorAll('.vp-tab').forEach(t=>t.classList.toggle('active',t===el)); }
+function openTopic(){
+  var c=document.getElementById('topicCard'),o=document.getElementById('expandOverlay'),s=document.getElementById('shell'),b=document.getElementById('backdrop');
+  var r=c.getBoundingClientRect(),vw=innerWidth,vh=innerHeight,fl=viewportMode==='tablet';
+  var fW=fl?Math.round(Math.max(vw,vh)*0.50):vw,fH=fl?Math.round(vh*0.90):vh,fT=fl?Math.round((vh-fH)/2):0,fL=fl?Math.round((vw-fW)/2):0,fR=fl?'16px':'0px';
+  s.style.transition='none'; s.style.top=r.top+'px'; s.style.left=r.left+'px'; s.style.width=r.width+'px'; s.style.height=r.height+'px'; s.style.borderRadius='16px'; s.style.boxShadow='0 2px 20px 4px rgba(0,0,0,0.05)';
+  o.classList.add('open'); s.offsetHeight;
+  s.style.transition='top .4s cubic-bezier(0,0,.2,1),left .4s cubic-bezier(0,0,.2,1),width .4s cubic-bezier(0,0,.2,1),height .4s cubic-bezier(0,0,.2,1),border-radius .4s cubic-bezier(0,0,.2,1)';
+  s.style.top=fT+'px'; s.style.left=fL+'px'; s.style.width=fW+'px'; s.style.height=fH+'px'; s.style.borderRadius=fR; s.style.boxShadow=fl?'0 8px 48px rgba(0,0,0,.25)':'0 24px 60px 0 rgba(0,0,0,.18)';
+  setTimeout(function(){b.classList.add('open')},10);
+  setTimeout(function(){document.getElementById('shellScroll').addEventListener('scroll',function(){document.getElementById('floatingCard').classList.toggle('visible',this.scrollTop>400)})},450);
+  document.addEventListener('keydown',function e(ev){if(ev.key==='Escape'){closeTopic();document.removeEventListener('keydown',e)}});
+}
+function closeTopic(){
+  var s=document.getElementById('shell'),o=document.getElementById('expandOverlay'),b=document.getElementById('backdrop'),c=document.getElementById('topicCard'),r=c.getBoundingClientRect();
+  b.classList.remove('open');
+  s.style.transition='top .5s cubic-bezier(.22,1,.36,1),left .5s cubic-bezier(.22,1,.36,1),width .5s cubic-bezier(.22,1,.36,1),height .5s cubic-bezier(.22,1,.36,1),border-radius .5s cubic-bezier(.22,1,.36,1)';
+  s.style.top=r.top+'px'; s.style.left=r.left+'px'; s.style.width=r.width+'px'; s.style.height=r.height+'px'; s.style.borderRadius='16px'; s.style.boxShadow='0 2px 20px 4px rgba(0,0,0,.05)';
+  setTimeout(function(){o.classList.remove('open');document.getElementById('shellScroll').scrollTop=0},500);
+}
+</script>
+</body>
+</html>

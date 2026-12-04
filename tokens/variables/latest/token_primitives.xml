@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="token_2">2</integer>
+    <integer name="token_4">4</integer>
+    <integer name="token_6">6</integer>
+    <integer name="token_8">8</integer>
+    <integer name="token_10">10</integer>
+    <integer name="token_12">12</integer>
+    <integer name="token_14">14</integer>
+    <integer name="token_16">16</integer>
+    <integer name="token_18">18</integer>
+    <integer name="token_20">20</integer>
+    <integer name="token_22">22</integer>
+    <integer name="token_24">24</integer>
+    <integer name="token_26">26</integer>
+    <integer name="token_30">30</integer>
+    <integer name="token_32">32</integer>
+    <integer name="token_40">40</integer>
+    <integer name="token_48">48</integer>
+    <integer name="token_50">50</integer>
+    <integer name="token_54">54</integer>
+    <integer name="token_56">56</integer>
+    <integer name="token_64">64</integer>
+    <integer name="token_66">66</integer>
+    <integer name="token_80">80</integer>
+    <integer name="token_999">999</integer>
+</resources>

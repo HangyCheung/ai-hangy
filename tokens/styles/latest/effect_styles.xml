@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<effect-styles>
+  <effect-style name="shadow_card"
+    source-name="shadow-card"
+    description="Floating panel shadow">
+    <shadow
+      type="drop"
+      color="#1A000000"
+      offset-x="0"
+      offset-y="11"
+      blur="50"
+      spread="0"/>
+  </effect-style>
+
+  <effect-style name="shadow_floating"
+    source-name="shadow-floating"
+    description="Floating state shadow">
+    <shadow
+      type="drop"
+      color="#0D000000"
+      offset-x="0"
+      offset-y="6"
+      blur="20"
+      spread="0"/>
+    <shadow
+      type="drop"
+      color="#05000000"
+      offset-x="0"
+      offset-y="2"
+      blur="10"
+      spread="0"/>
+  </effect-style>
+</effect-styles>

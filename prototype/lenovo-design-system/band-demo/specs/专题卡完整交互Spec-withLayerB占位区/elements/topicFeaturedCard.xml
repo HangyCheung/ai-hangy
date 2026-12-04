@@ -1,0 +1,72 @@
+<!--
+  专题 Featured 卡片 Spec
+  ─────────────────────────────────
+  M卡 2x4, 386px高
+  304px hero + 150px叠加渐变 + 全高遮罩 + Footer
+
+  按压 → scale(0.96) → 抬起 → openTopic()
+-->
+<element id="topicFeaturedCard" name="专题Featured卡片" version="1.0">
+  <description>
+    专题 M 卡。展开触发的原卡。
+    按压效果: transform scale(0.96), transition 180ms cubic-bezier(0.22,1,0.36,1)。
+    展开前捕获未缩放的卡片矩形 → 除以 PRESS_SCALE = 0.96 得到原尺寸。
+  </description>
+
+  <size>
+    <prop name="height" value="386px" var="--topic-featured-height"/>
+    <prop name="width" value="自适应" desc="随栅格宽度"/>
+    <prop name="border-radius" value="16px"/>
+    <prop name="box-shadow" value="0 2px 20px rgba(0,0,0,0.05)"/>
+  </size>
+
+  <pressInteraction>
+    <constant name="PRESS_SCALE" value="0.96"/>
+    <transition value="transform 180ms cubic-bezier(0.22, 1, 0.36, 1)"/>
+    <state name="idle" transform="scale(1)"/>
+    <state name="pressed" trigger="onPointerDown" transform="scale(0.96)"/>
+    <action trigger="onPointerUp" desc="capture unscale rect → openTopic(item, rect, heroChildren, 'slide')"/>
+    <action trigger="onKeyDown Enter/Space" desc="same as onPointerUp"/>
+  </pressInteraction>
+
+  <structure>
+    <article css-class="card topicFeaturedCard">
+      <!-- Hero -->
+      <hero css-class="topicFeaturedHero" height="304px">
+        <image src="heroSrc" alt="heroAlt" css-class="topicFeaturedHeroImg" objectFit="cover"/>
+        <overlay css-class="topicFeaturedOverlay" height="150px" desc="底端黑色渐变→透明"/>
+        <mask css-class="topicFeaturedMask" desc="全高: rgba(0,0,0,0.4)→rgba(64,80,96,0.9)"/>
+      </hero>
+
+      <!-- Footer -->
+      <footer css-class="topicFeaturedFooter" position="absolute" bottom="0" z="2" padding="16px">
+        <brow css-class="topicFeaturedEyebrow" size="12px" weight="600" color="#666" upperCase="true" letterSpacing="0.04em" darkColor="rgba(224,224,240,0.6)"/>
+        <title css-class="topicFeaturedTitle" marginTop="4px" size="20px" weight="600" color="#fff"/>
+        <subtitle css-class="topicFeaturedSubtitle" marginTop="4px" size="14px" weight="600" color="rgba(255,255,255,0.7)"/>
+        <iconStrip css-class="topicFeaturedIcons" display="flex" gap="8px" marginTop="12px">
+          <icon size="80×80" radius="16px" gradient="linear-gradient(-45deg, rgba(255,255,255,1), rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.5))" border="1px solid rgba(255,255,255,0.07)"/>
+        </iconStrip>
+      </footer>
+    </article>
+  </structure>
+
+  <html>
+    <![CDATA[
+<article class="card topicFeaturedCard">
+  <div class="topicFeaturedHero" style="height:304px">
+    <img src="[hero-url]" alt="" class="topicFeaturedHeroImg" />
+    <div class="topicFeaturedOverlay"></div>
+    <div class="topicFeaturedMask"></div>
+  </div>
+  <div class="topicFeaturedFooter">
+    <span class="topicFeaturedEyebrow">EYEBROW</span>
+    <h3 class="topicFeaturedTitle">Card Title</h3>
+    <p class="topicFeaturedSubtitle">Subtitle text</p>
+    <div class="topicFeaturedIcons">
+      <span class="topicFeaturedIcon"><img/></span> <!-- ×4 -->
+    </div>
+  </div>
+</article>
+    ]]>
+  </html>
+</element>

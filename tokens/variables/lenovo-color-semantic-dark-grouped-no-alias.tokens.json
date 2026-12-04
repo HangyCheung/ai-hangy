@@ -1,0 +1,982 @@
+{
+  "u-base/bg/base-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "Page base background."
+  },
+  "u-base/bg/base-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0666666666666667,
+        0.0666666666666667,
+        0.0666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#111111"
+    },
+    "$description": "Container background."
+  },
+  "u-base/bg/base-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1411764705882353,
+        0.1411764705882353,
+        0.1411764705882353
+      ],
+      "alpha": 1,
+      "hex": "#242424"
+    },
+    "$description": "Elevated or secondary container background."
+  },
+  "u-base/text/text-0": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7843137254901961,
+        0.7843137254901961,
+        0.7843137254901961
+      ],
+      "alpha": 1,
+      "hex": "#C8C8C8"
+    },
+    "$description": "Primary title/body text."
+  },
+  "u-base/text/text-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "alpha": 1,
+      "hex": "#999999"
+    },
+    "$description": "Secondary title/body text."
+  },
+  "u-base/text/text-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.4392156862745098,
+        0.4392156862745098,
+        0.4392156862745098
+      ],
+      "alpha": 1,
+      "hex": "#707070"
+    },
+    "$description": "Auxiliary text."
+  },
+  "u-base/text/text-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3215686274509804,
+        0.3215686274509804,
+        0.3215686274509804
+      ],
+      "alpha": 1,
+      "hex": "#525252"
+    },
+    "$description": "Hint text."
+  },
+  "u-base/text/text-4": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.2196078431372549,
+        0.2196078431372549,
+        0.2196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#383838"
+    },
+    "$description": "Disabled text."
+  },
+  "u-base/line/line-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1411764705882353,
+        0.1411764705882353,
+        0.1411764705882353
+      ],
+      "alpha": 1,
+      "hex": "#242424"
+    },
+    "$description": "Weak separator."
+  },
+  "u-base/line/line-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.2196078431372549,
+        0.2196078431372549,
+        0.2196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#383838"
+    },
+    "$description": "Default separator."
+  },
+  "u-base/line/line-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3215686274509804,
+        0.3215686274509804,
+        0.3215686274509804
+      ],
+      "alpha": 1,
+      "hex": "#525252"
+    },
+    "$description": "Strong separator."
+  },
+  "u-base/fill-element/fill-element-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0666666666666667,
+        0.0666666666666667,
+        0.0666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#111111"
+    },
+    "$description": "Weak element fill."
+  },
+  "u-base/fill-element/fill-element-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1411764705882353,
+        0.1411764705882353,
+        0.1411764705882353
+      ],
+      "alpha": 1,
+      "hex": "#242424"
+    },
+    "$description": "Default element fill."
+  },
+  "u-base/fill-element/fill-element-3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.2196078431372549,
+        0.2196078431372549,
+        0.2196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#383838"
+    },
+    "$description": "Strong element fill."
+  },
+  "u-base/fill/on-accent": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.20784313725490197,
+        0.8470588235294118,
+        0.5803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#35D894"
+    },
+    "$description": "Accent fill."
+  },
+  "u-base/fill/on-light-card": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "Card fill."
+  },
+  "u-base/fill/on-light-element": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0666666666666667,
+        0.0666666666666667,
+        0.0666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#111111"
+    },
+    "$description": "Element fill."
+  },
+  "u-advanced/on-light/on-accent": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.20784313725490197,
+        0.8470588235294118,
+        0.5803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#35D894"
+    },
+    "$description": "Action on light surface."
+  },
+  "u-advanced/on-light/contrast-bg-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "High contrast background level 1."
+  },
+  "u-advanced/on-light/contrast-bg-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0666666666666667,
+        0.0666666666666667,
+        0.0666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#111111"
+    },
+    "$description": "High contrast background level 2."
+  },
+  "u-advanced/on-light/contrast-text-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7843137254901961,
+        0.7843137254901961,
+        0.7843137254901961
+      ],
+      "alpha": 1,
+      "hex": "#C8C8C8"
+    },
+    "$description": "High contrast text."
+  },
+  "styles/bg/image-overlay-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.796078431372549,
+        0.8235294117647058,
+        0.8666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#CBD2DD"
+    },
+    "$description": "Regular image overlay."
+  },
+  "styles/bg/image-overlay-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7333333333333333,
+        0.7686274509803922,
+        0.8235294117647058
+      ],
+      "alpha": 1,
+      "hex": "#BBC4D2"
+    },
+    "$description": "Thin image overlay."
+  },
+  "styles/bg/image-overlay-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.796078431372549,
+        0.8235294117647058,
+        0.8666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#CBD2DD"
+    },
+    "$description": "Thick image overlay."
+  },
+  "styles/bg/image-overlay-gradient": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.796078431372549,
+        0.8235294117647058,
+        0.8666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#CBD2DD"
+    },
+    "$description": "Gradient image overlay."
+  },
+  "styles/bg/image-overlay-gradient-top": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.796078431372549,
+        0.8235294117647058,
+        0.8666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#CBD2DD"
+    },
+    "$description": "Top gradient image overlay."
+  },
+  "styles/gradient/immersive-s1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.38823529411764707,
+        0.24313725490196078
+      ],
+      "alpha": 1,
+      "hex": "#02633E"
+    },
+    "$description": "Immersive green stop 1."
+  },
+  "styles/gradient/immersive-s2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$description": "Immersive green stop 2."
+  },
+  "styles/gradient/immersive-s3": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0431372549019608,
+        0.2352941176470588,
+        0.403921568627451
+      ],
+      "alpha": 1,
+      "hex": "#0B3C67"
+    },
+    "$description": "Immersive blue stop 3."
+  },
+  "u-accent/accent-1-bg-light-large-area": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.023529411764705882,
+        0.12549019607843137,
+        0.09019607843137255
+      ],
+      "alpha": 1,
+      "hex": "#062017"
+    },
+    "$description": "Large area accent background."
+  },
+  "u-accent/accent-2-bg-light": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00392156862745098,
+        0.23921568627450981,
+        0.1568627450980392
+      ],
+      "alpha": 1,
+      "hex": "#013D28"
+    },
+    "$description": "Light accent background."
+  },
+  "u-accent/accent-3-bg-light-small-area": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.38823529411764707,
+        0.24313725490196078
+      ],
+      "alpha": 1,
+      "hex": "#02633E"
+    },
+    "$description": "Small area accent background."
+  },
+  "u-accent/accent-4-bg-light": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.5882352941176471,
+        0.3607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#02965C"
+    },
+    "$description": "Accent disabled/soft fill."
+  },
+  "u-accent/accent-5-bg": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$description": "Accent variant."
+  },
+  "u-accent/accent-6-bg": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.20784313725490197,
+        0.8470588235294118,
+        0.5803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#35D894"
+    },
+    "$description": "Accent base/action."
+  },
+  "u-accent/accent-7-fg": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3843137254901961,
+        0.8823529411764706,
+        0.6784313725490196
+      ],
+      "alpha": 1,
+      "hex": "#62E1AD"
+    },
+    "$description": "Accent active text."
+  },
+  "u-accent/on-accent-default": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "Text/icon on accent."
+  },
+  "u-accent/on-lightcolor": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.7843137254901961,
+        0.7843137254901961,
+        0.7843137254901961
+      ],
+      "alpha": 1,
+      "hex": "#C8C8C8"
+    },
+    "$description": "Text/icon on light color."
+  },
+  "u-accent/on-accent-text-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "Primary text on accent."
+  },
+  "u-accent/on-accent-text-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0666666666666667,
+        0.0666666666666667,
+        0.0666666666666667
+      ],
+      "alpha": 1,
+      "hex": "#111111"
+    },
+    "$description": "Secondary text on accent."
+  },
+  "u-accent/on-accent-icon-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "Primary icon on accent."
+  },
+  "u-accent/on-accent-fill-element-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0196078431372549,
+        0.0196078431372549,
+        0.0196078431372549
+      ],
+      "alpha": 1,
+      "hex": "#050505"
+    },
+    "$description": "Fill element on accent."
+  },
+  "styles/blend/color/blue-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0431372549019608,
+        0.2352941176470588,
+        0.403921568627451
+      ],
+      "alpha": 1,
+      "hex": "#0B3C67"
+    },
+    "$description": "Thin blue blend."
+  },
+  "styles/blend/color/blue-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0862745098039216,
+        0.4823529411764706,
+        0.8274509803921568
+      ],
+      "alpha": 1,
+      "hex": "#167BD3"
+    },
+    "$description": "Regular blue blend."
+  },
+  "styles/blend/color/blue-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3176470588235294,
+        0.6666666666666666,
+        0.9686274509803922
+      ],
+      "alpha": 1,
+      "hex": "#51AAF7"
+    },
+    "$description": "Thick blue blend."
+  },
+  "styles/blend/color/red-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.4196078431372549,
+        0.0784313725490196,
+        0.0901960784313725
+      ],
+      "alpha": 1,
+      "hex": "#6B1417"
+    },
+    "$description": "Thin red blend."
+  },
+  "styles/blend/color/red-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8588235294117647,
+        0.1607843137254902,
+        0.1843137254901961
+      ],
+      "alpha": 1,
+      "hex": "#DB292F"
+    },
+    "$description": "Regular red blend."
+  },
+  "styles/blend/color/red-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.3843137254901961,
+        0.403921568627451
+      ],
+      "alpha": 1,
+      "hex": "#FF6267"
+    },
+    "$description": "Thick red blend."
+  },
+  "styles/blend/color/green-thin": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.38823529411764707,
+        0.24313725490196078
+      ],
+      "alpha": 1,
+      "hex": "#02633E"
+    },
+    "$description": "Thin green blend."
+  },
+  "styles/blend/color/green-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.00784313725490196,
+        0.7647058823529411,
+        0.4627450980392157
+      ],
+      "alpha": 1,
+      "hex": "#02C376"
+    },
+    "$description": "Regular green blend."
+  },
+  "styles/blend/color/green-thick": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.3843137254901961,
+        0.8823529411764706,
+        0.6784313725490196
+      ],
+      "alpha": 1,
+      "hex": "#62E1AD"
+    },
+    "$description": "Thick green blend."
+  },
+  "styles/blend/color/yellow-regular": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.8588235294117647,
+        0.7294117647058823,
+        0.3019607843137255
+      ],
+      "alpha": 1,
+      "hex": "#DBBA4D"
+    },
+    "$description": "Regular yellow blend."
+  },
+  "styles/gradient/red": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.1882352941176471,
+        0.2156862745098039
+      ],
+      "alpha": 1,
+      "hex": "#FF3037"
+    },
+    "$description": "Gradient alias for red."
+  },
+  "styles/gradient/orange": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.5215686274509804,
+        0.0588235294117647
+      ],
+      "alpha": 1,
+      "hex": "#FF850F"
+    },
+    "$description": "Gradient alias for orange."
+  },
+  "styles/gradient/green": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.20784313725490197,
+        0.8470588235294118,
+        0.5803921568627451
+      ],
+      "alpha": 1,
+      "hex": "#35D894"
+    },
+    "$description": "Gradient alias for green."
+  },
+  "styles/gradient/yellow": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.8470588235294118,
+        0.3529411764705883
+      ],
+      "alpha": 1,
+      "hex": "#FFD85A"
+    },
+    "$description": "Gradient alias for yellow."
+  },
+  "styles/gradient/blue": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1019607843137255,
+        0.5607843137254902,
+        0.9607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#1A8FF5"
+    },
+    "$description": "Gradient alias for blue."
+  },
+  "styles/gradient/teal": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1058823529411765,
+        0.8392156862745098,
+        0.8117647058823529
+      ],
+      "alpha": 1,
+      "hex": "#1BD6CF"
+    },
+    "$description": "Gradient alias for teal."
+  },
+  "styles/gradient/purple": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.6627450980392157,
+        0.3568627450980392,
+        0.9607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#A95BF5"
+    },
+    "$description": "Gradient alias for purple."
+  },
+  "styles/gradient/vividred": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.2392156862745098,
+        0.4705882352941176
+      ],
+      "alpha": 1,
+      "hex": "#FF3D78"
+    },
+    "$description": "Gradient alias for vividred."
+  },
+  "styles/gradient/graphite": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.6509803921568628,
+        0.6980392156862745,
+        0.7686274509803922
+      ],
+      "alpha": 1,
+      "hex": "#A6B2C4"
+    },
+    "$description": "Gradient alias for graphite."
+  },
+  "styles/AI/gradient-1-6": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1019607843137255,
+        0.5607843137254902,
+        0.9607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#1A8FF5"
+    },
+    "$description": "AI gradient color 1 base."
+  },
+  "styles/AI/gradient-1-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0274509803921569,
+        0.1450980392156863,
+        0.2509803921568627
+      ],
+      "alpha": 1,
+      "hex": "#072540"
+    },
+    "$description": "AI gradient color 1 soft."
+  },
+  "styles/AI/gradient-1-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0156862745098039,
+        0.0784313725490196,
+        0.1333333333333333
+      ],
+      "alpha": 1,
+      "hex": "#041422"
+    },
+    "$description": "AI gradient color 1 background."
+  },
+  "styles/AI/gradient-2-6": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        0.1882352941176471,
+        0.2156862745098039
+      ],
+      "alpha": 1,
+      "hex": "#FF3037"
+    },
+    "$description": "AI gradient color 2 base."
+  },
+  "styles/AI/gradient-2-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.2588235294117647,
+        0.0470588235294118,
+        0.0549019607843137
+      ],
+      "alpha": 1,
+      "hex": "#420C0E"
+    },
+    "$description": "AI gradient color 2 soft."
+  },
+  "styles/AI/gradient-2-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1411764705882353,
+        0.0274509803921569,
+        0.0313725490196078
+      ],
+      "alpha": 1,
+      "hex": "#240708"
+    },
+    "$description": "AI gradient color 2 background."
+  },
+  "styles/AI/gradient-radial-6": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.6627450980392157,
+        0.3568627450980392,
+        0.9607843137254902
+      ],
+      "alpha": 1,
+      "hex": "#A95BF5"
+    },
+    "$description": "AI radial base."
+  },
+  "styles/AI/gradient-radial-2": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.1725490196078431,
+        0.0941176470588235,
+        0.2509803921568627
+      ],
+      "alpha": 1,
+      "hex": "#2C1840"
+    },
+    "$description": "AI radial soft."
+  },
+  "styles/AI/gradient-radial-1": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        0.0941176470588235,
+        0.0509803921568627,
+        0.1333333333333333
+      ],
+      "alpha": 1,
+      "hex": "#180D22"
+    },
+    "$description": "AI radial background."
+  }
+}

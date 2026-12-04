@@ -1,0 +1,100 @@
+const imgAppLogo = "https://www.figma.com/api/mcp/asset/d20e9e9e-5235-491c-8f8a-262fa7b191d1.png";
+const imgAppLogo1 = "https://www.figma.com/api/mcp/asset/79371360-52c4-4c4a-b5c9-c4db37522ffc.png";
+const imgAppLogo2 = "https://www.figma.com/api/mcp/asset/b3d8bc7f-f914-4711-94c3-9f094cbe55ff.png";
+const img2024AppLogoIconAnnray = "https://www.figma.com/api/mcp/asset/a70764ed-0372-4fe1-8d1e-ae8e2e5e9c58.png";
+const imgDividerInRow = "https://www.figma.com/api/mcp/asset/b9ca96af-c3e2-43fb-b1fd-ad5977a387fc.svg";
+
+export default function Frame2147224669() {
+  return (
+    <div className="content-stretch flex flex-col items-start px-[var(--spacing\/screen_margin,16px)] py-[var(--spacing\/list_item_padding,8px)] relative size-full" data-node-id="5497:134925">
+      <div className="bg-[var(--ui_advanced\/fill_list_item_card,white)] border-[0.6px] border-[var(--ui_basic\/line\/4,white)] border-solid content-stretch flex items-center justify-center relative rounded-[var(--r_l1,20px)] shrink-0 w-full" data-node-id="5570:155923" data-name="Component 70/管理">
+        <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="5570:155924">
+          <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px pl-[var(--spacing\/screen_margin,16px)] py-[var(--p_list_item_4,16px)] relative">
+            <div className="content-stretch flex flex-col gap-[2px] items-start pb-[var(--p_button_m2,12px)] relative shrink-0" data-node-id="5570:155925">
+              <div className="content-stretch flex gap-[4px] items-center justify-center relative shrink-0 w-full" data-node-id="5570:155926">
+                <p className="[word-break:break-word] font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] whitespace-nowrap" data-node-id="5570:155927">
+                  待更新
+                </p>
+                <div className="bg-[var(--functional\/red\/6,#f33)] content-stretch flex items-center justify-center max-h-[18px] max-w-[18px] min-h-[18px] min-w-[18px] overflow-clip px-[var(--p_list_item_1,4px)] relative rounded-[var(--r_full,999px)] shrink-0 size-[18px]" data-node-id="5570:155928" data-name="Badge">
+                  <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/d_din-exp,'D-DIN_Exp:DINExp-Bold')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--on_accent_default,white)] text-[length:var(--size\/subtitle\/12,12px)] text-center whitespace-nowrap" data-node-id="I5570:155928;736:80944">
+                    <p className="leading-[normal]">6</p>
+                  </div>
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] w-full" data-node-id="5570:155929">
+                <p className="leading-[normal]">2个应用</p>
+              </div>
+            </div>
+            <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="5570:155930">
+              <div className="col-1 ml-[25.6px] mt-[10.07px] relative rounded-[10px] row-1 size-[32px]" data-node-id="5570:155931" data-name="抖音 App Logo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[10px] size-full" src={imgAppLogo} />
+              </div>
+              <div className="col-1 ml-0 mt-0 relative rounded-[10px] row-1 size-[42px]" data-node-id="5570:155932" data-name="小红书 App Logo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[10px] size-full" src={imgAppLogo1} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="flex flex-row items-center self-stretch" data-node-id="5570:155933">
+          <div className="content-stretch flex h-full items-center py-[16px] relative shrink-0 w-0">
+            <div className="flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="5570:155934" style={{ containerType: "size" }}>
+              <div className="flex-none h-[100cqw] rotate-90 w-[100cqh]">
+                <div className="relative size-full" data-name="DividerInRow">
+                  <div className="absolute inset-[0_0_-0.8px_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgDividerInRow} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="5570:155935">
+          <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-between min-w-px pl-[var(--spacing\/screen_margin,16px)] py-[var(--p_list_item_4,16px)] relative">
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start pb-[var(--p_button_m2,12px)] relative shrink-0" data-node-id="5570:155936">
+              <p className="font-[family-name:var(--font\/hyqihei,'HYQiHei:80S')] font-[var(--weight\/bold,normal)] leading-[var(--lineheight\/22,22px)] relative shrink-0 text-[color:var(--ui_basic\/text\/1,rgba(0,0,0,0.9))] text-[length:var(--size\/title\/16,16px)] w-full" data-node-id="5570:155937">
+                下载管理
+              </p>
+              <div className="flex flex-col font-[family-name:var(--font\/hyqihei,'HYQiHei:70S')] font-[var(--weight\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--ui_basic\/text\/2,rgba(0,0,0,0.45))] text-[length:var(--size\/subtitle\/12,12px)] w-full" data-node-id="5570:155938">
+                <p className="leading-[normal]">2个任务</p>
+              </div>
+            </div>
+            <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="5570:155939">
+              <div className="border-[0.343px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid col-1 h-[32px] ml-[26px] mt-[10px] overflow-clip relative rounded-[16px] row-1 w-[var(--56,32px)]" data-node-id="5570:155940" data-name="Accessory/imageAppicon">
+                <div className="absolute inset-[-0.34px]" data-node-id="I5570:155940;227:23817" data-name="高德地图 App Logo">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAppLogo2} />
+                </div>
+              </div>
+              <div className="border-[0.504px] border-[var(--ui_basic\/line\/1,rgba(0,0,0,0.06))] border-solid col-1 h-[42px] ml-0 mt-0 overflow-clip relative rounded-[14px] row-1 w-[var(--50,42px)]" data-node-id="5570:155941" data-name="Accessory/imageAppicon">
+                <div className="absolute inset-[-0.5px]" data-node-id="I5570:155941;227:23811" data-name="西瓜视频 2024春节【图标 APP LOGO ICON】@ANNRAY!">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img2024AppLogoIconAnnray} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+====
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+====
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+====
+
+These styles are contained in the design: Title 1/bold: Font(family: "font/HYQiHei", style: weight/bold, size: size/Title/16, weight: 400, lineHeight: lineheight/22, letterSpacing: 0), SubTitle 2/medium: Font(family: "font/HYQiHei", style: weight/medium, size: size/SubTitle/12, weight: 600, lineHeight: 100, letterSpacing: 0).
+
+====
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

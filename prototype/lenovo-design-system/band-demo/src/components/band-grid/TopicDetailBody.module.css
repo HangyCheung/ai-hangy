@@ -1,0 +1,325 @@
+/* 专题详情正文：元素全集 7 类，具体卡片按 scheme 白名单取用，顺序由数据决定。
+   - topic-content-only（探索频道图文专题）：标题 / 文本 / 图片 / 单应用组 / 多应用组
+   - editor-single（小编推荐单个 · 单应用）：标题 / 文本 / 图片 / 单应用组 / 底部独立应用卡 / 滚动悬浮单应用卡
+   - editor-multi（小编推荐多应用）：标题 / 文本 / 图片 / 单应用组 / 多应用组
+   容器规则：
+   - 标题 / 文本 / 图片 / 底部独立应用卡：上下 p_list_item_2，左右 screen_margin
+   - 单应用组 / 多应用组：上下 p_list_item_1，左右 app_grid_padding
+   - 滚动悬浮单应用卡：四边 screen_margin
+   全部色值、字号、间距、圆角引用 token。 */
+.body {
+  --topic-screen-margin: var(--android-spacing-screen-margin-phone);
+  --topic-app-grid-padding: var(--android-spacing-app-grid-padding-phone);
+  --topic-list-item-padding: var(--android-spacing-list-item-padding-phone);
+
+  display: flex;
+  flex-direction: column;
+  /* 整个内容区上下 padding 取 responsive/list_item_padding（Phone 8 / Pad 16） */
+  padding-block: var(--topic-list-item-padding);
+  /* 展开层底色由 Shell 下发：普通全屏 #fff，Pad 横屏浮窗 ui_basic/bg/base-2 */
+  background: var(--topic-sheet-bg, var(--color-card-bg));
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-body);
+}
+
+/* 小编单应用：第一项是单应用组，内容区不再叠上下内距。 */
+.body[data-topic-scheme="editor-single"] {
+  padding-block: 0;
+}
+
+/* ─── 普通内容块：标题 / 文本 / 图片 / 底部应用卡 ─────────────────────── */
+.block {
+  padding: var(--android-p-list-item-2) var(--topic-screen-margin);
+}
+
+/* ─── 标题 · Title 3-bold ────────────────────────────────────────────── */
+.title {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-body);
+  font-size: var(--android-style-type-title3-bold-font-size);
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+  line-height: normal;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+
+/* ─── 文本 · Body 1-bold ───────────────────────────────────────────── */
+.text {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-body);
+  font-size: var(--android-style-type-body1-bold-font-size);
+  font-weight: var(--android-style-type-body1-bold-font-weight);
+  /* Body 1 的 lineSpacingMultiplier = 1.5 */
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  /* 中文长段落按字断行；keep-all 会只在标点处折行，形成参差的短行 */
+  word-break: normal;
+}
+
+/* ─── 图片 · 16:9，r_m3 ──────────────────────────────────────────────── */
+.imageFrame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-m3);
+  background: var(--color-ui-basic-fill-element-2);
+}
+
+.imageFrame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ─── 单应用组 / 多应用组容器 ────────────────────────────────────────── */
+.appGroupBlock {
+  padding:
+    var(--android-p-list-item-1)
+    var(--topic-app-grid-padding);
+}
+
+/* 多应用组的元素之间间距为 0，分隔线属于元素自身 */
+.multiAppBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ─── ListItemAppPage Element · 80dp ─────────────────────────────────── */
+.appItem {
+  /* ListItemAppPage Element：图标格 80dp（56 图标居中），行高 80dp */
+  --topic-app-icon-cell: var(--android-h-xl);
+
+  position: relative;
+  display: flex;
+  min-height: var(--android-h-xl);
+  align-items: center;
+  background: transparent;
+  color: var(--color-ui-basic-text-1);
+  transform-origin: 50% 50%;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.appItem[data-pressed] {
+  transform: scale(0.96);
+}
+
+.appDivider {
+  position: absolute;
+  right: var(--android-g-list-item-4);
+  bottom: 0;
+  left: var(--topic-app-icon-cell);
+  height: var(--android-stroke-width);
+  background: var(--color-ui-basic-line-1);
+  pointer-events: none;
+}
+
+.appIconCell {
+  display: grid;
+  width: var(--topic-app-icon-cell);
+  height: var(--android-h-xl);
+  flex: 0 0 var(--topic-app-icon-cell);
+  place-items: center;
+}
+
+.appIcon {
+  width: var(--android-size-56);
+  height: var(--android-size-56);
+  overflow: hidden;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-m3);
+  flex-shrink: 0;
+}
+
+.appIcon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.appCopy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  align-content: center;
+  gap: var(--android-g-list-item-1);
+  padding-right: var(--android-g-list-item-3);
+}
+
+.appTitle,
+.appDesc {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.appTitle {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-body);
+  font-size: var(--android-style-type-title1-bold-font-size);
+  font-weight: var(--android-style-type-title1-bold-font-weight);
+  line-height: var(--android-style-type-title1-bold-line-height);
+}
+
+.appDesc {
+  color: var(--color-ui-basic-text-2);
+  font-family: var(--font-body);
+  font-size: var(--android-size-subtitle-12);
+  font-weight: var(--android-style-type-subtitle2-regular-font-weight);
+  line-height: var(--android-size-subtitle-12);
+}
+
+/* Button · M / v02 默认：fill-element-2 底 + functional-green-6 字 */
+.appAction {
+  display: inline-flex;
+  min-width: var(--android-mw-button-m3);
+  height: var(--android-h-m2);
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--android-p-button-m1);
+  border: 0;
+  border-radius: var(--android-r-full);
+  background: var(--color-ui-basic-fill-element-2);
+  color: var(--color-functional-green-6);
+  font-family: var(--font-body);
+  font-size: var(--android-size-button-14);
+  font-weight: var(--android-style-type-button2-regular-font-weight);
+  line-height: normal;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.appItem > .appAction {
+  margin-right: var(--android-g-list-item-4);
+}
+
+.appAction:active {
+  background: var(--color-ui-basic-fill-element-3);
+}
+
+/* ─── 底部独立应用卡 · Figma 5133:235384 ─────────────────────────────── */
+.bottomAppAnchor {
+  /* 卡片本体由滚动容器渲染成覆盖层，正文里只保留 0 高度锚点 */
+  height: 0;
+  overflow: hidden;
+}
+
+.bottomAppCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--android-p-list-item-5);
+  padding: var(--android-size-20) 0;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-4);
+  border-radius: var(--android-r-l1);
+  background: var(--color-ui-basic-bg-base-2);
+}
+
+.bottomAppIcon {
+  width: var(--android-h-xl);
+  height: var(--android-h-xl);
+  overflow: hidden;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-l2);
+  flex-shrink: 0;
+}
+
+.bottomAppIcon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bottomAppInfo {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--android-g-list-item-1);
+  padding: 0 var(--android-g-list-item-5);
+  text-align: center;
+}
+
+.bottomAppTitle {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-body);
+  font-size: var(--android-size-title-18);
+  font-weight: var(--android-style-type-title2-bold-font-weight);
+  line-height: normal;
+}
+
+.bottomAppDesc {
+  color: var(--color-ui-basic-text-3);
+  font-family: var(--font-body);
+  font-size: var(--android-style-type-subtitle2-bold-font-size);
+  font-weight: var(--android-style-type-subtitle2-bold-font-weight);
+  line-height: normal;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+
+.bottomAppButton {
+  display: flex;
+  width: var(--android-mw-button-l);
+  height: var(--android-h-l1);
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--android-r-full);
+  background: var(--color-functional-green-6);
+  color: var(--color-on-accent-default);
+  font-family: var(--font-body);
+  font-size: var(--android-style-type-button3-bold-font-size);
+  font-weight: var(--android-style-type-button3-bold-font-weight);
+  line-height: var(--android-style-type-button3-bold-line-height);
+  cursor: pointer;
+}
+
+/* ─── 滚动悬浮单应用卡 · Figma 5133:235346 ───────────────────────────── */
+.floatingAppBlock {
+  padding: var(--topic-screen-margin);
+}
+
+.floatingAppCard {
+  height: var(--android-h-xl);
+  box-shadow: var(--effect-shadow-card);
+}
+
+.floatingAppSurface {
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--android-r-l1);
+  /* 滚动悬浮单应用卡：底色固定 bg/base/2。 */
+  background-color: var(--color-ui-basic-bg-base-2) !important;
+}
+
+.appItemFloating {
+  height: 100%;
+  min-height: 0;
+}
+
+.floatingAppCard .appDivider {
+  display: none;
+}
+
+.floatingAppCard .appAction {
+  background: var(--color-functional-green-6);
+  color: var(--color-on-accent-default);
+}
+
+/* ─── Pad 断点：screen_margin 30 / app_grid_padding 18 ───────────────── */
+@media (min-width: 721px) {
+  .body {
+    --topic-screen-margin: var(--android-spacing-screen-margin-pad);
+    --topic-app-grid-padding: var(--android-spacing-app-grid-padding-pad);
+    --topic-list-item-padding: var(--android-spacing-list-item-padding-pad);
+  }
+}

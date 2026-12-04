@@ -1,0 +1,159 @@
+{
+  "font_size": {
+    "list_secondary": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:929:131725",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:11c5bcefbacfbd0e52480fb77116ee4189bbf16b/-1:-1",
+          "targetVariableName": "size/SubTitle/12",
+          "targetVariableSetId": "VariableCollectionId:4d7a957990be35a67c39c174bd9e52e3151a7b9c/-1:-1",
+          "targetVariableSetName": "font"
+        }
+      }
+    },
+    "list_primary": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:929:131729",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:6d4be599ffc21ba0dba97164474392406213b2aa/-1:-1",
+          "targetVariableName": "size/Title/16",
+          "targetVariableSetId": "VariableCollectionId:4d7a957990be35a67c39c174bd9e52e3151a7b9c/-1:-1",
+          "targetVariableSetName": "font"
+        }
+      }
+    }
+  },
+  "height": {
+    "list_item": {
+      "$type": "number",
+      "$value": 26,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:929:131730",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:a0e85e9bdac0b403ea0c29c6a8da516121d15635/-1:-1",
+          "targetVariableName": "h_m1",
+          "targetVariableSetId": "VariableCollectionId:6518ae72972abc03f2d9786435f19e285a9c3b07/-1:-1",
+          "targetVariableSetName": "height-radius"
+        }
+      }
+    }
+  },
+  "spacing": {
+    "list_item_padding": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4183:149287",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:968af996372be69c05893105d278a9d703ef7355/-1:-1",
+          "targetVariableName": "p_list_item_2",
+          "targetVariableSetId": "VariableCollectionId:89f9f9a53e74d16e6b1aa77afa4d49b2502cc82f/-1:-1",
+          "targetVariableSetName": "spacing"
+        }
+      }
+    },
+    "app_item_padding": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:952:8027",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:968af996372be69c05893105d278a9d703ef7355/-1:-1",
+          "targetVariableName": "p_list_item_2",
+          "targetVariableSetId": "VariableCollectionId:89f9f9a53e74d16e6b1aa77afa4d49b2502cc82f/-1:-1",
+          "targetVariableSetName": "spacing"
+        }
+      }
+    },
+    "app_grid_padding": {
+      "$type": "number",
+      "$value": 4,
+      "$description": "3x3 应用集边缘间距",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1016:6300",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:894ff3643930b4de09f2d23cbe4a58e2a7f0d8e6/-1:-1",
+          "targetVariableName": "p_list_item_1",
+          "targetVariableSetId": "VariableCollectionId:89f9f9a53e74d16e6b1aa77afa4d49b2502cc82f/-1:-1",
+          "targetVariableSetName": "spacing"
+        }
+      }
+    },
+    "app_group_padding": {
+      "$type": "number",
+      "$value": 14,
+      "$description": "1x 多应用集边缘间距",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:929:131732",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:41044ff614830fd35af26a5a1b7415f99762b205/-1:-1",
+          "targetVariableName": "p_list_item_3",
+          "targetVariableSetId": "VariableCollectionId:89f9f9a53e74d16e6b1aa77afa4d49b2502cc82f/-1:-1",
+          "targetVariableSetName": "spacing"
+        }
+      }
+    },
+    "screen_margin": {
+      "$type": "number",
+      "$value": 16,
+      "$description": "屏幕边缘间距",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1014:236",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:59032b582795b21dffa880fd0b72c445df2399d5/-1:-1",
+          "targetVariableName": "p_list_item_4",
+          "targetVariableSetId": "VariableCollectionId:89f9f9a53e74d16e6b1aa77afa4d49b2502cc82f/-1:-1",
+          "targetVariableSetName": "spacing"
+        }
+      }
+    },
+    "list_item_gap": {
+      "$type": "number",
+      "$value": 8,
+      "$description": "组件之间间距",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:929:131740",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:065dafe01f89b61fca1aa18f98988be8c9590839/-1:-1",
+          "targetVariableName": "g_list_item_3",
+          "targetVariableSetId": "VariableCollectionId:89f9f9a53e74d16e6b1aa77afa4d49b2502cc82f/-1:-1",
+          "targetVariableSetName": "spacing"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "phone"
+  }
+}

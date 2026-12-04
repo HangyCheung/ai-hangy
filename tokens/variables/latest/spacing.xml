@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="p_button_m1">6dp</dimen>
+    <dimen name="p_button_m2">12dp</dimen>
+    <dimen name="p_button_l1">16dp</dimen>
+
+    <dimen name="g_list_item_1">4dp</dimen>
+    <dimen name="g_list_item_2">6dp</dimen>
+    <dimen name="g_list_item_3">8dp</dimen>
+    <dimen name="g_list_item_4">12dp</dimen>
+    <dimen name="g_list_item_5">16dp</dimen>
+
+    <dimen name="p_list_item_1">4dp</dimen>
+    <dimen name="p_list_item_2">8dp</dimen>
+    <dimen name="p_list_item_3">14dp</dimen>
+    <dimen name="p_list_item_4">16dp</dimen>
+    <dimen name="p_list_item_5">18dp</dimen>
+    <dimen name="p_list_item_6">30dp</dimen>
+</resources>

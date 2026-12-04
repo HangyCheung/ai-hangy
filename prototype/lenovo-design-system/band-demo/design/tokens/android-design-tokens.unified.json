@@ -1,0 +1,5750 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/v1/",
+  "$meta": {
+    "name": "android-component-design-tokens",
+    "title": "Android 组件库 · 合并 Design Tokens（中文路径）",
+    "version": "1.4.0",
+    "created": "2026-04-03T08:20:56.532Z",
+    "dimensions": {
+      "appearance": [
+        "亮",
+        "暗"
+      ],
+      "formFactor": [
+        "手机",
+        "平板"
+      ]
+    },
+    "sectionOrder": {
+      "基元": [
+        "颜色",
+        "属性",
+        "文字",
+        "按钮内容"
+      ],
+      "语义": [
+        "颜色",
+        "文字",
+        "间距",
+        "圆角",
+        "大小",
+        "按钮",
+        "卡片"
+      ]
+    },
+    "descriptionFormat": "顶层为「基元」「语义」。语义下按 颜色/文字/间距/… 分组；颜色为中文嵌套路径；modes 键为 亮|暗、手机|平板。",
+    "conventions": [
+      "基元：来自「基础数值」导出，单值 $value。",
+      "语义·颜色：来自亮/暗模式导出，modes.亮 / modes.暗 为解析后的色值。",
+      "语义·尺寸：来自 phone/pad 导出文件，modes.手机 / modes.平板。",
+      "$extensions.legacyPath 为 Figma 内原中文路径，便于对照。",
+      "Figma 导入请用 yarn tokens:figma 生成的 DTCG 文件，勿直接导入本 unified。"
+    ]
+  },
+  "基元": {
+    "颜色": {
+      "辅助色": {
+        "橙": {
+          "预约橙": {
+            "$type": "color",
+            "$value": "rgba(251, 148, 47, 0.10000000149011612)",
+            "$description": "基元 · 颜色 › 辅助色 › 橙 › 预约橙 · 色值 rgba(251, 148, 47, 0.10000000149011612) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19313",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/辅助色/橙/预约橙",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        },
+        "蓝": {
+          "游戏蓝": {
+            "$type": "color",
+            "$value": "rgba(32, 142, 244, 0.10000000149011612)",
+            "$description": "基元 · 颜色 › 辅助色 › 蓝 › 游戏蓝 · 色值 rgba(32, 142, 244, 0.10000000149011612) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19289",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/辅助色/蓝/游戏蓝",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "功能色": {
+        "暗蓝": {
+          "标签蓝": {
+            "$type": "color",
+            "$value": "rgba(47, 74, 153, 0.10000000149011612)",
+            "$description": "基元 · 颜色 › 功能色 › 暗蓝 › 标签蓝 · 色值 rgba(47, 74, 153, 0.10000000149011612) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19297",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/暗蓝/标签蓝",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "角标蓝 次": {
+            "$type": "color",
+            "$value": "#155DBE",
+            "$description": "基元 · 颜色 › 功能色 › 暗蓝 › 角标蓝 次 · 色值 #155DBE · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19280",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/暗蓝/角标蓝 次",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        },
+        "红": {
+          "标签红": {
+            "$type": "color",
+            "$value": "rgba(248, 104, 104, 0.10000000149011612)",
+            "$description": "基元 · 颜色 › 功能色 › 红 › 标签红 · 色值 rgba(248, 104, 104, 0.10000000149011612) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19305",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/红/标签红",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        },
+        "金": {
+          "标签金": {
+            "$type": "color",
+            "$value": "rgba(198, 180, 119, 0.10000000149011612)",
+            "$description": "基元 · 颜色 › 功能色 › 金 › 标签金 · 色值 rgba(198, 180, 119, 0.10000000149011612) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19357",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/金/标签金",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "会员金": {
+            "$type": "color",
+            "$value": "#AF701F",
+            "$description": "基元 · 颜色 › 功能色 › 金 › 会员金 · 色值 #AF701F · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19279",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/金/会员金",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        },
+        "紫": {
+          "角标紫 次": {
+            "$type": "color",
+            "$value": "#5738B2",
+            "$description": "基元 · 颜色 › 功能色 › 紫 › 角标紫 次 · 色值 #5738B2 · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19277",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/紫/角标紫 次",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "角标紫 主": {
+            "$type": "color",
+            "$value": "#A588FB",
+            "$description": "基元 · 颜色 › 功能色 › 紫 › 角标紫 主 · 色值 #A588FB · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19278",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/功能色/紫/角标紫 主",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "品牌色": {
+        "绿": {
+          "$type": "color",
+          "$value": "rgba(0, 188, 83, 0.10000000149011612)",
+          "$description": "基元 · 颜色 › 品牌色 › 绿 · 色值 rgba(0, 188, 83, 0.10000000149011612) · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:577:19253",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/品牌色/绿",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "绿 深": {
+          "$type": "color",
+          "$value": "#038338",
+          "$description": "基元 · 颜色 › 品牌色 › 绿 深 · 色值 #038338 · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:577:19249",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/品牌色/绿 深",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "绿 新": {
+          "$type": "color",
+          "$value": "#19CB81",
+          "$description": "基元 · 颜色 › 品牌色 › 绿 新 · 色值 #19CB81 · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1262:22271",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/品牌色/绿 新",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        }
+      },
+      "中性色": {
+        "暗模式": {
+          "1级": {
+            "$type": "color",
+            "$value": "#E0E0F0",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 1级 · 色值 #E0E0F0 · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19271",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/1级",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "2级": {
+            "$type": "color",
+            "$value": "rgba(224, 224, 240, 0.6000000238418579)",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 2级 · 色值 rgba(224, 224, 240, 0.6000000238418579) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19272",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/2级",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "3级": {
+            "$type": "color",
+            "$value": "rgba(224, 224, 240, 0.30000001192092896)",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 3级 · 色值 rgba(224, 224, 240, 0.30000001192092896) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19276",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/3级",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "背景": {
+            "$type": "color",
+            "$value": "#0E111F",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 背景 · 色值 #0E111F · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19267",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/背景",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "次卡": {
+            "$type": "color",
+            "$value": "rgba(45, 48, 62, 0.7400000095367432)",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 次卡 · 色值 rgba(45, 48, 62, 0.7400000095367432) · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19270",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/次卡",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "弹窗": {
+            "$type": "color",
+            "$value": "#222433",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 弹窗 · 色值 #222433 · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:605:20478",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/弹窗",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          },
+          "主卡": {
+            "$type": "color",
+            "$value": "#2D303E",
+            "$description": "基元 · 颜色 › 中性色 › 暗模式 › 主卡 · 色值 #2D303E · 隐藏发布 · 仅供别名引用",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:577:19269",
+                "hiddenFromPublishing": true
+              },
+              "legacyPath": "颜色/中性色/暗模式/主卡",
+              "exportSource": {
+                "foundation": "基础数值.tokens.json"
+              }
+            }
+          }
+        },
+        "白": {
+          "$type": "color",
+          "$value": "rgba(255, 255, 255, 0.05000000074505806)",
+          "$description": "基元 · 颜色 › 中性色 › 白 · 色值 rgba(255, 255, 255, 0.05000000074505806) · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:577:19266",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/白",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "背景": {
+          "$type": "color",
+          "$value": "#F5F7FB",
+          "$description": "基元 · 颜色 › 中性色 › 背景 · 色值 #F5F7FB · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1440:20008",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/背景",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "黑": {
+          "$type": "color",
+          "$value": "rgba(0, 0, 0, 0.05000000074505806)",
+          "$description": "基元 · 颜色 › 中性色 › 黑 · 色值 rgba(0, 0, 0, 0.05000000074505806) · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:577:19258",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/黑",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "灰": {
+          "$type": "color",
+          "$value": "#666666",
+          "$description": "基元 · 颜色 › 中性色 › 灰 · 色值 #666666 · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:577:19256",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/灰",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "灰蓝": {
+          "$type": "color",
+          "$value": "rgba(137, 146, 155, 0.6000000238418579)",
+          "$description": "基元 · 颜色 › 中性色 › 灰蓝 · 色值 rgba(137, 146, 155, 0.6000000238418579) · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1121:40929",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/灰蓝",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "浅灰": {
+          "$type": "color",
+          "$value": "#B2B2B2",
+          "$description": "基元 · 颜色 › 中性色 › 浅灰 · 色值 #B2B2B2 · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1780:23723",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/浅灰",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "弱灰": {
+          "$type": "color",
+          "$value": "#D9D9D9",
+          "$description": "基元 · 颜色 › 中性色 › 弱灰 · 色值 #D9D9D9 · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1500:8077",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/弱灰",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        },
+        "中灰": {
+          "$type": "color",
+          "$value": "#999999",
+          "$description": "基元 · 颜色 › 中性色 › 中灰 · 色值 #999999 · 隐藏发布 · 仅供别名引用",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:577:19257",
+              "hiddenFromPublishing": true
+            },
+            "legacyPath": "颜色/中性色/中灰",
+            "exportSource": {
+              "foundation": "基础数值.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "属性": {
+      "2": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "基元 · 属性 › 2 · 数值 2 · 圆角刻度 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:599:15817",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/2",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "4": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "基元 · 属性 › 4 · 数值 4 · 圆角刻度 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20561",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/4",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "6": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "基元 · 属性 › 6 · 数值 6 · 圆角刻度 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20557",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/6",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "8": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "基元 · 属性 › 8 · 数值 8 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20446",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/8",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "9": {
+        "$type": "number",
+        "$value": 9,
+        "$description": "基元 · 属性 › 9 · 数值 9 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19721",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/9",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "10": {
+        "$type": "number",
+        "$value": 10,
+        "$description": "基元 · 属性 › 10 · 数值 10 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20508",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/10",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "11": {
+        "$type": "number",
+        "$value": 11,
+        "$description": "基元 · 属性 › 11 · 数值 11 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19718",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/11",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "12": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "基元 · 属性 › 12 · 数值 12 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19715",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/12",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "14": {
+        "$type": "number",
+        "$value": 14,
+        "$description": "基元 · 属性 › 14 · 数值 14 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19712",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/14",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "16": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "基元 · 属性 › 16 · 数值 16 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19709",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/16",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "18": {
+        "$type": "number",
+        "$value": 18,
+        "$description": "基元 · 属性 › 18 · 数值 18 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19705",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/18",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "20": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "基元 · 属性 › 20 · 数值 20 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20504",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/20",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "24": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "基元 · 属性 › 24 · 数值 24 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20498",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/24",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "26": {
+        "$type": "number",
+        "$value": 26,
+        "$description": "基元 · 属性 › 26 · 数值 26 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:798:1983",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/26",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "28": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "基元 · 属性 › 28 · 数值 28 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:1129:15941",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/28",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "30": {
+        "$type": "number",
+        "$value": 30,
+        "$description": "基元 · 属性 › 30 · 数值 30 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19703",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/30",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "32": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "基元 · 属性 › 32 · 数值 32 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20601",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/32",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "36": {
+        "$type": "number",
+        "$value": 36,
+        "$description": "基元 · 属性 › 36 · 数值 36 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:599:15821",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/36",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "40": {
+        "$type": "number",
+        "$value": 40,
+        "$description": "基元 · 属性 › 40 · 数值 40 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20767",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/40",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "42": {
+        "$type": "number",
+        "$value": 42,
+        "$description": "基元 · 属性 › 42 · 数值 42 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:1129:15945",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/42",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "44": {
+        "$type": "number",
+        "$value": 44,
+        "$description": "基元 · 属性 › 44 · 数值 44 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:798:1979",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/44",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "48": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "基元 · 属性 › 48 · 数值 48 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20591",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/48",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "50": {
+        "$type": "number",
+        "$value": 50,
+        "$description": "基元 · 属性 › 50 · 数值 50 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:592:18938",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/50",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "54": {
+        "$type": "number",
+        "$value": 54,
+        "$description": "基元 · 属性 › 54 · 数值 54 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20587",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/54",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "60": {
+        "$type": "number",
+        "$value": 60,
+        "$description": "基元 · 属性 › 60 · 数值 60 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20578",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/60",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "68": {
+        "$type": "number",
+        "$value": 68,
+        "$description": "基元 · 属性 › 68 · 数值 68 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:1129:15949",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/68",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "70": {
+        "$type": "number",
+        "$value": 70,
+        "$description": "基元 · 属性 › 70 · 数值 70 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20583",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/70",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "72": {
+        "$type": "number",
+        "$value": 72,
+        "$description": "基元 · 属性 › 72 · 数值 72 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20596",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/72",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "80": {
+        "$type": "number",
+        "$value": 80,
+        "$description": "基元 · 属性 › 80 · 数值 80 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20582",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/80",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "90": {
+        "$type": "number",
+        "$value": 90,
+        "$description": "基元 · 属性 › 90 · 数值 90 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20600",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/90",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "100": {
+        "$type": "number",
+        "$value": 100,
+        "$description": "基元 · 属性 › 100 · 数值 100 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20562",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/100",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "328": {
+        "$type": "number",
+        "$value": 328,
+        "$description": "基元 · 属性 › 328 · 数值 328 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:36938",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/328",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "360": {
+        "$type": "number",
+        "$value": 360,
+        "$description": "基元 · 属性 › 360 · 数值 360 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:35763",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/360",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "740": {
+        "$type": "number",
+        "$value": 740,
+        "$description": "基元 · 属性 › 740 · 数值 740 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:36935",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/740",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "780": {
+        "$type": "number",
+        "$value": 780,
+        "$description": "基元 · 属性 › 780 · 数值 780 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:36171",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/780",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "800": {
+        "$type": "number",
+        "$value": 800,
+        "$description": "基元 · 属性 › 800 · 数值 800 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:35769",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/800",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "1280": {
+        "$type": "number",
+        "$value": 1280,
+        "$description": "基元 · 属性 › 1280 · 数值 1280 · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:35766",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "属性/1280",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      }
+    },
+    "文字": {
+      "55s": {
+        "$type": "string",
+        "$value": "55s",
+        "$description": "基元 · 文字 › 55s · 55s · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:588:19819",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "文字/55s",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "70s": {
+        "$type": "string",
+        "$value": "70s",
+        "$description": "基元 · 文字 › 70s · 70s · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:588:19815",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "文字/70s",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "D-DIN": {
+        "$type": "string",
+        "$value": "D-DIN",
+        "$description": "基元 · 文字 › D-DIN · D-DIN · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19700",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "文字/D-DIN",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      },
+      "HYQ": {
+        "$type": "string",
+        "$value": "HYQiHei",
+        "$description": "基元 · 文字 › HYQ · HYQiHei · 隐藏发布 · 仅供别名引用",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:19699",
+            "hiddenFromPublishing": true
+          },
+          "legacyPath": "文字/HYQ",
+          "exportSource": {
+            "foundation": "基础数值.tokens.json"
+          }
+        }
+      }
+    },
+    "按钮内容": {
+      "$type": "string",
+      "$value": "String value",
+      "$description": "基元 · 按钮内容 · String value · 仅供别名引用",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1784:26114",
+          "scopes": [
+            "ALL_SCOPES"
+          ]
+        },
+        "legacyPath": "按钮内容",
+        "exportSource": {
+          "foundation": "基础数值.tokens.json"
+        }
+      }
+    }
+  },
+  "语义": {
+    "颜色": {
+      "按钮": {
+        "常规": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 188, 83, 0.10000000149011612)",
+            "暗": "rgba(0, 188, 83, 0.10000000149011612)"
+          },
+          "$description": "语义色 · 按钮 › 常规 · 亮 rgba(0, 188, 83, 0.10000000149011612) / 暗 rgba(0, 188, 83, 0.10000000149011612) · 链至 颜色/品牌色/绿 10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:56:9231",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/常规",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "更多": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(255, 255, 255, 0.4000000059604645)",
+            "暗": "rgba(255, 255, 255, 0.4000000059604645)"
+          },
+          "$description": "语义色 · 按钮 › 更多 · 亮 rgba(255, 255, 255, 0.4000000059604645) / 暗 rgba(255, 255, 255, 0.4000000059604645) · 链至 颜色/中性色/白 40",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1066:19960",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/更多",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "禁用": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "#2D303E"
+          },
+          "$description": "语义色 · 按钮 › 禁用 · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 #2D303E · 链至 颜色/中性色/黑 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1509:10098",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/禁用",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "默认": {
+          "$type": "color",
+          "modes": {
+            "亮": "#00BC53",
+            "暗": "#00BC53"
+          },
+          "$description": "语义色 · 按钮 › 默认 · 亮 #00BC53 / 暗 #00BC53 · 链至 颜色/品牌色/绿",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:560:31880",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/默认",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "下载中": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 188, 83, 0.699999988079071)",
+            "暗": "rgba(0, 188, 83, 0.699999988079071)"
+          },
+          "$description": "语义色 · 按钮 › 下载中 · 亮 rgba(0, 188, 83, 0.699999988079071) / 暗 rgba(0, 188, 83, 0.699999988079071) · 链至 颜色/品牌色/绿 70",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:74:8845",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/下载中",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "小游戏": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(32, 142, 244, 0.20000000298023224)",
+            "暗": "rgba(32, 142, 244, 0.20000000298023224)"
+          },
+          "$description": "语义色 · 按钮 › 小游戏 · 亮 rgba(32, 142, 244, 0.20000000298023224) / 暗 rgba(32, 142, 244, 0.20000000298023224) · 链至 颜色/辅助色/蓝/游戏蓝 20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:56:9232",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/小游戏",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "预约": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(251, 148, 47, 0.20000000298023224)",
+            "暗": "rgba(251, 148, 47, 0.20000000298023224)"
+          },
+          "$description": "语义色 · 按钮 › 预约 · 亮 rgba(251, 148, 47, 0.20000000298023224) / 暗 rgba(251, 148, 47, 0.20000000298023224) · 链至 颜色/辅助色/橙/预约橙 20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:56:9233",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/预约",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "Tap": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "#2D303E"
+          },
+          "$description": "语义色 · 按钮 › Tap · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 #2D303E · 链至 颜色/中性色/黑 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:560:31876",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/按钮/Tap",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "背景": {
+        "背景": {
+          "$type": "color",
+          "modes": {
+            "亮": "#FFFFFF",
+            "暗": "#0E111F"
+          },
+          "$description": "语义色 · 背景 › 背景 · 亮 #FFFFFF / 暗 #0E111F · 链至 颜色/中性色/白",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:3:846",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/背景/背景",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "背景透明0": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(255, 255, 255, 0)",
+            "暗": "rgba(14, 17, 31, 0)"
+          },
+          "$description": "语义色 · 背景 › 背景透明0 · 亮 rgba(255, 255, 255, 0) / 暗 rgba(14, 17, 31, 0)",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1784:26075",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/背景/背景透明0",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "新手引导背景 0": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(245, 247, 251, 0)",
+            "暗": "rgba(14, 17, 31, 0)"
+          },
+          "$description": "语义色 · 背景 › 新手引导背景 0 · 亮 rgba(245, 247, 251, 0) / 暗 rgba(14, 17, 31, 0)",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1440:20774",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/背景/新手引导背景 0",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "新手引导背景 100": {
+          "$type": "color",
+          "modes": {
+            "亮": "#F5F7FB",
+            "暗": "#0E111F"
+          },
+          "$description": "语义色 · 背景 › 新手引导背景 100 · 亮 #F5F7FB / 暗 #0E111F · 链至 颜色/中性色/背景",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1440:20004",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/背景/新手引导背景 100",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "标签": {
+        "备案填充描边": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "rgba(0, 0, 0, 0.05000000074505806)"
+          },
+          "$description": "语义色 · 标签 › 备案填充描边 · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 rgba(0, 0, 0, 0.05000000074505806) · 链至 颜色/中性色/黑 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19426",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/备案填充描边",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "备案文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "#191919",
+            "暗": "{颜色.文字icon.异色.1级}"
+          },
+          "$description": "语义色 · 标签 › 备案文本 · 亮 #191919 / 暗 {颜色.文字icon.异色.1级} · 链至 颜色/中性色/黑",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19427",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/备案文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "风险描边": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(248, 104, 104, 0.10000000149011612)",
+            "暗": "rgba(248, 104, 104, 0.10000000149011612)"
+          },
+          "$description": "语义色 · 标签 › 风险描边 · 亮 rgba(248, 104, 104, 0.10000000149011612) / 暗 rgba(248, 104, 104, 0.10000000149011612) · 链至 颜色/功能色/红/标签红 10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19404",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/风险描边",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "风险填充": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(248, 104, 104, 0.20000000298023224)",
+            "暗": "rgba(248, 104, 104, 0.20000000298023224)"
+          },
+          "$description": "语义色 · 标签 › 风险填充 · 亮 rgba(248, 104, 104, 0.20000000298023224) / 暗 rgba(248, 104, 104, 0.20000000298023224) · 链至 颜色/功能色/红/标签红 20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19401",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/风险填充",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "风险文字": {
+          "$type": "color",
+          "modes": {
+            "亮": "#F86868",
+            "暗": "#F86868"
+          },
+          "$description": "语义色 · 标签 › 风险文字 · 亮 #F86868 / 暗 #F86868 · 链至 颜色/功能色/红/标签红",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:572:22789",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/风险文字",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "金标描边": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(198, 180, 119, 0.10000000149011612)",
+            "暗": "rgba(198, 180, 119, 0.10000000149011612)"
+          },
+          "$description": "语义色 · 标签 › 金标描边 · 亮 rgba(198, 180, 119, 0.10000000149011612) / 暗 rgba(198, 180, 119, 0.10000000149011612) · 链至 颜色/功能色/金/标签金 10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19390",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/金标描边",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "金标填充": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(198, 180, 119, 0.20000000298023224)",
+            "暗": "rgba(198, 180, 119, 0.20000000298023224)"
+          },
+          "$description": "语义色 · 标签 › 金标填充 · 亮 rgba(198, 180, 119, 0.20000000298023224) / 暗 rgba(198, 180, 119, 0.20000000298023224) · 链至 颜色/功能色/金/标签金 20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19387",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/金标填充",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "金标文字": {
+          "$type": "color",
+          "modes": {
+            "亮": "#C6B477",
+            "暗": "#C6B477"
+          },
+          "$description": "语义色 · 标签 › 金标文字 · 亮 #C6B477 / 暗 #C6B477 · 链至 颜色/功能色/金/标签金",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18288",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/金标文字",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "签名描边": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(47, 74, 153, 0.10000000149011612)",
+            "暗": "rgba(47, 74, 153, 0.10000000149011612)"
+          },
+          "$description": "语义色 · 标签 › 签名描边 · 亮 rgba(47, 74, 153, 0.10000000149011612) / 暗 rgba(47, 74, 153, 0.10000000149011612) · 链至 颜色/功能色/暗蓝/标签蓝 10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19397",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/签名描边",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "签名填充": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(47, 74, 153, 0.20000000298023224)",
+            "暗": "rgba(47, 74, 153, 0.20000000298023224)"
+          },
+          "$description": "语义色 · 标签 › 签名填充 · 亮 rgba(47, 74, 153, 0.20000000298023224) / 暗 rgba(47, 74, 153, 0.20000000298023224) · 链至 颜色/功能色/暗蓝/标签蓝 20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19394",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/签名填充",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "签名文字": {
+          "$type": "color",
+          "modes": {
+            "亮": "#2F4A99",
+            "暗": "#2F4A99"
+          },
+          "$description": "语义色 · 标签 › 签名文字 · 亮 #2F4A99 / 暗 #2F4A99 · 链至 颜色/功能色/暗蓝/标签蓝",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:572:22786",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/签名文字",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "审核大牌应用": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(224, 224, 240, 0.6000000238418579)",
+            "暗": "rgba(224, 224, 240, 0.6000000238418579)"
+          },
+          "$description": "语义色 · 标签 › 审核大牌应用 · 亮 rgba(224, 224, 240, 0.6000000238418579) / 暗 rgba(224, 224, 240, 0.6000000238418579) · 链至 颜色/中性色/暗模式/2级 60",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:572:22788",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/审核大牌应用",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "审核描边": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 188, 83, 0.10000000149011612)",
+            "暗": "rgba(0, 188, 83, 0.10000000149011612)"
+          },
+          "$description": "语义色 · 标签 › 审核描边 · 亮 rgba(0, 188, 83, 0.10000000149011612) / 暗 rgba(0, 188, 83, 0.10000000149011612) · 链至 颜色/品牌色/绿 10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19411",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/审核描边",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "审核填充": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 188, 83, 0.20000000298023224)",
+            "暗": "rgba(0, 188, 83, 0.20000000298023224)"
+          },
+          "$description": "语义色 · 标签 › 审核填充 · 亮 rgba(0, 188, 83, 0.20000000298023224) / 暗 rgba(0, 188, 83, 0.20000000298023224) · 链至 颜色/品牌色/绿 20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:578:19408",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/审核填充",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "审核文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "{颜色.文字icon.同色.常规}",
+            "暗": "{颜色.文字icon.同色.常规}"
+          },
+          "$description": "语义色 · 标签 › 审核文本 · 亮 {颜色.文字icon.同色.常规} / 暗 {颜色.文字icon.同色.常规}",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:572:22787",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/标签/审核文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "角标": {
+        "礼包 次": {
+          "$type": "color",
+          "modes": {
+            "亮": "#5738B2",
+            "暗": "#5738B2"
+          },
+          "$description": "语义色 · 角标 › 礼包 次 · 亮 #5738B2 / 暗 #5738B2 · 链至 颜色/功能色/紫/角标紫 次",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18276",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/角标/礼包 次",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "礼包 主": {
+          "$type": "color",
+          "modes": {
+            "亮": "#A588FB",
+            "暗": "#A588FB"
+          },
+          "$description": "语义色 · 角标 › 礼包 主 · 亮 #A588FB / 暗 #A588FB · 链至 颜色/功能色/紫/角标紫 主",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18272",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/角标/礼包 主",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "首发 次": {
+          "$type": "color",
+          "modes": {
+            "亮": "#155DBE",
+            "暗": "#155DBE"
+          },
+          "$description": "语义色 · 角标 › 首发 次 · 亮 #155DBE / 暗 #155DBE · 链至 颜色/功能色/暗蓝/角标蓝 次",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18278",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/角标/首发 次",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "首发 主": {
+          "$type": "color",
+          "modes": {
+            "亮": "#208EF4",
+            "暗": "#208EF4"
+          },
+          "$description": "语义色 · 角标 › 首发 主 · 亮 #208EF4 / 暗 #208EF4 · 链至 颜色/辅助色/蓝/游戏蓝",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18277",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/角标/首发 主",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "卡片": {
+        "搜索框": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "rgba(255, 255, 255, 0.10000000149011612)"
+          },
+          "$description": "语义色 · 卡片 › 搜索框 · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 rgba(255, 255, 255, 0.10000000149011612) · 链至 颜色/中性色/黑 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:76:12004",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/卡片/搜索框",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "应用卡": {
+          "$type": "color",
+          "modes": {
+            "亮": "#FFFFFF",
+            "暗": "#222433"
+          },
+          "$description": "语义色 · 卡片 › 应用卡 · 亮 #FFFFFF / 暗 #222433 · 链至 颜色/中性色/白",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:572:19779",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/卡片/应用卡",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "应用卡渐变80": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(255, 255, 255, 0.800000011920929)",
+            "暗": "rgba(34, 36, 51, 0.800000011920929)"
+          },
+          "$description": "语义色 · 卡片 › 应用卡渐变80 · 亮 rgba(255, 255, 255, 0.800000011920929) / 暗 rgba(34, 36, 51, 0.800000011920929)",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:622:15505",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/卡片/应用卡渐变80",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "描边": {
+        "白50": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(255, 255, 255, 0.5)",
+            "暗": "rgba(255, 255, 255, 0.5)"
+          },
+          "$description": "语义色 · 描边 › 白50 · 亮 rgba(255, 255, 255, 0.5) / 暗 rgba(255, 255, 255, 0.5) · 链至 颜色/中性色/白 50",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18363",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/描边/白50",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "卡片": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "rgba(255, 255, 255, 0)"
+          },
+          "$description": "语义色 · 描边 › 卡片 · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 rgba(255, 255, 255, 0) · 链至 颜色/中性色/黑 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:622:14977",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/描边/卡片",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "外边框": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "rgba(255, 255, 255, 0.05000000074505806)"
+          },
+          "$description": "语义色 · 描边 › 外边框 · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 rgba(255, 255, 255, 0.05000000074505806) · 链至 颜色/中性色/黑 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:73:9011",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/描边/外边框",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "icon白5": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(255, 255, 255, 0.05000000074505806)",
+            "暗": "rgba(255, 255, 255, 0.05000000074505806)"
+          },
+          "$description": "语义色 · 描边 › icon白5 · 亮 rgba(255, 255, 255, 0.05000000074505806) / 暗 rgba(255, 255, 255, 0.05000000074505806) · 链至 颜色/中性色/白 5",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1066:19964",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/描边/icon白5",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "文字icon": {
+        "同色": {
+          "白": {
+            "$type": "color",
+            "modes": {
+              "亮": "#FFFFFF",
+              "暗": "#FFFFFF"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 白 · 亮 #FFFFFF / 暗 #FFFFFF · 链至 颜色/中性色/白",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:572:18501",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/白",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "白 50": {
+            "$type": "color",
+            "modes": {
+              "亮": "rgba(255, 255, 255, 0.5)",
+              "暗": "rgba(255, 255, 255, 0.5)"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 白 50 · 亮 rgba(255, 255, 255, 0.5) / 暗 rgba(255, 255, 255, 0.5) · 链至 颜色/中性色/白 50",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:572:19545",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/白 50",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "白 80": {
+            "$type": "color",
+            "modes": {
+              "亮": "rgba(255, 255, 255, 0.800000011920929)",
+              "暗": "rgba(255, 255, 255, 0.800000011920929)"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 白 80 · 亮 rgba(255, 255, 255, 0.800000011920929) / 暗 rgba(255, 255, 255, 0.800000011920929) · 链至 颜色/中性色/白 80",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:603:14452",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/白 80",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "常规": {
+            "$type": "color",
+            "modes": {
+              "亮": "#00BC53",
+              "暗": "#00BC53"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 常规 · 亮 #00BC53 / 暗 #00BC53 · 链至 颜色/品牌色/绿",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:56:9225",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/常规",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "底部导航": {
+            "$type": "color",
+            "modes": {
+              "亮": "#19CB81",
+              "暗": "#19CB81"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 底部导航 · 亮 #19CB81 / 暗 #19CB81 · 链至 颜色/品牌色/绿 新",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1262:22275",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/底部导航",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "更新": {
+            "$type": "color",
+            "modes": {
+              "亮": "#F86868",
+              "暗": "#F86868"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 更新 · 亮 #F86868 / 暗 #F86868 · 链至 颜色/功能色/红/标签红",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:433:15839",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/更新",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "黑": {
+            "$type": "color",
+            "modes": {
+              "亮": "#191919",
+              "暗": "#191919"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 黑 · 亮 #191919 / 暗 #191919 · 链至 颜色/中性色/黑",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:578:19437",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/黑",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "黑 40": {
+            "$type": "color",
+            "modes": {
+              "亮": "rgba(0, 0, 0, 0.699999988079071)",
+              "暗": "rgba(0, 0, 0, 0.699999988079071)"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 黑 40 · 亮 rgba(0, 0, 0, 0.699999988079071) / 暗 rgba(0, 0, 0, 0.699999988079071) · 链至 颜色/中性色/黑 70",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:572:19549",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/黑 40",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "灰": {
+            "$type": "color",
+            "modes": {
+              "亮": "#999999",
+              "暗": "#999999"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 灰 · 亮 #999999 / 暗 #999999 · 链至 颜色/中性色/中灰",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:605:16504",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/灰",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "灰蓝": {
+            "$type": "color",
+            "modes": {
+              "亮": "#89929B",
+              "暗": "#89929B"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 灰蓝 · 亮 #89929B / 暗 #89929B · 链至 颜色/中性色/灰蓝",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1121:40937",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/灰蓝",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "灰蓝 60": {
+            "$type": "color",
+            "modes": {
+              "亮": "rgba(137, 146, 155, 0.6000000238418579)",
+              "暗": "rgba(137, 146, 155, 0.6000000238418579)"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 灰蓝 60 · 亮 rgba(137, 146, 155, 0.6000000238418579) / 暗 rgba(137, 146, 155, 0.6000000238418579) · 链至 颜色/中性色/灰蓝 60",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1121:40941",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/灰蓝 60",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "会员金": {
+            "$type": "color",
+            "modes": {
+              "亮": "#AF701F",
+              "暗": "#AF701F"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 会员金 · 亮 #AF701F / 暗 #AF701F · 链至 颜色/功能色/金/会员金",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:572:20132",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/会员金",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "小游戏": {
+            "$type": "color",
+            "modes": {
+              "亮": "#208EF4",
+              "暗": "#208EF4"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 小游戏 · 亮 #208EF4 / 暗 #208EF4 · 链至 颜色/辅助色/蓝/游戏蓝",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:56:9226",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/小游戏",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "预约": {
+            "$type": "color",
+            "modes": {
+              "亮": "#FB942F",
+              "暗": "#FB942F"
+            },
+            "$description": "语义色 · 文字icon › 同色 › 预约 · 亮 #FB942F / 暗 #FB942F · 链至 颜色/辅助色/橙/预约橙",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:56:9227",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/同色/预约",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          }
+        },
+        "异色": {
+          "1级": {
+            "$type": "color",
+            "modes": {
+              "亮": "#191919",
+              "暗": "#E0E0F0"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 1级 · 亮 #191919 / 暗 #E0E0F0 · 链至 颜色/中性色/黑",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:56:9217",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/1级",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "2级": {
+            "$type": "color",
+            "modes": {
+              "亮": "#666666",
+              "暗": "rgba(224, 224, 240, 0.6000000238418579)"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 2级 · 亮 #666666 / 暗 rgba(224, 224, 240, 0.6000000238418579) · 链至 颜色/中性色/灰",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:56:9219",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/2级",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "3级": {
+            "$type": "color",
+            "modes": {
+              "亮": "#999999",
+              "暗": "rgba(224, 224, 240, 0.30000001192092896)"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 3级 · 亮 #999999 / 暗 rgba(224, 224, 240, 0.30000001192092896) · 链至 颜色/中性色/中灰",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:56:9220",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/3级",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "4级": {
+            "$type": "color",
+            "modes": {
+              "亮": "#B2B2B2",
+              "暗": "rgba(224, 224, 240, 0.30000001192092896)"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 4级 · 亮 #B2B2B2 / 暗 rgba(224, 224, 240, 0.30000001192092896) · 链至 颜色/中性色/浅灰",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1780:23727",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/4级",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "反色白": {
+            "$type": "color",
+            "modes": {
+              "亮": "#FFFFFF",
+              "暗": "#0E111F"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 反色白 · 亮 #FFFFFF / 暗 #0E111F · 链至 颜色/中性色/白",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:560:31875",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/反色白",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "反色黑1": {
+            "$type": "color",
+            "modes": {
+              "亮": "#191919",
+              "暗": "#FFFFFF"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 反色黑1 · 亮 #191919 / 暗 #FFFFFF · 链至 颜色/中性色/黑",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1440:20790",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/反色黑1",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "禁用": {
+            "$type": "color",
+            "modes": {
+              "亮": "#D9D9D9",
+              "暗": "rgba(224, 224, 240, 0.30000001192092896)"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 禁用 · 亮 #D9D9D9 / 暗 rgba(224, 224, 240, 0.30000001192092896) · 链至 颜色/中性色/弱灰",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1440:20794",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/禁用",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          },
+          "下载中文字": {
+            "$type": "color",
+            "modes": {
+              "亮": "#038338",
+              "暗": "#FFFFFF"
+            },
+            "$description": "语义色 · 文字icon › 异色 › 下载中文字 · 亮 #038338 / 暗 #FFFFFF · 链至 颜色/品牌色/绿 深",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:560:31874",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "颜色/文字icon/异色/下载中文字",
+              "exportSource": {
+                "light": "亮模式.tokens.json",
+                "dark": "暗模式.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "遮罩": {
+        "遮罩 30": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.30000001192092896)",
+            "暗": "rgba(0, 0, 0, 0.30000001192092896)"
+          },
+          "$description": "语义色 · 遮罩 › 遮罩 30 · 亮 rgba(0, 0, 0, 0.30000001192092896) / 暗 rgba(0, 0, 0, 0.30000001192092896) · 链至 颜色/中性色/黑 30",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1066:19951",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/遮罩/遮罩 30",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "遮罩 70": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.699999988079071)",
+            "暗": "rgba(0, 0, 0, 0.699999988079071)"
+          },
+          "$description": "语义色 · 遮罩 › 遮罩 70 · 亮 rgba(0, 0, 0, 0.699999988079071) / 暗 rgba(0, 0, 0, 0.699999988079071) · 链至 颜色/中性色/黑 70",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:572:20139",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/遮罩/遮罩 70",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "CTA弹窗": {
+        "底色": {
+          "$type": "color",
+          "modes": {
+            "亮": "#FCFCFF",
+            "暗": "#2E3133"
+          },
+          "$description": "语义色 · CTA弹窗 › 底色 · 亮 #FCFCFF / 暗 #2E3133",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:608:16415",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/CTA弹窗/底色",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "副文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "#43474E",
+            "暗": "#C3C6CF"
+          },
+          "$description": "语义色 · CTA弹窗 › 副文本 · 亮 #43474E / 暗 #C3C6CF",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:608:16416",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/CTA弹窗/副文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "置灰文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(26, 28, 30, 0.3799999952316284)",
+            "暗": "rgba(241, 240, 244, 0.3799999952316284)"
+          },
+          "$description": "语义色 · CTA弹窗 › 置灰文本 · 亮 rgba(26, 28, 30, 0.3799999952316284) / 暗 rgba(241, 240, 244, 0.3799999952316284)",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:608:16424",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/CTA弹窗/置灰文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "主文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "#1A1C1E",
+            "暗": "#F1F0F4"
+          },
+          "$description": "语义色 · CTA弹窗 › 主文本 · 亮 #1A1C1E / 暗 #F1F0F4",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:608:16420",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/CTA弹窗/主文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "noti phone": {
+        "背景": {
+          "$type": "color",
+          "modes": {
+            "亮": "#FFFFFF",
+            "暗": "#363940"
+          },
+          "$description": "语义色 · noti phone › 背景 · 亮 #FFFFFF / 暗 #363940",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1724:3350",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/noti phone/背景",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "二级文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "#454649",
+            "暗": "#DED9D4"
+          },
+          "$description": "语义色 · noti phone › 二级文本 · 亮 #454649 / 暗 #DED9D4",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1724:3355",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/noti phone/二级文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "进度条": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.05000000074505806)",
+            "暗": "rgba(241, 238, 235, 0.05000000074505806)"
+          },
+          "$description": "语义色 · noti phone › 进度条 · 亮 rgba(0, 0, 0, 0.05000000074505806) / 暗 rgba(241, 238, 235, 0.05000000074505806)",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1724:4458",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/noti phone/进度条",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "缺省": {
+          "$type": "color",
+          "modes": {
+            "亮": "#EDEDED",
+            "暗": "#3F4249"
+          },
+          "$description": "语义色 · noti phone › 缺省 · 亮 #EDEDED / 暗 #3F4249",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1724:4462",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/noti phone/缺省",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "一级文本": {
+          "$type": "color",
+          "modes": {
+            "亮": "#161C27",
+            "暗": "#F1EEEB"
+          },
+          "$description": "语义色 · noti phone › 一级文本 · 亮 #161C27 / 暗 #F1EEEB",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1724:3351",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/noti phone/一级文本",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "icon": {
+          "$type": "color",
+          "modes": {
+            "亮": "#454649",
+            "暗": "#DED9D4"
+          },
+          "$description": "语义色 · noti phone › icon · 亮 #454649 / 暗 #DED9D4",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1724:3359",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/noti phone/icon",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      },
+      "toast": {
+        "背景": {
+          "$type": "color",
+          "modes": {
+            "亮": "rgba(0, 0, 0, 0.699999988079071)",
+            "暗": "rgba(45, 48, 62, 0.7400000095367432)"
+          },
+          "$description": "语义色 · toast › 背景 · 亮 rgba(0, 0, 0, 0.699999988079071) / 暗 rgba(45, 48, 62, 0.7400000095367432) · 链至 颜色/中性色/黑 70",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18364",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/toast/背景",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        },
+        "文字": {
+          "$type": "color",
+          "modes": {
+            "亮": "#FFFFFF",
+            "暗": "#E0E0F0"
+          },
+          "$description": "语义色 · toast › 文字 · 亮 #FFFFFF / 暗 #E0E0F0 · 链至 颜色/中性色/白",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:561:18371",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "颜色/toast/文字",
+            "exportSource": {
+              "light": "亮模式.tokens.json",
+              "dark": "暗模式.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "文字": {
+      "字号": {
+        "标签": {
+          "1级标签": {
+            "$type": "number",
+            "modes": {
+              "手机": 9,
+              "平板": 11
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 标签 › 1级标签 · 手机 9 / 平板 11 · 链至 属性/9",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20537",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/标签/1级标签",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "标题": {
+          "1级标题": {
+            "$type": "number",
+            "modes": {
+              "手机": 20,
+              "平板": 30
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 标题 › 1级标题 · 手机 20 / 平板 30 · 链至 属性/20",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20513",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/标题/1级标题",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "2级标题": {
+            "$type": "number",
+            "modes": {
+              "手机": 18,
+              "平板": 24
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 标题 › 2级标题 · 手机 18 / 平板 24 · 链至 属性/18",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20522",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/标题/2级标题",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "3级标题": {
+            "$type": "number",
+            "modes": {
+              "手机": 16,
+              "平板": 24
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 标题 › 3级标题 · 手机 16 / 平板 24 · 链至 属性/16",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20525",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/标题/3级标题",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "4级标题": {
+            "$type": "number",
+            "modes": {
+              "手机": 16,
+              "平板": 20
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 标题 › 4级标题 · 手机 16 / 平板 20 · 链至 属性/16",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1424:27934",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/标题/4级标题",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "特大标题": {
+            "$type": "number",
+            "modes": {
+              "手机": 26,
+              "平板": 30
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 标题 › 特大标题 · 手机 26 / 平板 30 · 链至 属性/26",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1437:2809",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/标题/特大标题",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "其他": {
+          "底部导航": {
+            "$type": "number",
+            "modes": {
+              "手机": 11,
+              "平板": 14
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 其他 › 底部导航 · 手机 11 / 平板 14 · 链至 属性/11",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1123:62624",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/其他/底部导航",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "评分": {
+            "$type": "number",
+            "modes": {
+              "手机": 30,
+              "平板": 45
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 其他 › 评分 · 手机 30 / 平板 45 · 链至 属性/30",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:643:15966",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/其他/评分",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "正文": {
+          "1级正文": {
+            "$type": "number",
+            "modes": {
+              "手机": 14,
+              "平板": 18
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 正文 › 1级正文 · 手机 14 / 平板 18 · 链至 属性/14",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20528",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/正文/1级正文",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "2级正文": {
+            "$type": "number",
+            "modes": {
+              "手机": 12,
+              "平板": 16
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 正文 › 2级正文 · 手机 12 / 平板 16 · 链至 属性/12",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20531",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/正文/2级正文",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "3级正文": {
+            "$type": "number",
+            "modes": {
+              "手机": 11,
+              "平板": 12
+            },
+            "$description": "语义尺寸 · 文字 › 字号 › 正文 › 3级正文 · 手机 11 / 平板 12 · 链至 属性/11",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:587:20534",
+                "scopes": [
+                  "FONT_SIZE"
+                ]
+              },
+              "legacyPath": "文字/字号/正文/3级正文",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "字体": {
+        "数字": {
+          "$type": "string",
+          "modes": {
+            "手机": "D-DIN",
+            "平板": "D-DIN"
+          },
+          "$description": "语义尺寸 · 文字 › 字体 › 数字 · 手机 D-DIN / 平板 D-DIN · 链至 文字/D-DIN",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20517",
+              "scopes": [
+                "FONT_FAMILY"
+              ]
+            },
+            "legacyPath": "文字/字体/数字",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "文本": {
+          "$type": "string",
+          "modes": {
+            "手机": "HYQiHei",
+            "平板": "HYQiHei"
+          },
+          "$description": "语义尺寸 · 文字 › 字体 › 文本 · 手机 HYQiHei / 平板 HYQiHei · 链至 文字/HYQ",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20514",
+              "scopes": [
+                "FONT_FAMILY"
+              ]
+            },
+            "legacyPath": "文字/字体/文本",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "字重": {
+        "常规": {
+          "$type": "string",
+          "modes": {
+            "手机": "55s",
+            "平板": "55s"
+          },
+          "$description": "语义尺寸 · 文字 › 字重 › 常规 · 手机 55s / 平板 55s · 链至 文字/55s",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:588:19820",
+              "scopes": [
+                "FONT_STYLE"
+              ]
+            },
+            "legacyPath": "文字/字重/常规",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "加粗": {
+          "$type": "string",
+          "modes": {
+            "手机": "70s",
+            "平板": "70s"
+          },
+          "$description": "语义尺寸 · 文字 › 字重 › 加粗 · 手机 70s / 平板 70s · 链至 文字/70s",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:588:19824",
+              "scopes": [
+                "FONT_STYLE"
+              ]
+            },
+            "legacyPath": "文字/字重/加粗",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "间距": {
+      "1级文字列表": {
+        "$type": "number",
+        "modes": {
+          "手机": 8,
+          "平板": 10
+        },
+        "$description": "语义尺寸 · 间距 › 1级文字列表 · 手机 8 / 平板 10 · 链至 属性/8",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:18782",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/1级文字列表",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "1级元素模块": {
+        "$type": "number",
+        "modes": {
+          "手机": 16,
+          "平板": 24
+        },
+        "$description": "语义尺寸 · 间距 › 1级元素模块 · 手机 16 / 平板 24 · 链至 属性/16",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:587:20677",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/1级元素模块",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "2级文字列表": {
+        "$type": "number",
+        "modes": {
+          "手机": 4,
+          "平板": 6
+        },
+        "$description": "语义尺寸 · 间距 › 2级文字列表 · 手机 4 / 平板 6 · 链至 属性/4",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:18786",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/2级文字列表",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "2级元素模块": {
+        "$type": "number",
+        "modes": {
+          "手机": 8,
+          "平板": 16
+        },
+        "$description": "语义尺寸 · 间距 › 2级元素模块 · 手机 8 / 平板 16 · 链至 属性/8",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:588:19718",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/2级元素模块",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "3级文字列表": {
+        "$type": "number",
+        "modes": {
+          "手机": 2,
+          "平板": 4
+        },
+        "$description": "语义尺寸 · 间距 › 3级文字列表 · 手机 2 / 平板 4 · 链至 属性/2",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:593:18790",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/3级文字列表",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "3级元素模块": {
+        "$type": "number",
+        "modes": {
+          "手机": 4,
+          "平板": 8
+        },
+        "$description": "语义尺寸 · 间距 › 3级元素模块 · 手机 4 / 平板 8 · 链至 属性/4",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:588:20479",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/3级元素模块",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "4级文字列表": {
+        "$type": "number",
+        "modes": {
+          "手机": 1,
+          "平板": 2
+        },
+        "$description": "语义尺寸 · 间距 › 4级文字列表 · 手机 1 / 平板 2",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:1162:10246",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/4级文字列表",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "弹窗": {
+        "标题": {
+          "$type": "number",
+          "modes": {
+            "手机": 16,
+            "平板": 18
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 标题 · 手机 16 / 平板 18 · 链至 属性/16",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:605:19779",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/标题",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "次按钮": {
+          "$type": "number",
+          "modes": {
+            "手机": 12,
+            "平板": 14
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 次按钮 · 手机 12 / 平板 14 · 链至 属性/12",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:605:19838",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/次按钮",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "顶部间距": {
+          "$type": "number",
+          "modes": {
+            "手机": 30,
+            "平板": 36
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 顶部间距 · 手机 30 / 平板 36",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:605:20055",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/顶部间距",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "容器大小": {
+          "$type": "number",
+          "modes": {
+            "手机": 300,
+            "平板": 420
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 容器大小 · 手机 300 / 平板 420",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:605:20051",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/容器大小",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "文本": {
+          "$type": "number",
+          "modes": {
+            "手机": 14,
+            "平板": 16
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 文本 · 手机 14 / 平板 16 · 链至 属性/14",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:605:19783",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/文本",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "文本间距": {
+          "$type": "number",
+          "modes": {
+            "手机": 20,
+            "平板": 30
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 文本间距 · 手机 20 / 平板 30 · 链至 属性/20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:605:19863",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/文本间距",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "左右间距": {
+          "$type": "number",
+          "modes": {
+            "手机": 60,
+            "平板": 120
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › 左右间距 · 手机 60 / 平板 120",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:606:15508",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/左右间距",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "CAT弹窗": {
+          "$type": "number",
+          "modes": {
+            "手机": 312,
+            "平板": 561
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › CAT弹窗 · 手机 312 / 平板 561",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:607:16038",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/CAT弹窗",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "CAT弹窗-选择": {
+          "$type": "number",
+          "modes": {
+            "手机": 18,
+            "平板": 28
+          },
+          "$description": "语义尺寸 · 间距 › 弹窗 › CAT弹窗-选择 · 手机 18 / 平板 28",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:608:16322",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/弹窗/CAT弹窗-选择",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "固定容器": {
+        "底部-导航高": {
+          "$type": "number",
+          "modes": {
+            "手机": 64,
+            "平板": 80
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 底部-导航高 · 手机 64 / 平板 80",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:588:21383",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/底部-导航高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "底部-导航上下": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 8
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 底部-导航上下 · 手机 10 / 平板 8 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:600:23112",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/底部-导航上下",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "底部-导航左右": {
+          "$type": "number",
+          "modes": {
+            "手机": 72,
+            "平板": 160
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 底部-导航左右 · 手机 72 / 平板 160 · 链至 属性/72",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:601:14270",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/底部-导航左右",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "底部-装机必备高": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 20
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 底部-装机必备高 · 手机 10 / 平板 20 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1437:2799",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/底部-装机必备高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "底部-装机必备左右": {
+          "$type": "number",
+          "modes": {
+            "手机": 16,
+            "平板": 104
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 底部-装机必备左右 · 手机 16 / 平板 104 · 链至 属性/16",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1437:2771",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/底部-装机必备左右",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "顶部-横屏搜索最大值": {
+          "$type": "number",
+          "modes": {
+            "手机": 896,
+            "平板": 896
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 顶部-横屏搜索最大值 · 手机 896 / 平板 896",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:595:19655",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/顶部-横屏搜索最大值",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "顶部-容器高": {
+          "$type": "number",
+          "modes": {
+            "手机": 48,
+            "平板": 74
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 顶部-容器高 · 手机 48 / 平板 74 · 链至 属性/48",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:592:18946",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/顶部-容器高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "顶部-搜索框高": {
+          "$type": "number",
+          "modes": {
+            "手机": 32,
+            "平板": 50
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 顶部-搜索框高 · 手机 32 / 平板 50 · 链至 属性/32",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:592:18930",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/顶部-搜索框高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "顶部-状态条高": {
+          "$type": "number",
+          "modes": {
+            "手机": 20,
+            "平板": 36
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › 顶部-状态条高 · 手机 20 / 平板 36 · 链至 属性/20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:588:21434",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/顶部-状态条高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "TAB导航-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 30,
+            "平板": 44
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › TAB导航-高 · 手机 30 / 平板 44 · 链至 属性/30",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:810:20524",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/TAB导航-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "TAB导航-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 60,
+            "平板": 90
+          },
+          "$description": "语义尺寸 · 间距 › 固定容器 › TAB导航-宽 · 手机 60 / 平板 90 · 链至 属性/60",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:810:20519",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/固定容器/TAB导航-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "竖-应用集": {
+        "$type": "number",
+        "modes": {
+          "手机": 16,
+          "平板": 40
+        },
+        "$description": "语义尺寸 · 间距 › 竖-应用集 · 手机 16 / 平板 40 · 链至 属性/16",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:588:19702",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/竖-应用集",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "搜索结果-应用集": {
+        "$type": "number",
+        "modes": {
+          "手机": 32,
+          "平板": 48
+        },
+        "$description": "语义尺寸 · 间距 › 搜索结果-应用集 · 手机 32 / 平板 48 · 链至 属性/32",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:609:13181",
+            "scopes": [
+              "GAP"
+            ]
+          },
+          "legacyPath": "间距/搜索结果-应用集",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "文字": {
+        "2行文本-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 40,
+            "平板": 48
+          },
+          "$description": "语义尺寸 · 间距 › 文字 › 2行文本-高 · 手机 40 / 平板 48 · 链至 属性/40",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:728:29138",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/文字/2行文本-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "主框体": {
+        "780-1280": {
+          "$type": "number",
+          "modes": {
+            "手机": 780,
+            "平板": 1280
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 780-1280 · 手机 780 / 平板 1280 · 链至 属性/780",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:593:36167",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/780-1280",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "金刚区高度": {
+          "$type": "number",
+          "modes": {
+            "手机": 55,
+            "平板": 83
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 金刚区高度 · 手机 55 / 平板 83",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:611:26173",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/金刚区高度",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "通用-模块之间": {
+          "$type": "number",
+          "modes": {
+            "手机": 30,
+            "平板": 40
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 通用-模块之间 · 手机 30 / 平板 40 · 链至 属性/30",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20766",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/通用-模块之间",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "通用-左右": {
+          "$type": "number",
+          "modes": {
+            "手机": 16,
+            "平板": 30
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 通用-左右 · 手机 16 / 平板 30 · 链至 属性/16",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:592:18942",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/通用-左右",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "同端-外框": {
+          "$type": "number",
+          "modes": {
+            "手机": 800,
+            "平板": 1280
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 同端-外框 · 手机 800 / 平板 1280 · 链至 属性/800",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:593:35774",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/同端-外框",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "异端-内容": {
+          "$type": "number",
+          "modes": {
+            "手机": 328,
+            "平板": 740
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 异端-内容 · 手机 328 / 平板 740 · 链至 属性/328",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:593:36942",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/异端-内容",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "异端-外框": {
+          "$type": "number",
+          "modes": {
+            "手机": 360,
+            "平板": 800
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › 异端-外框 · 手机 360 / 平板 800 · 链至 属性/360",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:593:35770",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/异端-外框",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "toast": {
+          "$type": "number",
+          "modes": {
+            "手机": 215,
+            "平板": 325
+          },
+          "$description": "语义尺寸 · 间距 › 主框体 › toast · 手机 215 / 平板 325",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:600:16358",
+              "scopes": [
+                "GAP"
+              ]
+            },
+            "legacyPath": "间距/主框体/toast",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "圆角": {
+      "角标": {
+        "小程序上": {
+          "$type": "number",
+          "modes": {
+            "手机": 15,
+            "平板": 18
+          },
+          "$description": "语义尺寸 · 圆角 › 角标 › 小程序上 · 手机 15 / 平板 18",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:600:16320",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/角标/小程序上",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "小程序下": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 14
+          },
+          "$description": "语义尺寸 · 圆角 › 角标 › 小程序下 · 手机 10 / 平板 14 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:600:16324",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/角标/小程序下",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "卡片": {
+        "1级": {
+          "$type": "number",
+          "modes": {
+            "手机": 16,
+            "平板": 24
+          },
+          "$description": "语义尺寸 · 圆角 › 卡片 › 1级 · 手机 16 / 平板 24 · 链至 属性/16",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:919:21766",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/卡片/1级",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "2级": {
+          "$type": "number",
+          "modes": {
+            "手机": 8,
+            "平板": 16
+          },
+          "$description": "语义尺寸 · 圆角 › 卡片 › 2级 · 手机 8 / 平板 16 · 链至 属性/8",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20556",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/卡片/2级",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "3级": {
+          "$type": "number",
+          "modes": {
+            "手机": 4,
+            "平板": 6
+          },
+          "$description": "语义尺寸 · 圆角 › 卡片 › 3级 · 手机 4 / 平板 6 · 链至 属性/4",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20552",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/卡片/3级",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "应用": {
+        "默认": {
+          "$type": "number",
+          "modes": {
+            "手机": 16,
+            "平板": 18
+          },
+          "$description": "语义尺寸 · 圆角 › 应用 › 默认 · 手机 16 / 平板 18 · 链至 属性/16",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20567",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/应用/默认",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "装机必备": {
+          "$type": "number",
+          "modes": {
+            "手机": 12,
+            "平板": 18
+          },
+          "$description": "语义尺寸 · 圆角 › 应用 › 装机必备 · 手机 12 / 平板 18 · 链至 属性/12",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1419:22203",
+              "scopes": [
+                "CORNER_RADIUS"
+              ]
+            },
+            "legacyPath": "圆角/应用/装机必备",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "大小": {
+      "底部bar": {
+        "常规": {
+          "$type": "number",
+          "modes": {
+            "手机": 24,
+            "平板": 32
+          },
+          "$description": "语义尺寸 · 大小 › 底部bar › 常规 · 手机 24 / 平板 32 · 链至 属性/24",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1129:14436",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "FONT_VARIATIONS"
+              ]
+            },
+            "legacyPath": "大小/底部bar/常规",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "活动": {
+          "安全区": {
+            "$type": "number",
+            "modes": {
+              "手机": 64,
+              "平板": 80
+            },
+            "$description": "语义尺寸 · 大小 › 底部bar › 活动 › 安全区 · 手机 64 / 平板 80",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1129:14334",
+                "scopes": [
+                  "WIDTH_HEIGHT",
+                  "FONT_VARIATIONS"
+                ]
+              },
+              "legacyPath": "大小/底部bar/活动/安全区",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "安全区_默认": {
+            "$type": "number",
+            "modes": {
+              "手机": 56,
+              "平板": 72
+            },
+            "$description": "语义尺寸 · 大小 › 底部bar › 活动 › 安全区_默认 · 手机 56 / 平板 72",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1129:14342",
+                "scopes": [
+                  "WIDTH_HEIGHT",
+                  "FONT_VARIATIONS"
+                ]
+              },
+              "legacyPath": "大小/底部bar/活动/安全区_默认",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "安全区_选中": {
+            "$type": "number",
+            "modes": {
+              "手机": 64,
+              "平板": 80
+            },
+            "$description": "语义尺寸 · 大小 › 底部bar › 活动 › 安全区_选中 · 手机 64 / 平板 80",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1129:14338",
+                "scopes": [
+                  "WIDTH_HEIGHT",
+                  "FONT_VARIATIONS"
+                ]
+              },
+              "legacyPath": "大小/底部bar/活动/安全区_选中",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "运营": {
+          "安全区": {
+            "$type": "number",
+            "modes": {
+              "手机": 32,
+              "平板": 48
+            },
+            "$description": "语义尺寸 · 大小 › 底部bar › 运营 › 安全区 · 手机 32 / 平板 48 · 链至 属性/32",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1033:2325",
+                "scopes": [
+                  "WIDTH_HEIGHT",
+                  "FONT_VARIATIONS"
+                ]
+              },
+              "legacyPath": "大小/底部bar/运营/安全区",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "安全区_默认": {
+            "$type": "number",
+            "modes": {
+              "手机": 28,
+              "平板": 42
+            },
+            "$description": "语义尺寸 · 大小 › 底部bar › 运营 › 安全区_默认 · 手机 28 / 平板 42 · 链至 属性/28",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1034:2329",
+                "scopes": [
+                  "WIDTH_HEIGHT",
+                  "FONT_VARIATIONS"
+                ]
+              },
+              "legacyPath": "大小/底部bar/运营/安全区_默认",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "安全区_选中": {
+            "$type": "number",
+            "modes": {
+              "手机": 32,
+              "平板": 48
+            },
+            "$description": "语义尺寸 · 大小 › 底部bar › 运营 › 安全区_选中 · 手机 32 / 平板 48 · 链至 属性/32",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1129:14330",
+                "scopes": [
+                  "WIDTH_HEIGHT",
+                  "FONT_VARIATIONS"
+                ]
+              },
+              "legacyPath": "大小/底部bar/运营/安全区_选中",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "其他": {
+        "播放器": {
+          "$type": "number",
+          "modes": {
+            "手机": 50,
+            "平板": 60
+          },
+          "$description": "语义尺寸 · 大小 › 其他 › 播放器 · 手机 50 / 平板 60 · 链至 属性/50",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:601:16963",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/其他/播放器",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "顶部状态条": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 18
+          },
+          "$description": "语义尺寸 · 大小 › 其他 › 顶部状态条 · 手机 10 / 平板 18 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:593:18794",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/其他/顶部状态条",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "角标": {
+          "$type": "number",
+          "modes": {
+            "手机": 18,
+            "平板": 26
+          },
+          "$description": "语义尺寸 · 大小 › 其他 › 角标 · 手机 18 / 平板 26 · 链至 属性/18",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:599:16238",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/其他/角标",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "金刚区": {
+          "$type": "number",
+          "modes": {
+            "手机": 32,
+            "平板": 48
+          },
+          "$description": "语义尺寸 · 大小 › 其他 › 金刚区 · 手机 32 / 平板 48 · 链至 属性/32",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20606",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/其他/金刚区",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "提示点": {
+          "$type": "number",
+          "modes": {
+            "手机": 14,
+            "平板": 18
+          },
+          "$description": "语义尺寸 · 大小 › 其他 › 提示点 · 手机 14 / 平板 18 · 链至 属性/14",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1162:7670",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/其他/提示点",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "星星评分": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 16
+          },
+          "$description": "语义尺寸 · 大小 › 其他 › 星星评分 · 手机 10 / 平板 16 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:643:14716",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/其他/星星评分",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "应用图标": {
+        "榜单": {
+          "$type": "number",
+          "modes": {
+            "手机": 40,
+            "平板": 60
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 榜单 · 手机 40 / 平板 60 · 链至 属性/40",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1030:2317",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/榜单",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "常规": {
+          "$type": "number",
+          "modes": {
+            "手机": 60,
+            "平板": 80
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 常规 · 手机 60 / 平板 80 · 链至 属性/60",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20573",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/常规",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "列表": {
+          "$type": "number",
+          "modes": {
+            "手机": 54,
+            "平板": 72
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 列表 · 手机 54 / 平板 72 · 链至 属性/54",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20605",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/列表",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "四级": {
+          "$type": "number",
+          "modes": {
+            "手机": 54,
+            "平板": 60
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 四级 · 手机 54 / 平板 60 · 链至 属性/54",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:601:20967",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/四级",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "搜索": {
+          "$type": "number",
+          "modes": {
+            "手机": 54,
+            "平板": 80
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 搜索 · 手机 54 / 平板 80 · 链至 属性/54",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20577",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/搜索",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "详情": {
+          "$type": "number",
+          "modes": {
+            "手机": 70,
+            "平板": 90
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 详情 · 手机 70 / 平板 90 · 链至 属性/70",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20569",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/详情",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "装机必备": {
+          "$type": "number",
+          "modes": {
+            "手机": 48,
+            "平板": 72
+          },
+          "$description": "语义尺寸 · 大小 › 应用图标 › 装机必备 · 手机 48 / 平板 72 · 链至 属性/48",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:593:37026",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/应用图标/装机必备",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "icon": {
+        "1级icon": {
+          "$type": "number",
+          "modes": {
+            "手机": 24,
+            "平板": 36
+          },
+          "$description": "语义尺寸 · 大小 › icon › 1级icon · 手机 24 / 平板 36 · 链至 属性/24",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20610",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/icon/1级icon",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "2级icon": {
+          "$type": "number",
+          "modes": {
+            "手机": 20,
+            "平板": 30
+          },
+          "$description": "语义尺寸 · 大小 › icon › 2级icon · 手机 20 / 平板 30 · 链至 属性/20",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20618",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/icon/2级icon",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "3级icon": {
+          "$type": "number",
+          "modes": {
+            "手机": 16,
+            "平板": 20
+          },
+          "$description": "语义尺寸 · 大小 › icon › 3级icon · 手机 16 / 平板 20 · 链至 属性/16",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20614",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/icon/3级icon",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "4级icon": {
+          "$type": "number",
+          "modes": {
+            "手机": 12,
+            "平板": 16
+          },
+          "$description": "语义尺寸 · 大小 › icon › 4级icon · 手机 12 / 平板 16 · 链至 属性/12",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:587:20622",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/icon/4级icon",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "5级icon": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 12
+          },
+          "$description": "语义尺寸 · 大小 › icon › 5级icon · 手机 10 / 平板 12 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:599:15828",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "大小/icon/5级icon",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "按钮": {
+      "标签": {
+        "大牌 宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 35,
+            "平板": 45
+          },
+          "$description": "语义尺寸 · 按钮 › 标签 › 大牌 宽 · 手机 35 / 平板 45",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:599:15924",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ]
+            },
+            "legacyPath": "按钮/标签/大牌 宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "高": {
+          "$type": "number",
+          "modes": {
+            "手机": 18,
+            "平板": 24
+          },
+          "$description": "语义尺寸 · 按钮 › 标签 › 高 · 手机 18 / 平板 24 · 链至 属性/18",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:599:15809",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ]
+            },
+            "legacyPath": "按钮/标签/高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 2,
+            "平板": 4
+          },
+          "$description": "语义尺寸 · 按钮 › 标签 › 宽 · 手机 2 / 平板 4 · 链至 属性/2",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:599:15813",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ]
+            },
+            "legacyPath": "按钮/标签/宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "热搜 宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 85,
+            "平板": 176
+          },
+          "$description": "语义尺寸 · 按钮 › 标签 › 热搜 宽 · 手机 85 / 平板 176",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:600:16344",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ]
+            },
+            "legacyPath": "按钮/标签/热搜 宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "常规按钮": {
+        "大高": {
+          "$type": "number",
+          "modes": {
+            "手机": 26,
+            "平板": 34
+          },
+          "$description": "语义尺寸 · 按钮 › 常规按钮 › 大高 · 手机 26 / 平板 34 · 链至 属性/26",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:597:23172",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "按钮/常规按钮/大高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "大宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 60,
+            "平板": 80
+          },
+          "$description": "语义尺寸 · 按钮 › 常规按钮 › 大宽 · 手机 60 / 平板 80 · 链至 属性/60",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:597:23168",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "按钮/常规按钮/大宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "特大高": {
+          "$type": "number",
+          "modes": {
+            "手机": 40,
+            "平板": 50
+          },
+          "$description": "语义尺寸 · 按钮 › 常规按钮 › 特大高 · 手机 40 / 平板 50 · 链至 属性/40",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:601:16274",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "按钮/常规按钮/特大高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "文本": {
+          "$type": "number",
+          "modes": {
+            "手机": 44,
+            "平板": 48
+          },
+          "$description": "语义尺寸 · 按钮 › 常规按钮 › 文本 · 手机 44 / 平板 48 · 链至 属性/44",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:941:9977",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "按钮/常规按钮/文本",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "小高": {
+          "$type": "number",
+          "modes": {
+            "手机": 22,
+            "平板": 32
+          },
+          "$description": "语义尺寸 · 按钮 › 常规按钮 › 小高 · 手机 22 / 平板 32",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1420:22641",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "按钮/常规按钮/小高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "小宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 50,
+            "平板": 70
+          },
+          "$description": "语义尺寸 · 按钮 › 常规按钮 › 小宽 · 手机 50 / 平板 70 · 链至 属性/50",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1420:22645",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "按钮/常规按钮/小宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "更新内容展开30": {
+        "$type": "number",
+        "modes": {
+          "手机": 30,
+          "平板": 30
+        },
+        "$description": "语义尺寸 · 按钮 › 更新内容展开30 · 手机 30 / 平板 30 · 链至 属性/30",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:600:19172",
+            "scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          },
+          "legacyPath": "按钮/更新内容展开30",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "小游戏": {
+        "文本 高": {
+          "$type": "number",
+          "modes": {
+            "手机": 10,
+            "平板": 14
+          },
+          "$description": "语义尺寸 · 按钮 › 小游戏 › 文本 高 · 手机 10 / 平板 14 · 链至 属性/10",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1024:2402",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "按钮/小游戏/文本 高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "长卡 高": {
+          "$type": "number",
+          "modes": {
+            "手机": 22,
+            "平板": 32
+          },
+          "$description": "语义尺寸 · 按钮 › 小游戏 › 长卡 高 · 手机 22 / 平板 32",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1017:24050",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "按钮/小游戏/长卡 高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "长卡 宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 44,
+            "平板": 64
+          },
+          "$description": "语义尺寸 · 按钮 › 小游戏 › 长卡 宽 · 手机 44 / 平板 64 · 链至 属性/44",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1017:24054",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            },
+            "legacyPath": "按钮/小游戏/长卡 宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "tab": {
+        "高": {
+          "$type": "number",
+          "modes": {
+            "手机": 24,
+            "平板": 36
+          },
+          "$description": "语义尺寸 · 按钮 › tab › 高 · 手机 24 / 平板 36 · 链至 属性/24",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:598:15278",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ]
+            },
+            "legacyPath": "按钮/tab/高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 60,
+            "平板": 90
+          },
+          "$description": "语义尺寸 · 按钮 › tab › 宽 · 手机 60 / 平板 90 · 链至 属性/60",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:598:15274",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ]
+            },
+            "legacyPath": "按钮/tab/宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      }
+    },
+    "卡片": {
+      "16：9": {
+        "大卡": {
+          "1类_高": {
+            "$type": "number",
+            "modes": {
+              "手机": 176,
+              "平板": 311
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 大卡 › 1类_高 · 手机 176 / 平板 311",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:722:20514",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/大卡/1类_高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "1类_宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 312,
+              "平板": 552
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 大卡 › 1类_宽 · 手机 312 / 平板 552",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:722:20515",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/大卡/1类_宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "2类_高": {
+            "$type": "number",
+            "modes": {
+              "手机": 176,
+              "平板": 298
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 大卡 › 2类_高 · 手机 176 / 平板 298",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:593:37059",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/大卡/2类_高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "2类_宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 312,
+              "平板": 530
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 大卡 › 2类_宽 · 手机 312 / 平板 530",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:593:37040",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/大卡/2类_宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "3类_高": {
+            "$type": "number",
+            "modes": {
+              "手机": 176,
+              "平板": 258
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 大卡 › 3类_高 · 手机 176 / 平板 258",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1159:3885",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/大卡/3类_高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "3类_宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 312,
+              "平板": 457
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 大卡 › 3类_宽 · 手机 312 / 平板 457",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1159:3881",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/大卡/3类_宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "小卡": {
+          "高": {
+            "$type": "number",
+            "modes": {
+              "手机": 86,
+              "平板": 198
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 小卡 › 高 · 手机 86 / 平板 198",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:728:29065",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/小卡/高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 152,
+              "平板": 352
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 小卡 › 宽 · 手机 152 / 平板 352",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:728:29061",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/16：9/小卡/宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "中卡": {
+          "高": {
+            "$type": "number",
+            "modes": {
+              "手机": 176,
+              "平板": 245
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 中卡 › 高 · 手机 176 / 平板 245",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1380:20858",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "卡片/16：9/中卡/高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 312,
+              "平板": 434
+            },
+            "$description": "语义尺寸 · 卡片 › 16：9 › 中卡 › 宽 · 手机 312 / 平板 434",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1380:20854",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "卡片/16：9/中卡/宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "1级卡片-高": {
+        "$type": "number",
+        "modes": {
+          "手机": 176,
+          "平板": 198
+        },
+        "$description": "语义尺寸 · 卡片 › 1级卡片-高 · 手机 176 / 平板 198",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:21597",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/1级卡片-高",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "1级卡片-宽": {
+        "$type": "number",
+        "modes": {
+          "手机": 312,
+          "平板": 352
+        },
+        "$description": "语义尺寸 · 卡片 › 1级卡片-宽 · 手机 312 / 平板 352",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:20265",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/1级卡片-宽",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "2级卡片-高": {
+        "$type": "number",
+        "modes": {
+          "手机": 95,
+          "平板": 108
+        },
+        "$description": "语义尺寸 · 卡片 › 2级卡片-高 · 手机 95 / 平板 108",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:21593",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/2级卡片-高",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "3级卡片-宽": {
+        "$type": "number",
+        "modes": {
+          "手机": 152,
+          "平板": 230
+        },
+        "$description": "语义尺寸 · 卡片 › 3级卡片-宽 · 手机 152 / 平板 230",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:20274",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/3级卡片-宽",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "9：16": {
+        "大卡": {
+          "高": {
+            "$type": "number",
+            "modes": {
+              "手机": 270,
+              "平板": 409
+            },
+            "$description": "语义尺寸 · 卡片 › 9：16 › 大卡 › 高 · 手机 270 / 平板 409",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1159:3899",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/9：16/大卡/高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 152,
+              "平板": 230
+            },
+            "$description": "语义尺寸 · 卡片 › 9：16 › 大卡 › 宽 · 手机 152 / 平板 230",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1159:3898",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/9：16/大卡/宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "搜索_截图-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 176,
+            "平板": 298
+          },
+          "$description": "语义尺寸 · 卡片 › 9：16 › 搜索_截图-高 · 手机 176 / 平板 298",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1159:3892",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/9：16/搜索_截图-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "搜索_截图-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 99,
+            "平板": 168
+          },
+          "$description": "语义尺寸 · 卡片 › 9：16 › 搜索_截图-宽 · 手机 99 / 平板 168",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1159:3891",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/9：16/搜索_截图-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "小图": {
+          "高": {
+            "$type": "number",
+            "modes": {
+              "手机": 176,
+              "平板": 245
+            },
+            "$description": "语义尺寸 · 卡片 › 9：16 › 小图 › 高 · 手机 176 / 平板 245",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1378:22524",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "卡片/9：16/小图/高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 99,
+              "平板": 134
+            },
+            "$description": "语义尺寸 · 卡片 › 9：16 › 小图 › 宽 · 手机 99 / 平板 134",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:1378:22525",
+                "scopes": [
+                  "ALL_SCOPES"
+                ]
+              },
+              "legacyPath": "卡片/9：16/小图/宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        },
+        "中卡": {
+          "高": {
+            "$type": "number",
+            "modes": {
+              "手机": 176,
+              "平板": 298
+            },
+            "$description": "语义尺寸 · 卡片 › 9：16 › 中卡 › 高 · 手机 176 / 平板 298",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:722:20519",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/9：16/中卡/高",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          },
+          "宽": {
+            "$type": "number",
+            "modes": {
+              "手机": 99,
+              "平板": 168
+            },
+            "$description": "语义尺寸 · 卡片 › 9：16 › 中卡 › 宽 · 手机 99 / 平板 168",
+            "$extensions": {
+              "figma": {
+                "variableId": "VariableID:722:20522",
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ]
+              },
+              "legacyPath": "卡片/9：16/中卡/宽",
+              "exportSource": {
+                "phone": "phone.tokens.json",
+                "pad": "pad.tokens.json"
+              }
+            }
+          }
+        }
+      },
+      "壁纸滚动图-高": {
+        "$type": "number",
+        "modes": {
+          "手机": 120,
+          "平板": 118
+        },
+        "$description": "语义尺寸 · 卡片 › 壁纸滚动图-高 · 手机 120 / 平板 118",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:605:16713",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/壁纸滚动图-高",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "壁纸滚动图-宽": {
+        "$type": "number",
+        "modes": {
+          "手机": 92,
+          "平板": 188
+        },
+        "$description": "语义尺寸 · 卡片 › 壁纸滚动图-宽 · 手机 92 / 平板 188",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:605:16709",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/壁纸滚动图-宽",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "壁纸卡片-高": {
+        "$type": "number",
+        "modes": {
+          "手机": 332,
+          "平板": 372
+        },
+        "$description": "语义尺寸 · 卡片 › 壁纸卡片-高 · 手机 332 / 平板 372",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:605:17252",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/壁纸卡片-高",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "卡片内间距-": {
+        "$type": "number",
+        "modes": {
+          "手机": 10,
+          "平板": 16
+        },
+        "$description": "语义尺寸 · 卡片 › 卡片内间距- · 手机 10 / 平板 16 · 链至 属性/10",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:20813",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/卡片内间距-",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "卡片内元素模块": {
+        "$type": "number",
+        "modes": {
+          "手机": 10,
+          "平板": 16
+        },
+        "$description": "语义尺寸 · 卡片 › 卡片内元素模块 · 手机 10 / 平板 16 · 链至 属性/10",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:21003",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/卡片内元素模块",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "小游戏-高": {
+        "$type": "number",
+        "modes": {
+          "手机": 270,
+          "平板": 409
+        },
+        "$description": "语义尺寸 · 卡片 › 小游戏-高 · 手机 270 / 平板 409",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:619:26570",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/小游戏-高",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "小游戏素材": {
+        "专题素材-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 136,
+            "平板": 154
+          },
+          "$description": "语义尺寸 · 卡片 › 小游戏素材 › 专题素材-高 · 手机 136 / 平板 154",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1073:19697",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/小游戏素材/专题素材-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "专题素材-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 312,
+            "平板": 352
+          },
+          "$description": "语义尺寸 · 卡片 › 小游戏素材 › 专题素材-宽 · 手机 312 / 平板 352",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:1073:19693",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/小游戏素材/专题素材-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "ADX弹窗": {
+        "按钮-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 99,
+            "平板": 168
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 按钮-宽 · 手机 99 / 平板 168",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:665:17484",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/按钮-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "卡片-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 72,
+            "平板": 112
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 卡片-高 · 手机 72 / 平板 112 · 链至 属性/72",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:898:8440",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/卡片-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "卡片-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 344,
+            "平板": 772
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 卡片-宽 · 手机 344 / 平板 772",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:610:13537",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/卡片-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "容器-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 480,
+            "平板": 633
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 容器-高 · 手机 480 / 平板 633",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:661:17479",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/容器-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "容器-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 360,
+            "平板": 526
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 容器-宽 · 手机 360 / 平板 526",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:655:3002",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/容器-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "数据信息高度": {
+          "$type": "number",
+          "modes": {
+            "手机": 37,
+            "平板": 47
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 数据信息高度 · 手机 37 / 平板 47",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:672:1676",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/数据信息高度",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "详情-高": {
+          "$type": "number",
+          "modes": {
+            "手机": 184,
+            "平板": 262
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 详情-高 · 手机 184 / 平板 262",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:655:2994",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/详情-高",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        },
+        "详情-宽": {
+          "$type": "number",
+          "modes": {
+            "手机": 328,
+            "平板": 466
+          },
+          "$description": "语义尺寸 · 卡片 › ADX弹窗 › 详情-宽 · 手机 328 / 平板 466",
+          "$extensions": {
+            "figma": {
+              "variableId": "VariableID:655:2729",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            },
+            "legacyPath": "卡片/ADX弹窗/详情-宽",
+            "exportSource": {
+              "phone": "phone.tokens.json",
+              "pad": "pad.tokens.json"
+            }
+          }
+        }
+      },
+      "banner-高": {
+        "$type": "number",
+        "modes": {
+          "手机": 144,
+          "平板": 160
+        },
+        "$description": "语义尺寸 · 卡片 › banner-高 · 手机 144 / 平板 160",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:21851",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/banner-高",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      },
+      "banner-宽": {
+        "$type": "number",
+        "modes": {
+          "手机": 328,
+          "平板": 360
+        },
+        "$description": "语义尺寸 · 卡片 › banner-宽 · 手机 328 / 平板 360 · 链至 属性/328",
+        "$extensions": {
+          "figma": {
+            "variableId": "VariableID:601:20270",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          },
+          "legacyPath": "卡片/banner-宽",
+          "exportSource": {
+            "phone": "phone.tokens.json",
+            "pad": "pad.tokens.json"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "color": {
+    "overview": {
+      "red": {
+        "$type": "color",
+        "$value": "#FF3037",
+        "$description": "Overview red color for light mode."
+      },
+      "orange": {
+        "$type": "color",
+        "$value": "#FF850F",
+        "$description": "Overview orange color for light mode."
+      },
+      "green": {
+        "$type": "color",
+        "$value": "#02C376",
+        "$description": "Overview green color for light mode."
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "#FFC400",
+        "$description": "Overview yellow color for light mode."
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "#1677F2",
+        "$description": "Overview blue color for light mode."
+      },
+      "teal": {
+        "$type": "color",
+        "$value": "#16C7C1",
+        "$description": "Overview teal color for light mode."
+      },
+      "purple": {
+        "$type": "color",
+        "$value": "#9C4BF5",
+        "$description": "Overview purple color for light mode."
+      },
+      "vividred": {
+        "$type": "color",
+        "$value": "#F72561",
+        "$description": "Overview vividred color for light mode."
+      },
+      "graphite": {
+        "$type": "color",
+        "$value": "#98A5B8",
+        "$description": "Overview graphite color for light mode."
+      }
+    },
+    "dynamic": {
+      "red": {
+        "1": {
+          "$type": "color",
+          "$value": "#FFF3F3",
+          "$description": "red dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#FFE2E3",
+          "$description": "red dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#FFC9CB",
+          "$description": "red dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#FF9C9F",
+          "$description": "red dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#FF5157",
+          "$description": "red dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#FF3037",
+          "$description": "red dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#D1272D",
+          "$description": "red dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#A82024",
+          "$description": "red dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "orange": {
+        "1": {
+          "$type": "color",
+          "$value": "#FFF8F1",
+          "$description": "orange dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#FFEEDD",
+          "$description": "orange dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#FFDFC1",
+          "$description": "orange dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#FFC48C",
+          "$description": "orange dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#FF9935",
+          "$description": "orange dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#FF850F",
+          "$description": "orange dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#D16D0C",
+          "$description": "orange dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#A8580A",
+          "$description": "orange dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "green": {
+        "1": {
+          "$type": "color",
+          "$value": "#F0FCF7",
+          "$description": "green dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#DDF8EC",
+          "$description": "green dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#B9F0D8",
+          "$description": "green dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#78E3B4",
+          "$description": "green dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#2FD28D",
+          "$description": "green dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#02C376",
+          "$description": "green dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#009B61",
+          "$description": "green dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#007A4B",
+          "$description": "green dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "yellow": {
+        "1": {
+          "$type": "color",
+          "$value": "#FFFBF0",
+          "$description": "yellow dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#FFF7DB",
+          "$description": "yellow dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#FFF0BD",
+          "$description": "yellow dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#FFE385",
+          "$description": "yellow dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#FFCD29",
+          "$description": "yellow dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#FFC400",
+          "$description": "yellow dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#D1A100",
+          "$description": "yellow dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#A88100",
+          "$description": "yellow dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "blue": {
+        "1": {
+          "$type": "color",
+          "$value": "#F1F7FE",
+          "$description": "blue dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#DEECFD",
+          "$description": "blue dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#C2DCFC",
+          "$description": "blue dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#8FBEF9",
+          "$description": "blue dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#3B8DF4",
+          "$description": "blue dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#1677F2",
+          "$description": "blue dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#1262C6",
+          "$description": "blue dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#0F4FA0",
+          "$description": "blue dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "teal": {
+        "1": {
+          "$type": "color",
+          "$value": "#F1FCFB",
+          "$description": "teal dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#DEF7F6",
+          "$description": "teal dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#C2F0EF",
+          "$description": "teal dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#8FE4E1",
+          "$description": "teal dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#3BD0CB",
+          "$description": "teal dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#16C7C1",
+          "$description": "teal dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#12A39E",
+          "$description": "teal dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#0F837F",
+          "$description": "teal dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "purple": {
+        "1": {
+          "$type": "color",
+          "$value": "#F9F4FE",
+          "$description": "purple dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#F1E6FE",
+          "$description": "purple dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#E5D0FC",
+          "$description": "purple dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#CFA9FA",
+          "$description": "purple dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#AC68F7",
+          "$description": "purple dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#9C4BF5",
+          "$description": "purple dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#803EC9",
+          "$description": "purple dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#6732A2",
+          "$description": "purple dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "vividred": {
+        "1": {
+          "$type": "color",
+          "$value": "#FFF2F6",
+          "$description": "vividred dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#FEE0E9",
+          "$description": "vividred dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#FDC6D6",
+          "$description": "vividred dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#FB96B3",
+          "$description": "vividred dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#F8487A",
+          "$description": "vividred dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#F72561",
+          "$description": "vividred dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#CB1E50",
+          "$description": "vividred dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#A31840",
+          "$description": "vividred dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      },
+      "graphite": {
+        "1": {
+          "$type": "color",
+          "$value": "#F9FAFB",
+          "$description": "graphite dynamic T scale 1; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#F1F2F5",
+          "$description": "graphite dynamic T scale 2; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#E4E8ED",
+          "$description": "graphite dynamic T scale 3; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#CED4DD",
+          "$description": "graphite dynamic T scale 4; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#A8B3C3",
+          "$description": "graphite dynamic T scale 5; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#98A5B8",
+          "$description": "graphite dynamic T scale 6; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#7D8797",
+          "$description": "graphite dynamic T scale 7; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#646D79",
+          "$description": "graphite dynamic T scale 8; 8 text, 7 click, 6 base, 5 variant, 4 disabled, 3-1 background."
+        }
+      }
+    },
+    "neutral": {
+      "1": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Neutral scale 1 for light mode."
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#F7F8F9",
+        "$description": "Neutral scale 2 for light mode."
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#EFEFEF",
+        "$description": "Neutral scale 3 for light mode."
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#E2E2E2",
+        "$description": "Neutral scale 4 for light mode."
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#C8C8C8",
+        "$description": "Neutral scale 5 for light mode."
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#999999",
+        "$description": "Neutral scale 6 for light mode."
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#707070",
+        "$description": "Neutral scale 7 for light mode."
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#525252",
+        "$description": "Neutral scale 8 for light mode."
+      }
+    },
+    "brand": {
+      "green": {
+        "1": {
+          "$type": "color",
+          "$value": "#F0FCF7",
+          "$description": "Brand green scale 1 for light mode."
+        },
+        "2": {
+          "$type": "color",
+          "$value": "#DFF9EE",
+          "$description": "Brand green scale 2 for light mode."
+        },
+        "3": {
+          "$type": "color",
+          "$value": "#BDF3DD",
+          "$description": "Brand green scale 3 for light mode."
+        },
+        "4": {
+          "$type": "color",
+          "$value": "#7BE5B8",
+          "$description": "Brand green scale 4 for light mode."
+        },
+        "5": {
+          "$type": "color",
+          "$value": "#33D68F",
+          "$description": "Brand green scale 5 for light mode."
+        },
+        "6": {
+          "$type": "color",
+          "$value": "#02C376",
+          "$description": "Brand green scale 6 for light mode."
+        },
+        "7": {
+          "$type": "color",
+          "$value": "#009D73",
+          "$description": "Brand green scale 7 for light mode."
+        },
+        "8": {
+          "$type": "color",
+          "$value": "#007A61",
+          "$description": "Brand green scale 8 for light mode."
+        }
+      }
+    },
+    "semantic": {
+      "text": {
+        "primary": {
+          "$type": "color",
+          "$value": "#111111",
+          "$description": "Semantic text/primary for light mode."
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#525252",
+          "$description": "Semantic text/secondary for light mode."
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "#777777",
+          "$description": "Semantic text/tertiary for light mode."
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "#B8B8B8",
+          "$description": "Semantic text/disabled for light mode."
+        },
+        "onBrand": {
+          "$type": "color",
+          "$value": "#FFFFFF",
+          "$description": "Semantic text/onBrand for light mode."
+        },
+        "inverse": {
+          "$type": "color",
+          "$value": "#FFFFFF",
+          "$description": "Semantic text/inverse for light mode."
+        }
+      },
+      "state": {
+        "bg": {
+          "$type": "color",
+          "$value": "#FFFFFF",
+          "$description": "Semantic state/bg for light mode."
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#F7F8F9",
+          "$description": "Semantic state/surface for light mode."
+        },
+        "line": {
+          "$type": "color",
+          "$value": "#E2E2E2",
+          "$description": "Semantic state/line for light mode."
+        },
+        "install": {
+          "$type": "color",
+          "$value": "#02C376",
+          "$description": "Semantic state/install for light mode."
+        }
+      }
+    }
+  }
+}

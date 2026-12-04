@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1536, initial-scale=1">
+<title>StoreMediaCard · Hero 图素材规范</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1536px;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;background:#f2f3f5;color:#1a1a2e}
+
+header{background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);color:#fff;padding:32px 48px;display:flex;align-items:center;justify-content:space-between}
+header h1{font-size:26px;font-weight: 600}
+header .sub{font-size:13px;opacity:.6;margin-top:2px}
+.badges{display:flex;gap:8px;margin-top:8px}
+.badges span{display:inline-flex;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;background:rgba(255,255,255,.15)}
+
+.body{padding:32px 48px;display:flex;flex-direction:column;gap:32px}
+
+/* Hero 图 pair */
+.pair{margin-bottom:12px}
+.pair-label{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.pair-label h2{font-size:18px;font-weight: 600}
+.tag{display:inline-flex;padding:2px 10px;border-radius:4px;font-size:11px;font-weight: 600;color:#fff}
+.tag.good{background:#16a34a}
+.tag.bad{background:#dc2626}
+
+.hero-row{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+
+.hero-box{border-radius:12px;overflow:hidden;position:relative}
+.hero-box.good{border:2px solid #bbf7d0}
+.hero-box.bad{border:2px solid #fecaca}
+
+.hero-box svg{display:block;width:100%}
+.hero-box .caption{position:absolute;bottom:8px;left:8px;right:8px;display:flex;gap:6px;flex-wrap:wrap}
+.hero-box .good .cap{background:rgba(22,163,74,.9)}
+.hero-box .bad .cap{background:rgba(220,38,38,.9)}
+.cap{color:#fff;font-size:10px;font-weight:600;padding:2px 8px;border-radius:3px}
+
+/* Spec table */
+.sec-title{font-size:18px;font-weight: 600;display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:2px solid #e5e7eb;margin-bottom:4px}
+.sec-title .n{width:26px;height:26px;border-radius:7px;background:#4F6EF7;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight: 600}
+
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:20px}
+.card h3{font-size:15px;font-weight: 600;margin-bottom:10px}
+
+.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.tbl th{background:#f8f9fb;font-weight:600;color:#6B7280;padding:8px 12px;text-align:left;border-bottom:2px solid #e5e7eb;font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+.tbl td{padding:8px 12px;border-bottom:1px solid #e5e7eb}
+.tbl tr:last-child td{border-bottom:none}
+
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:#EEF2FF;border:1px solid #C7D2FE;border-radius:7px;padding:8px 14px}
+.chip .l{font-size:10px;font-weight:600;color:#4F6EF7;text-transform:uppercase;letter-spacing:.5px}
+.chip .v{font-size:14px;font-weight: 600;color:#1a1a2e}
+
+.note{background:#FFFBEB;border:1px solid #FDE68A;border-radius:8px;padding:14px 18px;font-size:12px;color:#92400E;line-height:1.7}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>StoreMediaCard · Hero 图素材规范</h1>
+    <div class="sub">应用 M 卡 328px Hero 图 — 交付标准与案例</div>
+    <div class="badges">
+      <span>1536 × 1024</span><span>3 : 2</span><span>≤ 200 KB</span><span>JPG / WebP</span><span>sRGB</span>
+    </div>
+  </div>
+</header>
+
+<div class="body">
+
+<!-- ═══ 规范参数 ═══ -->
+<section>
+  <div class="sec-title"><span class="n">1</span>输出规范</div>
+  <div class="cols">
+    <div class="card">
+      <h3>基本参数</h3>
+      <div class="chips">
+        <div class="chip"><div class="l">输出尺寸</div><div class="v">1536 × 1024</div></div>
+        <div class="chip"><div class="l">宽高比</div><div class="v">3 : 2</div></div>
+        <div class="chip"><div class="l">最大体积</div><div class="v">200 KB</div></div>
+        <div class="chip"><div class="l">格式</div><div class="v">JPG / WebP</div></div>
+        <div class="chip"><div class="l">色彩空间</div><div class="v">sRGB</div></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>构图约束</h3>
+      <table class="tbl">
+        <tr><td>视觉重心</td><td>居中偏<b>上</b>（上部 60% 区域）</td></tr>
+        <tr><td>底部区域</td><td>纯背景 / 暗色过渡（会被遮罩覆盖）</td></tr>
+        <tr><td>嵌入文字</td><td><b>禁止</b> — 标题由代码渲染</td></tr>
+        <tr><td>水印</td><td><b>禁止</b></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 2. 合规 Hero 图 ═══ -->
+<section>
+  <div class="pair">
+    <div class="pair-label">
+      <h2>合规 Hero 图</h2>
+      <span class="tag good">PASS</span>
+    </div>
+
+    <div class="hero-row">
+      <!-- 合规 1 — 游戏 -->
+      <div class="hero-box good">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a0a2e"/><stop offset="50%" stop-color="#1a1a5e"/><stop offset="100%" stop-color="#2d1b69"/></linearGradient>
+            <linearGradient id="fade1" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#0a0a2e" stop-opacity="0"/><stop offset="30%" stop-color="#0a0a2e" stop-opacity="0"/><stop offset="70%" stop-color="#0a0a2e" stop-opacity="0.3"/><stop offset="100%" stop-color="#1a1a5e" stop-opacity="0.6"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#g1)"/>
+          <!-- 主体在上方 -->
+          <circle cx="360" cy="140" r="90" fill="rgba(79,110,247,0.15)"/>
+          <circle cx="360" cy="140" r="60" fill="rgba(79,110,247,0.1)"/>
+          <circle cx="360" cy="140" r="30" fill="rgba(255,255,255,0.08)"/>
+          <polygon points="360,70 430,130 400,180 320,180 290,130" fill="rgba(255,255,255,0.06)"/>
+          <!-- 粒子 -->
+          <circle cx="200" cy="90" r="4" fill="rgba(255,255,255,0.2)"/>
+          <circle cx="150" cy="160" r="3" fill="rgba(255,255,255,0.12)"/>
+          <circle cx="530" cy="80" r="3" fill="rgba(255,255,255,0.15)"/>
+          <circle cx="580" cy="140" r="5" fill="rgba(255,255,255,0.1)"/>
+          <circle cx="480" cy="200" r="2" fill="rgba(255,255,255,0.1)"/>
+          <circle cx="250" cy="200" r="3" fill="rgba(255,255,255,0.08)"/>
+          <!-- 底部渐变暗色，无重要元素 -->
+          <rect x="0" y="200" width="720" height="280" fill="url(#fade1)"/>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(22,163,74,.9)">3:2 比例</span><span class="cap" style="background:rgba(22,163,74,.9)">主体居上</span><span class="cap" style="background:rgba(22,163,74,.9)">底部干净</span><span class="cap" style="background:rgba(22,163,74,.9)">无文字</span></div>
+      </div>
+
+      <!-- 合规 2 — 生活 -->
+      <div class="hero-box good">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff7b54"/><stop offset="50%" stop-color="#e84a5f"/><stop offset="100%" stop-color="#2d132c"/></linearGradient>
+            <linearGradient id="fade2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#2d132c" stop-opacity="0"/><stop offset="30%" stop-color="#2d132c" stop-opacity="0"/><stop offset="70%" stop-color="#2d132c" stop-opacity="0.4"/><stop offset="100%" stop-color="#e84a5f" stop-opacity="0.5"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#g2)"/>
+          <ellipse cx="260" cy="130" rx="120" ry="80" fill="rgba(255,255,255,0.06)"/>
+          <ellipse cx="480" cy="110" rx="80" ry="70" fill="rgba(255,255,255,0.04)"/>
+          <circle cx="160" cy="90" r="45" fill="rgba(255,255,255,0.05)"/>
+          <circle cx="560" cy="140" r="30" fill="rgba(255,255,255,0.05)"/>
+          <rect x="300" y="40" width="80" height="80" rx="20" fill="rgba(255,255,255,0.06)" transform="rotate(20,340,80)"/>
+          <circle cx="220" cy="180" r="3" fill="rgba(255,255,255,0.15)"/>
+          <circle cx="500" cy="170" r="2" fill="rgba(255,255,255,0.12)"/>
+          <rect x="0" y="200" width="720" height="280" fill="url(#fade2)"/>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(22,163,74,.9)">3:2 比例</span><span class="cap" style="background:rgba(22,163,74,.9)">暖色渐变</span><span class="cap" style="background:rgba(22,163,74,.9)">底部自然过渡</span></div>
+      </div>
+
+      <!-- 合规 3 — 科技 -->
+      <div class="hero-box good">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f2027"/><stop offset="50%" stop-color="#203a43"/><stop offset="100%" stop-color="#0d1b2a"/></linearGradient>
+            <linearGradient id="fade3" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#0d1b2a" stop-opacity="0"/><stop offset="35%" stop-color="#0d1b2a" stop-opacity="0"/><stop offset="75%" stop-color="#203a43" stop-opacity="0.4"/><stop offset="100%" stop-color="#0f2027" stop-opacity="0.6"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#g3)"/>
+          <!-- 科技感网格/线条 -->
+          <line x1="100" y1="60" x2="280" y2="60" stroke="rgba(0,200,255,0.15)" stroke-width="1"/>
+          <line x1="440" y1="60" x2="620" y2="60" stroke="rgba(0,200,255,0.15)" stroke-width="1"/>
+          <line x1="100" y1="120" x2="200" y2="120" stroke="rgba(0,200,255,0.1)" stroke-width="1"/>
+          <line x1="520" y1="120" x2="620" y2="120" stroke="rgba(0,200,255,0.1)" stroke-width="1"/>
+          <!-- 中心主体 -->
+          <rect x="300" y="60" width="120" height="120" rx="10" fill="none" stroke="rgba(0,200,255,0.2)" stroke-width="1"/>
+          <circle cx="360" cy="120" r="35" fill="rgba(0,200,255,0.08)"/>
+          <circle cx="360" cy="120" r="15" fill="rgba(0,200,255,0.12)"/>
+          <line x1="360" y1="60" x2="360" y2="180" stroke="rgba(0,200,255,0.1)" stroke-width="0.5"/>
+          <line x1="270" y1="120" x2="450" y2="120" stroke="rgba(0,200,255,0.1)" stroke-width="0.5"/>
+          <circle cx="270" cy="160" r="2" fill="rgba(0,200,255,0.2)"/>
+          <circle cx="450" cy="80" r="2" fill="rgba(0,200,255,0.2)"/>
+          <rect x="0" y="200" width="720" height="280" fill="url(#fade3)"/>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(22,163,74,.9)">3:2 比例</span><span class="cap" style="background:rgba(22,163,74,.9)">科技风</span><span class="cap" style="background:rgba(22,163,74,.9)">主体居中上</span></div>
+      </div>
+
+      <!-- 合规 4 — 清新 -->
+      <div class="hero-box good">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#667eea"/><stop offset="60%" stop-color="#764ba2"/><stop offset="100%" stop-color="#1a0533"/></linearGradient>
+            <linearGradient id="fade4" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#1a0533" stop-opacity="0"/><stop offset="30%" stop-color="#1a0533" stop-opacity="0"/><stop offset="70%" stop-color="#764ba2" stop-opacity="0.5"/><stop offset="100%" stop-color="#667eea" stop-opacity="0.5"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#g4)"/>
+          <ellipse cx="360" cy="120" rx="150" ry="90" fill="rgba(255,255,255,0.05)"/>
+          <ellipse cx="250" cy="100" rx="60" ry="80" fill="rgba(255,255,255,0.04)"/>
+          <ellipse cx="490" cy="130" rx="50" ry="60" fill="rgba(255,255,255,0.04)"/>
+          <circle cx="210" cy="70" r="4" fill="rgba(255,255,255,0.2)"/>
+          <circle cx="530" cy="60" r="3" fill="rgba(255,255,255,0.18)"/>
+          <circle cx="400" cy="180" r="5" fill="rgba(255,255,255,0.08)"/>
+          <rect x="0" y="200" width="720" height="280" fill="url(#fade4)"/>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(22,163,74,.9)">3:2 比例</span><span class="cap" style="background:rgba(22,163,74,.9)">紫蓝渐变</span><span class="cap" style="background:rgba(22,163,74,.9)">柔光氛围</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 3. 不合规 Hero 图 ═══ -->
+<section>
+  <div class="pair">
+    <div class="pair-label">
+      <h2>不合规 Hero 图</h2>
+      <span class="tag bad">REJECT</span>
+    </div>
+
+    <div class="hero-row">
+      <!-- 不合规 1 — 底部文字 -->
+      <div class="hero-box bad">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8eaf6"/><stop offset="100%" stop-color="#c5cae9"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#b1)"/>
+          <circle cx="360" cy="440" r="70" fill="rgba(0,0,0,0.06)"/>
+          <text x="360" y="430" text-anchor="middle" fill="#374151" font-size="20" font-weight="600" font-family="sans-serif">🎯 限时免费领取</text>
+          <text x="360" y="455" text-anchor="middle" fill="#6B7280" font-size="12" font-family="sans-serif">下载即送 500 金币</text>
+          <circle cx="360" cy="80" r="15" fill="rgba(0,0,0,0.04)"/>
+          <!-- 遮罩区标记 -->
+          <rect x="0" y="280" width="720" height="200" fill="rgba(220,38,38,0.06)"/>
+          <text x="360" y="260" text-anchor="middle" fill="#dc2626" font-size="10" font-family="sans-serif">─── 遮罩覆盖区 ───</text>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(220,38,38,.9)">文字在遮罩区</span><span class="cap" style="background:rgba(220,38,38,.9)">嵌入推广文案</span></div>
+      </div>
+
+      <!-- 不合规 2 — 视觉重心在底部 -->
+      <div class="hero-box bad">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f3f4f6"/><stop offset="100%" stop-color="#e5e7eb"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#b2)"/>
+          <!-- 主体在底部 -->
+          <circle cx="360" cy="400" r="60" fill="rgba(79,110,247,0.1)"/>
+          <rect x="280" y="370" width="160" height="40" rx="8" fill="rgba(79,110,247,0.15)"/>
+          <polygon points="360,340 400,380 360,420 320,380" fill="rgba(79,110,247,0.08)"/>
+          <!-- 上面几乎没有东西 -->
+          <circle cx="360" cy="50" r="10" fill="rgba(0,0,0,0.03)"/>
+          <rect x="0" y="280" width="720" height="200" fill="rgba(220,38,38,0.06)"/>
+          <text x="360" y="260" text-anchor="middle" fill="#dc2626" font-size="10" font-family="sans-serif">─── 遮罩覆盖区 ───</text>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(220,38,38,.9)">主体在底部</span><span class="cap" style="background:rgba(220,38,38,.9)">上线被遮罩盖住</span></div>
+      </div>
+
+      <!-- 不合规 3 — 比例错误 -->
+      <div class="hero-box bad">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#b3)"/>
+          <!-- 模拟 1:1 原图区域 — 左右被 cover 裁切 -->
+          <rect x="120" y="0" width="480" height="480" fill="rgba(255,255,255,0.1)"/>
+          <circle cx="360" cy="240" r="100" fill="rgba(0,0,0,0.06)"/>
+          <text x="360" y="150" text-anchor="middle" fill="#92400E" font-size="12" font-weight="600" font-family="sans-serif">1:1 原图核心内容</text>
+          <text x="360" y="170" text-anchor="middle" fill="#92400E" font-size="10" font-family="sans-serif">左右被 cover 裁切</text>
+          <!-- 裁切线 -->
+          <line x1="120" y1="0" x2="120" y2="480" stroke="#dc2626" stroke-width="1" stroke-dasharray="6,3"/>
+          <line x1="600" y1="0" x2="600" y2="480" stroke="#dc2626" stroke-width="1" stroke-dasharray="6,3"/>
+          <text x="60" y="240" fill="#dc2626" font-size="9" font-family="sans-serif">裁切</text>
+          <text x="620" y="240" fill="#dc2626" font-size="9" font-family="sans-serif">裁切</text>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(220,38,38,.9)">1:1 非标比例</span><span class="cap" style="background:rgba(220,38,38,.9)">cover 裁切丢失</span></div>
+      </div>
+
+      <!-- 不合规 4 — 文字水印 -->
+      <div class="hero-box bad">
+        <svg width="100%" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="b4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e3a5f"/><stop offset="100%" stop-color="#0d1b2a"/></linearGradient>
+          </defs>
+          <rect width="720" height="480" fill="url(#b4)"/>
+          <circle cx="360" cy="130" r="80" fill="rgba(255,255,255,0.06)"/>
+          <circle cx="360" cy="130" r="50" fill="rgba(255,255,255,0.04)"/>
+          <circle cx="200" cy="80" r="3" fill="rgba(255,255,255,0.15)"/>
+          <circle cx="500" cy="100" r="2" fill="rgba(255,255,255,0.12)"/>
+          <!-- 水印 -->
+          <text x="360" y="250" text-anchor="middle" fill="rgba(255,255,255,0.15)" font-size="36" font-weight="600" font-family="sans-serif">© 某某图库</text>
+          <text x="690" y="465" text-anchor="end" fill="rgba(255,255,255,0.12)" font-size="10" font-family="sans-serif">来源: example.com</text>
+        </svg>
+        <div class="caption"><span class="cap" style="background:rgba(220,38,38,.9)">带版权水印</span><span class="cap" style="background:rgba(220,38,38,.9)">来源标注</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 4. 检查清单 ═══ -->
+<section>
+  <div class="sec-title"><span class="n">4</span>交付前自检</div>
+  <div class="cols">
+    <div class="card" style="background:#f0fdf4;border-color:#bbf7d0">
+      <h3 style="color:#16a34a">通过标准</h3>
+      <table class="tbl">
+        <tr><td>尺寸</td><td>1536 × 1024 px</td></tr>
+        <tr><td>比例</td><td>3 : 2</td></tr>
+        <tr><td>体积</td><td>≤ 200 KB</td></tr>
+        <tr><td>格式</td><td>JPG 或 WebP</td></tr>
+        <tr><td>视觉重心</td><td>上半 60% 区域</td></tr>
+        <tr><td>底部</td><td>纯背景 / 暗色过渡</td></tr>
+        <tr><td>嵌入文字</td><td>无</td></tr>
+        <tr><td>水印</td><td>无</td></tr>
+      </table>
+    </div>
+    <div class="card" style="background:#fef2f2;border-color:#fecaca">
+      <h3 style="color:#dc2626">常见驳回原因</h3>
+      <table class="tbl">
+        <tr><td>文字/Logo 在底部</td><td>上线被遮罩盖住</td></tr>
+        <tr><td>非 3:2 比例</td><td>cover 裁切后内容丢失</td></tr>
+        <tr><td>超过 200KB</td><td>首屏加载慢</td></tr>
+        <tr><td>PNG 格式</td><td>体积过大</td></tr>
+        <tr><td>嵌入推广文案</td><td>与卡片代码渲染冲突</td></tr>
+        <tr><td>带图库水印</td><td>版权合规问题</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+</div>
+
+</body>
+</html>

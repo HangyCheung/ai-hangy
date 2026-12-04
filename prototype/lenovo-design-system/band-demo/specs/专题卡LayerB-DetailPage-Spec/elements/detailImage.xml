@@ -1,0 +1,38 @@
+<!--
+  16:9 配图 Spec
+  ─────────────────────────────────
+  位置：内容区随机穿插，作为 section 内的一个 block
+  使用 aspect-ratio 保持比例，等比缩放
+  
+  使用：DetailBlock { kind: 'image', src: '...', alt: '...' }
+-->
+<element id="detailImage" name="16:9配图" version="1.0">
+  <description>
+    文章内嵌配图，保持 16:9 长宽比，border-radius 20px。
+    使用 CSS aspect-ratio 天然等比缩放，不设 max-height 限制。
+  </description>
+
+  <container css-class="detailImage">
+    <prop name="width" value="100%"/>
+    <prop name="aspect-ratio" value="16 / 9"/>
+    <prop name="border-radius" value="20px"/>
+    <prop name="border" value="1px solid rgba(0,0,0,0.05)"/>
+    <prop name="dark:border" value="1px solid rgba(255,255,255,0.05)"/>
+    <prop name="overflow" value="hidden"/>
+  </container>
+
+  <inner css-selector=".detailImage img">
+    <prop name="display" value="block"/>
+    <prop name="width" value="100%"/>
+    <prop name="height" value="100%"/>
+    <prop name="object-fit" value="cover"/>
+  </inner>
+
+  <html>
+    <![CDATA[
+<div class="detailImage">
+  <img src="[wallpaper-pool-url]" alt="配图描述" />
+</div>
+    ]]>
+  </html>
+</element>

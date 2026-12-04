@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>专题卡 Layer B — 高精度还原参考页</title>
+<style>
+  /* ── 全局 reset ── */
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; }
+
+  /* ── Design Tokens ── */
+  :root {
+    --font-body: 'PingFang SC', -apple-system, sans-serif;
+    --color-text-heading: #191919;
+    --color-text-body: #666666;
+    --color-text-tertiary: #999;
+    --color-bg-body: #ffffff;
+    --color-bg-appList: #f5f7fb;
+    --color-bg-tag: rgba(0,0,0,0.05);
+    --color-border: rgba(0,0,0,0.05);
+    --color-brand-green: #19cb81;
+    --color-brand-green-light: rgba(0,188,83,0.1);
+    --color-separator: rgba(0,0,0,0.05);
+  }
+
+  [data-theme='dark'] {
+    --color-text-heading: #e0e0f0;
+    --color-text-body: rgba(224,224,240,0.6);
+    --color-text-tertiary: rgba(224,224,240,0.6);
+    --color-bg-body: #222433;
+    --color-bg-appList: #2a2b3d;
+    --color-bg-tag: rgba(255,255,255,0.06);
+    --color-border: rgba(255,255,255,0.05);
+    --color-separator: rgba(255,255,255,0.05);
+  }
+
+  /* ── Body Container ── */
+  .body {
+    background: var(--color-bg-body);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--color-text-body);
+    padding-bottom: 180px;
+    max-width: 600px;
+    margin: 0 auto;
+    min-height: 100vh;
+  }
+
+  /* ── 前言模块 ── */
+  .preface {
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tag {
+    font-family: var(--font-body);
+    background: var(--color-bg-tag);
+    border: 0.5px solid var(--color-border);
+    border-radius: 8px;
+    padding: 3px 6px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: normal;
+    color: var(--color-text-tertiary);
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .prefaceText {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--color-text-body);
+  }
+
+  .separator {
+    height: 0;
+    margin: 0 16px;
+    border-top: 1px solid var(--color-separator);
+  }
+
+  /* ── 内容模块 ── */
+  .content {
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* ── 标题 ── */
+  .h1 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--color-text-heading);
+    margin: 0;
+  }
+
+  .h2 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--color-text-heading);
+    margin: 0;
+  }
+
+  /* ── 正文 ── */
+  .paragraph {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--color-text-body);
+    margin: 0;
+  }
+
+  .bold { font-weight: 600; }
+
+  /* ── 无序列表 ── */
+  .unorderedList {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .unorderedItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding-left: 22px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--color-text-body);
+  }
+
+  .unorderedBullet {
+    width: 14px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-left: -22px;
+  }
+
+  .bulletDot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--color-text-body);
+  }
+
+  /* ── 16:9 配图 ── */
+  .detailImage {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 20px;
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+  }
+
+  .detailImage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* ── 单应用 ── */
+  .appListContainer {
+    background: var(--color-bg-appList);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .singleAppWrap { padding: 8px 12px; }
+
+  .rankingListItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 0;
+  }
+
+  .iconBadge {
+    width: 50px; height: 50px;
+    border-radius: 14px;
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .iconBadge img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .rankingListText {
+    flex: 1; min-width: 0;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .rankingTextGroup { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+  .rankingItemTitle {
+    font-size: 16px; font-weight: 600; line-height: normal;
+    color: var(--color-text-heading);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+
+  .rankingItemSubtitle {
+    font-size: 12px; font-weight: 600; line-height: normal;
+    color: var(--color-text-body);
+    opacity: 0.8;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+
+  .actionButton {
+    flex-shrink: 0;
+    height: 26px; padding: 3px 12px;
+    border-radius: 100px; border: none;
+    background: var(--color-brand-green-light);
+    font-size: 12px; font-weight: 600;
+    color: #00bc53; cursor: pointer; white-space: nowrap;
+  }
+
+  /* ── 多应用 ── */
+  .multiAppList {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .multiAppList .rankingListItem + .rankingListItem { margin-top: 4px; }
+
+  /* ── 底部独立应用 ── */
+  .bottomAppWrap {
+    padding: 20px 16px;
+  }
+
+  .bottomAppCard {
+    background: var(--color-bg-appList);
+    border-radius: 20px;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .bottomAppIcon {
+    width: 80px; height: 80px;
+    border-radius: 20px;
+    border: 1px solid var(--color-border);
+    overflow: hidden; flex-shrink: 0;
+  }
+
+  .bottomAppIcon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .bottomAppInfo {
+    display: flex; flex-direction: column; gap: 4px;
+    align-items: center; text-align: center; width: 100%;
+  }
+
+  .bottomAppTitle {
+    font-size: 18px; font-weight: 600; line-height: normal;
+    color: rgba(0,0,0,0.85);
+  }
+
+  [data-theme='dark'] .bottomAppTitle { color: var(--color-text-heading); }
+
+  .bottomAppDesc {
+    font-size: 12px; font-weight: 600; line-height: normal;
+    color: rgba(0,0,0,0.45);
+  }
+
+  [data-theme='dark'] .bottomAppDesc { color: rgba(224,224,240,0.45); }
+
+  .bottomAppActions {
+    padding: 0 20px; width: 100%; box-sizing: border-box;
+  }
+
+  .bottomAppButton {
+    display: flex; align-items: center; justify-content: center; gap: 4px;
+    width: 100%; height: 48px; border: none; border-radius: 24px;
+    background: var(--color-brand-green);
+    font-size: 16px; font-weight: 600; color: #fff; cursor: pointer;
+  }
+
+  /* ── 底部导航栏 ── */
+  .bottomBar {
+    height: 64px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 24px 16px;
+    background: var(--color-bg-body);
+    flex-shrink: 0;
+  }
+
+  .bottomBarItem {
+    display: flex; gap: 6px; align-items: center; justify-content: center;
+    opacity: 0.6;
+  }
+
+  .bottomBarItem svg { width: 16px; height: 16px; }
+
+  .bottomBarLabel {
+    font-family: var(--font-body);
+    font-size: 12px; font-weight: 600; line-height: normal;
+    color: var(--color-text-heading); white-space: nowrap;
+  }
+
+  /* ── 浮层应用卡片 ── */
+  .floatingAppCard {
+    position: absolute;
+    bottom: 84px; left: 16px; right: 16px; height: 74px;
+    padding: 12px; border-radius: 20px;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px);
+    box-shadow: 0 4px 17px 0 rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    z-index: 5;
+  }
+
+  .floatingAppCard.hidden {
+    transform: translateY(120px); opacity: 0; pointer-events: none;
+  }
+
+  [data-theme='dark'] .floatingAppCard { background: rgba(34,36,51,0.8); }
+
+  .floatingContent {
+    display: flex; align-items: center; justify-content: space-between; height: 100%;
+  }
+
+  .floatingLeft { display: flex; gap: 12px; align-items: center; }
+
+  .floatingIcon {
+    width: 50px; height: 50px; border-radius: 14px; border: 1px solid var(--color-border);
+    overflow: hidden; flex-shrink: 0;
+  }
+
+  .floatingIcon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .floatingInfo { display: flex; flex-direction: column; gap: 4px; }
+
+  .floatingTitle { font-size: 16px; font-weight: 600; line-height: normal; color: var(--color-text-heading); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .floatingSubtitle { font-size: 12px; font-weight: 600; line-height: normal; color: var(--color-text-body); opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .floatingButton {
+    display: flex; align-items: center; justify-content: center;
+    width: 60px; height: 26px; padding: 3px 0;
+    border: none; border-radius: 100px; background: var(--color-brand-green);
+    font-size: 12px; font-weight: 600; color: #fff; cursor: pointer;
+    white-space: nowrap; flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="body">
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- 前言模块                                                              -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <div class="preface">
+    <!-- 标签 - gap 8px, 至少1个 -->
+    <div class="tags">
+      <span class="tag">小编精选</span>
+      <span class="tag">学习工具</span>
+      <span class="tag">自我提升</span>
+    </div>
+
+    <!-- 前言正文 (≤100字, 支持加粗) -->
+    <p class="prefaceText">
+      校园生活节奏快，碎片时间多。我们挑选了12款<span class="bold">真正能帮你高效自我提升</span>的工具与内容应用，覆盖学习、记录、阅读、社交。
+    </p>
+  </div>
+
+  <!-- 分割线 margin 0 16px -->
+  <div class="separator"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- 内容模块 — sections 自动分组 (h1/h2/multiApp 开启新section)        -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <div class="content">
+
+    <!-- Section 1: h1 → 正文 -->
+    <div class="section">
+      <h2 class="h1">校园自我提升指南</h2>
+      <p class="paragraph">
+        高质量问答社区，涵盖科技、商业、人文、心理学等领域。海量<span class="bold">优质内容</span>等你发现。
+      </p>
+    </div>
+
+    <!-- Section 2: h2 → 正文 → 无序列表 → 单应用 -->
+    <div class="section">
+      <h2 class="h2">知识社区</h2>
+      <p class="paragraph">
+        涵盖科技、商业、人文、心理学等领域，海量优质内容等你发现。每天精选深度阅读，行业大咖专栏与互动问答助你拓展认知边界。
+      </p>
+
+      <!-- 无序列表：缩进22px, 项间距4px -->
+      <ul class="unorderedList">
+        <li class="unorderedItem">
+          <span class="unorderedBullet"><span class="bulletDot"></span></span>
+          每日精选深度阅读内容
+        </li>
+        <li class="unorderedItem">
+          <span class="unorderedBullet"><span class="bulletDot"></span></span>
+          行业大咖独家专栏
+        </li>
+        <li class="unorderedItem">
+          <span class="unorderedBullet"><span class="bulletDot"></span></span>
+          互动问答激发思考
+        </li>
+      </ul>
+
+      <!-- 单应用：外层 bg #f5f7fb, rounded 20px, padding 8px 12px -->
+      <div class="appListContainer singleAppWrap">
+        <div class="rankingListItem">
+          <div class="iconBadge"><img src="about:blank" alt="app" width="50" height="50"></div>
+          <div class="rankingListText">
+            <div class="rankingTextGroup">
+              <span class="rankingItemTitle">知乎</span>
+              <span class="rankingItemSubtitle">高质量问答社区</span>
+            </div>
+            <button class="actionButton">安装</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: h2 → 正文 → 图片 → 正文 -->
+    <div class="section">
+      <h2 class="h2">效率笔记</h2>
+      <p class="paragraph">
+        全能型笔记工具，支持<span class="bold">Markdown</span>、代码块、表格等多种格式，知识管理从未如此简单。
+      </p>
+
+      <!-- 16:9 配图 -->
+      <div class="detailImage">
+        <img src="about:blank" alt="配图">
+      </div>
+
+      <p class="paragraph">
+        搭配云端同步功能，手机与电脑无缝衔接。无论是课堂笔记、读书摘录还是灵感捕捉，都能快速记录、高效检索。
+      </p>
+    </div>
+
+    <!-- Section 4: h2 → 正文 -->
+    <div class="section">
+      <h2 class="h2">阅读工具</h2>
+      <p class="paragraph">
+        精选阅读类应用助你在碎片时间也能完成深度阅读，培养良好阅读习惯。
+      </p>
+    </div>
+
+    <!-- Section 5: multiApp 独立section → 正文 -->
+    <div class="section">
+      <!-- 多应用：无背景, gap 4px, 每条复用 RankingItem -->
+      <div class="multiAppList">
+        <div class="rankingListItem">
+          <div class="iconBadge"><img src="about:blank" alt="app"></div>
+          <div class="rankingListText">
+            <div class="rankingTextGroup">
+              <span class="rankingItemTitle">微博</span>
+              <span class="rankingItemSubtitle">热点资讯随时追</span>
+            </div>
+            <button class="actionButton">安装</button>
+          </div>
+        </div>
+        <div class="rankingListItem">
+          <div class="iconBadge"><img src="about:blank" alt="app"></div>
+          <div class="rankingListText">
+            <div class="rankingTextGroup">
+              <span class="rankingItemTitle">支付宝</span>
+              <span class="rankingItemSubtitle">支付、理财与服务</span>
+            </div>
+            <button class="actionButton">安装</button>
+          </div>
+        </div>
+        <div class="rankingListItem">
+          <div class="iconBadge"><img src="about:blank" alt="app"></div>
+          <div class="rankingListText">
+            <div class="rankingTextGroup">
+              <span class="rankingItemTitle">美团</span>
+              <span class="rankingItemSubtitle">吃喝玩乐全都有</span>
+            </div>
+            <button class="actionButton">安装</button>
+          </div>
+        </div>
+        <div class="rankingListItem">
+          <div class="iconBadge"><img src="about:blank" alt="app"></div>
+          <div class="rankingListText">
+            <div class="rankingTextGroup">
+              <span class="rankingItemTitle">哔哩哔哩</span>
+              <span class="rankingItemSubtitle">年轻人的视频社区</span>
+            </div>
+            <button class="actionButton">安装</button>
+          </div>
+        </div>
+        <div class="rankingListItem">
+          <div class="iconBadge"><img src="about:blank" alt="app"></div>
+          <div class="rankingListText">
+            <div class="rankingTextGroup">
+              <span class="rankingItemTitle">知乎日报</span>
+              <span class="rankingItemSubtitle">精选每日深度阅读</span>
+            </div>
+            <button class="actionButton">安装</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="paragraph">
+        以上推荐覆盖了从学习笔记到知识获取的全流程。希望这些工具能成为你校园生活中的得力助手，让自我提升之路更加顺畅高效。
+      </p>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- 底部独立应用卡片                                                      -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <div class="bottomAppWrap">
+    <div class="bottomAppCard">
+      <div class="bottomAppIcon">
+        <img src="about:blank" alt="汽车之家">
+      </div>
+      <div class="bottomAppInfo">
+        <span class="bottomAppTitle">汽车之家</span>
+        <span class="bottomAppDesc">买车查价不踩坑</span>
+      </div>
+      <div class="bottomAppActions">
+        <button class="bottomAppButton">安装</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- 底部固定导航栏                                                        -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <div class="bottomBar">
+    <div class="bottomBarItem">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M8 2L10 6L14 6.5L11 9.5L12 13.5L8 11L4 13.5L5 9.5L2 6.5L6 6L8 2Z" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span class="bottomBarLabel">分享</span>
+    </div>
+    <div class="bottomBarItem">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M8 13.5C7.5 11 5 9.5 3 9.5C2 9.5 1.5 10 2 11C2.5 12 4.5 14 8 14C11.5 14 13.5 12 14 11C14.5 10 14 9.5 13 9.5C11 9.5 8.5 11 8 13.5Z" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span class="bottomBarLabel">43</span>
+    </div>
+    <div class="bottomBarItem">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M8 2L10 6L14 6.5L11 9.5L12 13.5L8 11L4 13.5L5 9.5L2 6.5L6 6L8 2Z" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span class="bottomBarLabel">68</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// Theme toggle demo
+let dark = false;
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'd') {
+    dark = !dark;
+    document.documentElement.dataset.theme = dark ? 'dark' : '';
+  }
+});
+console.log('Press "D" to toggle dark/light theme');
+</script>
+</body>
+</html>

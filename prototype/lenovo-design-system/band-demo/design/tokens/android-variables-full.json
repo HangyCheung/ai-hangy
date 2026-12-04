@@ -1,0 +1,4923 @@
+{
+  "schemaVersion": 1,
+  "lastModified": "2026-04-03T04:46:02.763Z",
+  "collections": [
+    {
+      "id": "VariableCollectionId:3:845",
+      "name": "颜色",
+      "defaultModeId": "3:0",
+      "modes": [
+        {
+          "name": "亮模式",
+          "modeId": "3:0"
+        },
+        {
+          "name": "暗模式",
+          "modeId": "560:0"
+        }
+      ],
+      "variables": [
+        {
+          "id": "VariableID:3:846",
+          "name": "颜色/背景/背景",
+          "key": "b78614238fdf1923a943a4ceb22610f9cc58e700",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19267"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1784:26075",
+          "name": "颜色/背景/背景透明0",
+          "key": "f6808a2b294c71d0536ed60c6e8d0dc6c4a0f689",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0
+            },
+            "560:0": {
+              "r": 0.0549,
+              "g": 0.0667,
+              "b": 0.1216,
+              "a": 0
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1440:20004",
+          "name": "颜色/背景/新手引导背景 100",
+          "key": "f885aa9bd251dc646f4a94b986e8b30588f7ca45",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1440:20008"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19267"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1440:20774",
+          "name": "颜色/背景/新手引导背景 0",
+          "key": "e46662f9753be31206b60e29ca0c50fc70a3f70a",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.9608,
+              "g": 0.9686,
+              "b": 0.9843,
+              "a": 0
+            },
+            "560:0": {
+              "r": 0.0549,
+              "g": 0.0667,
+              "b": 0.1216,
+              "a": 0
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9217",
+          "name": "颜色/文字icon/异色/1级",
+          "key": "45bcbead1a1ad934b3695b074963515b1f0738e8",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19254"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19271"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9219",
+          "name": "颜色/文字icon/异色/2级",
+          "key": "95aff93e0ee0f33fd8b1fdedab3d4faa56d77ac5",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19256"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19272"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9220",
+          "name": "颜色/文字icon/异色/3级",
+          "key": "e464a09e53b407dc851fae1d9df7c642f0b3d9ce",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19257"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19276"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1780:23727",
+          "name": "颜色/文字icon/异色/4级",
+          "key": "4752eabc7dbc9e6be30f3d4c19a647504965f426",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1780:23723"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19276"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9225",
+          "name": "颜色/文字icon/同色/常规",
+          "key": "c94c6d8b1291864e6823b126a3363c599148e7fe",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19250"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19250"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1262:22275",
+          "name": "颜色/文字icon/同色/底部导航",
+          "key": "38c85116852fba6a92c9cc6d42ccd6d566922786",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1262:22271"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1262:22271"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9226",
+          "name": "颜色/文字icon/同色/小游戏",
+          "key": "8394ce9d59fad1e6c664fbd69a942b9f92034e70",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19281"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19281"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9227",
+          "name": "颜色/文字icon/同色/预约",
+          "key": "f5e33d7b19fafc9f94bcbcb1b30522cdecff83dc",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19306"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19306"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:433:15839",
+          "name": "颜色/文字icon/同色/更新",
+          "key": "a607104e484ec15866c0a1c3711f4ce7404bbbfe",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19298"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19298"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:20132",
+          "name": "颜色/文字icon/同色/会员金",
+          "key": "17a20e35c3aac2e1977635162ad8e0581bc396b4",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19279"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19279"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:560:31874",
+          "name": "颜色/文字icon/异色/下载中文字",
+          "key": "0eea81c3065d0f9bc17f39050acc524b458b7e42",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19249"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:560:31875",
+          "name": "颜色/文字icon/异色/反色白",
+          "key": "25ad05034a2607205e7578b32fdeaa299f455e98",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19267"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1440:20790",
+          "name": "颜色/文字icon/异色/反色黑1",
+          "key": "0730faa90f362c292f92ad29d0695847ba03e64f",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19254"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1440:20794",
+          "name": "颜色/文字icon/异色/禁用",
+          "key": "b4bedf1f175d235549b32454707ebdf9fd78b432",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1500:8077"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19276"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:18501",
+          "name": "颜色/文字icon/同色/白",
+          "key": "fef1af01eeea9d11c56d6a56c891624b9de3f57d",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:19545",
+          "name": "颜色/文字icon/同色/白 50",
+          "key": "42b8b29a23fe4041c7c339cd1138af7d696e2de4",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19263"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19263"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:603:14452",
+          "name": "颜色/文字icon/同色/白 80",
+          "key": "bce77d4bfabd83ec7392fef9d378711c50e374aa",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:603:14448"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:603:14448"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:19549",
+          "name": "颜色/文字icon/同色/黑 40",
+          "key": "5eb5158c5dbcf128c5999e42f0cfa98b552d3b19",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19255"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19255"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19437",
+          "name": "颜色/文字icon/同色/黑",
+          "key": "933a44977a56ccab1a88d671a9c30af323cef837",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19254"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19254"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:605:16504",
+          "name": "颜色/文字icon/同色/灰",
+          "key": "2b3bae50a41e98adca39ccd5035164e710996181",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19257"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19257"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1121:40937",
+          "name": "颜色/文字icon/同色/灰蓝",
+          "key": "23ce5d994f14f6adf8054904db5c57bb4efdc603",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1121:40933"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1121:40933"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1121:40941",
+          "name": "颜色/文字icon/同色/灰蓝 60",
+          "key": "263f92742ea823509cf717a54ea7ad7590166017",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1121:40929"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1121:40929"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:560:31880",
+          "name": "颜色/按钮/默认",
+          "key": "3e19ef442b3c215e4536581fe3954940f1b8df20",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19250"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19250"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:74:8845",
+          "name": "颜色/按钮/下载中",
+          "key": "80b02f8443a318165c7b7ab31d84b65b62b2601b",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19251"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19251"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9231",
+          "name": "颜色/按钮/常规",
+          "key": "45c3f58ed9905cbbdfdc2364b927aa64065c2ab9",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19253"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19253"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9232",
+          "name": "颜色/按钮/小游戏",
+          "key": "caf437053e10da2d88a5e0c4671bde313b2f08e2",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19285"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19285"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:56:9233",
+          "name": "颜色/按钮/预约",
+          "key": "473e12e4a3885d9726586e3648333bab2d7ac449",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19310"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19310"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:560:31876",
+          "name": "颜色/按钮/Tap",
+          "key": "86e92d612cb25e9fc7b59c5c2a9130f06f3afc7b",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19269"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1066:19960",
+          "name": "颜色/按钮/更多",
+          "key": "9eb14f57dd3210a2413be17db9aded92bb07d0bc",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1066:19955"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1066:19955"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1509:10098",
+          "name": "颜色/按钮/禁用",
+          "key": "1eacc793dfe9389e9bf6945b3b12c1e145f8597c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19269"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:76:12004",
+          "name": "颜色/卡片/搜索框",
+          "key": "a0d477825ff59b797c03cc127a8641598d6f63ac",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            },
+            "560:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:19779",
+          "name": "颜色/卡片/应用卡",
+          "key": "aaf4a2be9fedc2c889c96f1eccf8355fc612e7d0",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:605:20478"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:622:15505",
+          "name": "颜色/卡片/应用卡渐变80",
+          "key": "d1a30ef713b571ee08d535b6052dae96f525b56d",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.8
+            },
+            "560:0": {
+              "r": 0.1333,
+              "g": 0.1412,
+              "b": 0.2,
+              "a": 0.8
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18288",
+          "name": "颜色/标签/金标文字",
+          "key": "a7751ec241e4618416b9d39b5737b5827284615e",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19350"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19350"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19387",
+          "name": "颜色/标签/金标填充",
+          "key": "024af05a95038b72625e3a2a4ac3a58bace25a0a",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19354"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19354"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19390",
+          "name": "颜色/标签/金标描边",
+          "key": "98acb151378afe7db95358203b76c6d02580d3df",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19357"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19357"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:22786",
+          "name": "颜色/标签/签名文字",
+          "key": "bd3978c7965d27f49df17a743b36cb9f6937072c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19290"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19290"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19394",
+          "name": "颜色/标签/签名填充",
+          "key": "c74542222d4f869bf5b4ce2f82e27b509ed4210c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19294"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19294"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19397",
+          "name": "颜色/标签/签名描边",
+          "key": "9ef7aa5aa6efc78c664f92f0f36d548d8f476702",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19297"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19297"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:22787",
+          "name": "颜色/标签/审核文本",
+          "key": "bfa6f0fbfdd4b08ed9d0825e01a570aba04ea1e4",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:56:9225"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:56:9225"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19408",
+          "name": "颜色/标签/审核填充",
+          "key": "1558db875ab7d2fa9f97280245893cc6ce820136",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19252"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19252"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19411",
+          "name": "颜色/标签/审核描边",
+          "key": "30ad03e42d7a61b2a15d11077ab1ce359c1a7bbb",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19253"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19253"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:22788",
+          "name": "颜色/标签/审核大牌应用",
+          "key": "41786ca4a56e4dfd68b3b742b3dd5c0f61e05cea",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19272"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19272"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:22789",
+          "name": "颜色/标签/风险文字",
+          "key": "cfbc44d360b8cdc1e314d465b8e718f33998b763",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19298"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19298"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19401",
+          "name": "颜色/标签/风险填充",
+          "key": "77619d9e97a026efaab3cc00afe2a065fe3f3d66",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19302"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19302"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19404",
+          "name": "颜色/标签/风险描边",
+          "key": "3dec7595ae755ddaed40b532f0d19a24dc128f46",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19305"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19305"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19427",
+          "name": "颜色/标签/备案文本",
+          "key": "6764659cbcd93b712344649e49dc8743d8bb8a9c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19254"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:56:9217"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:578:19426",
+          "name": "颜色/标签/备案填充描边",
+          "key": "669279342b0e2efb61a3a54bf48c4489520a26e1",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18272",
+          "name": "颜色/角标/礼包 主",
+          "key": "53af7485dfadee945122aab6bf6f9bbc100a941d",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19278"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19278"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18276",
+          "name": "颜色/角标/礼包 次",
+          "key": "553ec78f785cde437398e438dfd12cbcf4a32548",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19277"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19277"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18277",
+          "name": "颜色/角标/首发 主",
+          "key": "a6c926cd8fa968730cceae954bb52af26c49976b",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19281"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19281"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18278",
+          "name": "颜色/角标/首发 次",
+          "key": "df72d7d8a70ece4b2418aa9250689d819f5b1100",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19280"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19280"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:73:9011",
+          "name": "颜色/描边/外边框",
+          "key": "f483d8a7c83b6cedfea867b508d2ea420e80b594",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19266"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:622:14977",
+          "name": "颜色/描边/卡片",
+          "key": "491daeb35cffefd4d05d2203899bc81f09ab8981",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19258"
+            },
+            "560:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18363",
+          "name": "颜色/描边/白50",
+          "key": "a64e6a9276b976ff0c92c781e9a99df9e747251f",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19263"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19263"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1066:19964",
+          "name": "颜色/描边/icon白5",
+          "key": "ce41b2f1ddde56366fce6a2d8a65ff69511225c9",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19266"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19266"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18364",
+          "name": "颜色/toast/背景",
+          "key": "e6bc475dd4aeafe3e96e44b28b09327752cf874b",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19255"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19270"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:572:20139",
+          "name": "颜色/遮罩/遮罩 70",
+          "key": "04a73d475707a30af60de65ebcf6ae6169042f3e",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19255"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19255"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1066:19951",
+          "name": "颜色/遮罩/遮罩 30",
+          "key": "185e251972bfe696faa857de87de30b9be449b1b",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1066:19947"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1066:19947"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:608:16415",
+          "name": "颜色/CTA弹窗/底色",
+          "key": "cca8672e32618758508d801737b96e9aa97828a5",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.9882,
+              "g": 0.9882,
+              "b": 1,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.1804,
+              "g": 0.1922,
+              "b": 0.2,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1724:3350",
+          "name": "颜色/noti phone/背景",
+          "key": "868aefff6ad21dcfd9a17519fade4649ef6bda4a",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.2118,
+              "g": 0.2235,
+              "b": 0.251,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1724:3351",
+          "name": "颜色/noti phone/一级文本",
+          "key": "15fd53c536e9081176785aa43e1627fad555a531",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.0863,
+              "g": 0.1098,
+              "b": 0.1529,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.9451,
+              "g": 0.9333,
+              "b": 0.9216,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1724:3355",
+          "name": "颜色/noti phone/二级文本",
+          "key": "319d420b606109c76b94fda2b4d5107503515c97",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.2706,
+              "g": 0.2745,
+              "b": 0.2863,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.8706,
+              "g": 0.851,
+              "b": 0.8314,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1724:3359",
+          "name": "颜色/noti phone/icon",
+          "key": "16b1571b016de9caf063bee6cd2db85d1714792c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.2706,
+              "g": 0.2745,
+              "b": 0.2863,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.8706,
+              "g": 0.851,
+              "b": 0.8314,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1724:4458",
+          "name": "颜色/noti phone/进度条",
+          "key": "9addcd4b545a53370aa535c0c51349873bd7d194",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.05
+            },
+            "560:0": {
+              "r": 0.9451,
+              "g": 0.9333,
+              "b": 0.9216,
+              "a": 0.05
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:1724:4462",
+          "name": "颜色/noti phone/缺省",
+          "key": "7eed616b9492576374aabefb49658eb2c3b95a15",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.9294,
+              "g": 0.9294,
+              "b": 0.9294,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.2471,
+              "g": 0.2588,
+              "b": 0.2863,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:608:16416",
+          "name": "颜色/CTA弹窗/副文本",
+          "key": "1c503309878a4cc2506df40107ae42919033f201",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.2627,
+              "g": 0.2784,
+              "b": 0.3059,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.7647,
+              "g": 0.7765,
+              "b": 0.8118,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:608:16420",
+          "name": "颜色/CTA弹窗/主文本",
+          "key": "c9e053bba7be0aa090283d1a6768842aa8ab07f0",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.102,
+              "g": 0.1098,
+              "b": 0.1176,
+              "a": 1
+            },
+            "560:0": {
+              "r": 0.9451,
+              "g": 0.9412,
+              "b": 0.9569,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:608:16424",
+          "name": "颜色/CTA弹窗/置灰文本",
+          "key": "a5df0e032ed169e6e2100359c411a2e311cbb510",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "r": 0.102,
+              "g": 0.1098,
+              "b": 0.1176,
+              "a": 0.38
+            },
+            "560:0": {
+              "r": 0.9451,
+              "g": 0.9412,
+              "b": 0.9569,
+              "a": 0.38
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        },
+        {
+          "id": "VariableID:561:18371",
+          "name": "颜色/toast/文字",
+          "key": "8c774694591c88be477cefd57793744ffb891f44",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "3:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19259"
+            },
+            "560:0": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:577:19271"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:3:845"
+        }
+      ]
+    },
+    {
+      "id": "VariableCollectionId:577:19248",
+      "name": "基础(已隐藏)",
+      "defaultModeId": "577:0",
+      "modes": [
+        {
+          "name": "基础数值",
+          "modeId": "577:0"
+        }
+      ],
+      "variables": [
+        {
+          "id": "VariableID:593:35766",
+          "name": "属性/1280",
+          "key": "563090681812f8d705f03c76b9feed2122ae827b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 1280
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:593:36171",
+          "name": "属性/780",
+          "key": "b2b5c8dbf0cbd705fb9cf037eb7f726684b0eb5e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 780
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:593:36935",
+          "name": "属性/740",
+          "key": "739dcdf0d136d84e792ef3142142964492fafd90",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 740
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:593:36938",
+          "name": "属性/328",
+          "key": "49373a7d59d85252f78ed7baade6ed33bd16da4c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 328
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:593:35769",
+          "name": "属性/800",
+          "key": "f88c7cda6863412b4b7c84686d83eb9e347d2fd4",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 800
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:593:35763",
+          "name": "属性/360",
+          "key": "16e3146649fcefed8e225c8419007ae156e139a5",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 360
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20562",
+          "name": "属性/100",
+          "key": "5502cb8cc59f5394a1e4bb1e02659baeec212917",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 100
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20600",
+          "name": "属性/90",
+          "key": "cbf81012e1b514f8c06c739356bffe68217c4be7",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 90
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20582",
+          "name": "属性/80",
+          "key": "22904807000318826b0489ade7e09ad4753c9fdd",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 80
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20596",
+          "name": "属性/72",
+          "key": "4c22ff1da0d5573dd213a30a39b7f4004811a0d0",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 72
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20583",
+          "name": "属性/70",
+          "key": "a54eb5efde6e2916604aa7256dbf7fe3d9d2acfc",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 70
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1129:15949",
+          "name": "属性/68",
+          "key": "008ba19f762cf5be815853c68fdc5162c20cbec7",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 68
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20578",
+          "name": "属性/60",
+          "key": "ac0b08dce653c3352dd54cce535b1d577b3b1c1d",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 60
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20587",
+          "name": "属性/54",
+          "key": "bf0ceac68f5979528e3816052ec27c9f4c501113",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 54
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:592:18938",
+          "name": "属性/50",
+          "key": "5eb63e575e3d4eb4f3298607a779ad973af1e4c0",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 50
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20591",
+          "name": "属性/48",
+          "key": "551d004daca7b8dcb8179ed432545bd5314e4b0e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 48
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:798:1979",
+          "name": "属性/44",
+          "key": "1beafda34120b615dfd101dd6f167ed507826a5a",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 44
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1129:15945",
+          "name": "属性/42",
+          "key": "4b9cee75da9b36283c4d1a196798cbcddfb473bf",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 42
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20767",
+          "name": "属性/40",
+          "key": "b0329f03c07207faeb7a2725708ef3a6df7f4166",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 40
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:599:15821",
+          "name": "属性/36",
+          "key": "d7f6a81eef45d72c64d542affc75ae33959f6822",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 36
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20601",
+          "name": "属性/32",
+          "key": "8ec7c798bd335d31709ce7256aee3da90a2864b9",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 32
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19703",
+          "name": "属性/30",
+          "key": "8fef5e90ec46f0a23575313981485629f77c7721",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 30
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1129:15941",
+          "name": "属性/28",
+          "key": "63770138fb42a5c3b0f38b36d089153d61ec2a90",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 28
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:798:1983",
+          "name": "属性/26",
+          "key": "dec7f6f2d9c003421e13f263502c99e460959cd9",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 26
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20498",
+          "name": "属性/24",
+          "key": "c97efce94a8d5b9dddfc60d667a819cf47f26dcc",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 24
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20504",
+          "name": "属性/20",
+          "key": "e08a859d9e410a356836d53117fb7ba4fbc3e09b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 20
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19705",
+          "name": "属性/18",
+          "key": "2cf5b5d3400c211f5535067e33f939e6080aa618",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 18
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19709",
+          "name": "属性/16",
+          "key": "2c429ef97ba9d7686fc6ba2fc8b9b5eaed4fda09",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 16
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19712",
+          "name": "属性/14",
+          "key": "c601665f4b3ed83c9385e2eb4b6f58f5ffd7a8ad",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 14
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19715",
+          "name": "属性/12",
+          "key": "cabe887f4abbde5e837ab63ceeb181c404bd2473",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 12
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19718",
+          "name": "属性/11",
+          "key": "273d841cb56a28c9d64b91f2b87b59247cc5319c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 11
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20508",
+          "name": "属性/10",
+          "key": "280a642ee6c8cc4c6ea5aa7324c002a01e3d40ef",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 10
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19721",
+          "name": "属性/9",
+          "key": "0b0d9a8e25a5ebb3844a7b0a0f94c812b515f907",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 9
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20446",
+          "name": "属性/8",
+          "key": "7bbbff3f21de88d8e153db8a2368e24a844f433a",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 8
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20557",
+          "name": "属性/6",
+          "key": "1d04845864d9a57b29c400f4242e9e2cfd246826",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 6
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:20561",
+          "name": "属性/4",
+          "key": "88badac08c0ba80867a539c5195af94e096f4f25",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 4
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:599:15817",
+          "name": "属性/2",
+          "key": "a40d5711f9f15738ddff94fa4cc6b11ddde1484c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "577:0": 2
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19699",
+          "name": "文字/HYQ",
+          "key": "eeabadff8fa57e0ec2afbca2fce8b5dc4dd7372d",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "577:0": "HYQiHei"
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:588:19815",
+          "name": "文字/70s",
+          "key": "4e48cd583a660c0906348442ce9732563f9a61cf",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "577:0": "70s"
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:588:19819",
+          "name": "文字/55s",
+          "key": "302bbef94bdca137a7c63bbb5ec8f8beb8ccc3fb",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "577:0": "55s"
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:587:19700",
+          "name": "文字/D-DIN",
+          "key": "de978cd1e71ebb4f1eac6bda3bfb7fb41034994a",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "577:0": "D-DIN"
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19249",
+          "name": "颜色/品牌色/绿 深",
+          "key": "2b99542ae15722b79453792deb00486bc5050375",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.0118,
+              "g": 0.5137,
+              "b": 0.2196,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19250",
+          "name": "颜色/品牌色/绿",
+          "key": "e6f377eb2c7012a3bf15b637c8d597ed7c79f7e1",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0.7373,
+              "b": 0.3255,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19251",
+          "name": "颜色/品牌色/绿 70",
+          "key": "ef6935ed1747def6c77e46809444782f1403b15e",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0.7373,
+              "b": 0.3255,
+              "a": 0.7
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19252",
+          "name": "颜色/品牌色/绿 20",
+          "key": "e491ff68e311162c56705157411b930b290bec70",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0.7373,
+              "b": 0.3255,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19253",
+          "name": "颜色/品牌色/绿 10",
+          "key": "fe4084b5d5d3c27a6f375c5138847a499090294e",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0.7373,
+              "b": 0.3255,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1262:22271",
+          "name": "颜色/品牌色/绿 新",
+          "key": "8c8748ee5252abc7884ba525066ee92d1c63f6d7",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.098,
+              "g": 0.7961,
+              "b": 0.5059,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19254",
+          "name": "颜色/中性色/黑",
+          "key": "2dea9b19cd61c96164c792f4fd92dfbd9022ecdd",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.098,
+              "g": 0.098,
+              "b": 0.098,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19277",
+          "name": "颜色/功能色/紫/角标紫 次",
+          "key": "89fc3770b7229becf4b473e17124a302771e239d",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.3412,
+              "g": 0.2196,
+              "b": 0.698,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19278",
+          "name": "颜色/功能色/紫/角标紫 主",
+          "key": "4b2d2047cca19c6a8795e21db3cf5a9b012df6ea",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.6471,
+              "g": 0.5333,
+              "b": 0.9843,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19279",
+          "name": "颜色/功能色/金/会员金",
+          "key": "2385ce7d04f1a7111b0c0d66eeb3acf982f28a34",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.6863,
+              "g": 0.4392,
+              "b": 0.1216,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19350",
+          "name": "颜色/功能色/金/标签金",
+          "key": "321dbd428979c19e3dc3c9a4872dfd9396450d69",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.7765,
+              "g": 0.7059,
+              "b": 0.4667,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19354",
+          "name": "颜色/功能色/金/标签金 20",
+          "key": "f3b6b059291dad6b18babc62105fe5f24275abb2",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.7765,
+              "g": 0.7059,
+              "b": 0.4667,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19357",
+          "name": "颜色/功能色/金/标签金 10",
+          "key": "848eeb4215885eb23860b649942f68c7055ba682",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.7765,
+              "g": 0.7059,
+              "b": 0.4667,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19280",
+          "name": "颜色/功能色/暗蓝/角标蓝 次",
+          "key": "cb3be63850ff7a36da0a00618d023ad94089bd6b",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.0824,
+              "g": 0.3647,
+              "b": 0.7451,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19290",
+          "name": "颜色/功能色/暗蓝/标签蓝",
+          "key": "403243d1832c99a0fc27cebfe00733d58817de36",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1843,
+              "g": 0.2902,
+              "b": 0.6,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19294",
+          "name": "颜色/功能色/暗蓝/标签蓝 20",
+          "key": "ed844b7f6aab6cb6b2dca1438abd7ce9146b4059",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1843,
+              "g": 0.2902,
+              "b": 0.6,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19297",
+          "name": "颜色/功能色/暗蓝/标签蓝 10",
+          "key": "795e2204cd8f1289d847871fc340a08cff8e6f9c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1843,
+              "g": 0.2902,
+              "b": 0.6,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19281",
+          "name": "颜色/辅助色/蓝/游戏蓝",
+          "key": "b7c4b90dd8fba1a461873a2a34a34ca57e9297da",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1255,
+              "g": 0.5569,
+              "b": 0.9569,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19298",
+          "name": "颜色/功能色/红/标签红",
+          "key": "8c981c21899f2186d49aef62ffdd2cdab6315579",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9725,
+              "g": 0.4078,
+              "b": 0.4078,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19285",
+          "name": "颜色/辅助色/蓝/游戏蓝 20",
+          "key": "6b519cf4c2f7c3d1a74cec8c50f440e6f7581bbb",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1255,
+              "g": 0.5569,
+              "b": 0.9569,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19302",
+          "name": "颜色/功能色/红/标签红 20",
+          "key": "867673db62390e95d87fa690535f611e76f98a24",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9725,
+              "g": 0.4078,
+              "b": 0.4078,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19305",
+          "name": "颜色/功能色/红/标签红 10",
+          "key": "e1fc9a191a2471b2b4671931cd223080f5d41f6c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9725,
+              "g": 0.4078,
+              "b": 0.4078,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19289",
+          "name": "颜色/辅助色/蓝/游戏蓝 10",
+          "key": "b67025b414e0cb8a9aa069eb34aeed54fe94d6d4",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1255,
+              "g": 0.5569,
+              "b": 0.9569,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19306",
+          "name": "颜色/辅助色/橙/预约橙",
+          "key": "43634d406805e4001c40ef913930922310ab9261",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9843,
+              "g": 0.5804,
+              "b": 0.1843,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19310",
+          "name": "颜色/辅助色/橙/预约橙 20",
+          "key": "52f20ade16d6ac277e9c5f563724cf9a1134081e",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9843,
+              "g": 0.5804,
+              "b": 0.1843,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19313",
+          "name": "颜色/辅助色/橙/预约橙 10",
+          "key": "3d66a0f947bf138081aebf047b4f931a643ace59",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9843,
+              "g": 0.5804,
+              "b": 0.1843,
+              "a": 0.1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19255",
+          "name": "颜色/中性色/黑 70",
+          "key": "fb3221f98ae5ae07052d3489c900b69935e36cfe",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.7
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1066:19947",
+          "name": "颜色/中性色/黑 30",
+          "key": "a23ea9fbb4ba4899a3745d85c8975388f9372a1f",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.3
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19258",
+          "name": "颜色/中性色/黑 5",
+          "key": "1f3d48cea438884bbc664b7c153ac7c9e84a2535",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.05
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19256",
+          "name": "颜色/中性色/灰",
+          "key": "e8c27d73611df0838968283558b7a39d16148f5c",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.4,
+              "g": 0.4,
+              "b": 0.4,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19257",
+          "name": "颜色/中性色/中灰",
+          "key": "645ade04128b4ea7cd0f4d85fd1ac7e0db11ab07",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.6,
+              "g": 0.6,
+              "b": 0.6,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1780:23723",
+          "name": "颜色/中性色/浅灰",
+          "key": "c841978ff108a125c552f714761a765fa58ff53f",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.698,
+              "g": 0.698,
+              "b": 0.698,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1500:8077",
+          "name": "颜色/中性色/弱灰",
+          "key": "9db708d6bbeb541a5bc250cdb52978e5a0a56c15",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.851,
+              "g": 0.851,
+              "b": 0.851,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19259",
+          "name": "颜色/中性色/白",
+          "key": "0973f872f3e74a60795f7bf016b60206c8aa9b86",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:603:14448",
+          "name": "颜色/中性色/白 80",
+          "key": "2256637c035cbbba779c9efa2106f64357e65d59",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.8
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19263",
+          "name": "颜色/中性色/白 50",
+          "key": "fb2b51c8b1c067b1392d18e997eb2794ad6f8a43",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.5
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1066:19955",
+          "name": "颜色/中性色/白 40",
+          "key": "6bfaa82869b9cdfc63c98c4c117edb1a3ff2e752",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.4
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1066:19959",
+          "name": "颜色/中性色/白 20",
+          "key": "f75f8e6dc50a422fd944cea11bae858a0b6638fc",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.2
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19266",
+          "name": "颜色/中性色/白 5",
+          "key": "ee7b50486debef28e45ffe90755bcf41d517c217",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.05
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1121:40933",
+          "name": "颜色/中性色/灰蓝",
+          "key": "923a2de4d72bab5b4ccf0a30babf053f57f07253",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.5373,
+              "g": 0.5725,
+              "b": 0.6078,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1121:40929",
+          "name": "颜色/中性色/灰蓝 60",
+          "key": "114a0f0510ef8c6f8efbebcf4448adf0ab81fcf1",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.5373,
+              "g": 0.5725,
+              "b": 0.6078,
+              "a": 0.6
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1440:20008",
+          "name": "颜色/中性色/背景",
+          "key": "b5312180ba19530310d1d825ff8faf874c258b12",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.9608,
+              "g": 0.9686,
+              "b": 0.9843,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19267",
+          "name": "颜色/中性色/暗模式/背景",
+          "key": "eded1488070eac516ff5dcf9fdb3c9ffd6837c06",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.0549,
+              "g": 0.0667,
+              "b": 0.1216,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19269",
+          "name": "颜色/中性色/暗模式/主卡",
+          "key": "8f70877be4839cdaa99a239876d301142d2bc2df",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1765,
+              "g": 0.1882,
+              "b": 0.2431,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19270",
+          "name": "颜色/中性色/暗模式/次卡 74",
+          "key": "6a602ffe7af933a81c608db92186d551e079365f",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1765,
+              "g": 0.1882,
+              "b": 0.2431,
+              "a": 0.74
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:605:20478",
+          "name": "颜色/中性色/暗模式/弹窗",
+          "key": "45ec73dc107b1aa9cf57881f4437b8b7c88df5fe",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.1333,
+              "g": 0.1412,
+              "b": 0.2,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19271",
+          "name": "颜色/中性色/暗模式/1级",
+          "key": "345aeaf23f07612db43c6ce4f81792ced73e136e",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.8784,
+              "g": 0.8784,
+              "b": 0.9412,
+              "a": 1
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19272",
+          "name": "颜色/中性色/暗模式/2级 60",
+          "key": "5954f3634965035c7fe2f73d64361bbf6f1a956a",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.8784,
+              "g": 0.8784,
+              "b": 0.9412,
+              "a": 0.6
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:577:19276",
+          "name": "颜色/中性色/暗模式/3级 30",
+          "key": "ba0f2db61529ef8ec483a0f86d95ef19df263e06",
+          "resolvedType": "COLOR",
+          "valuesByMode": {
+            "577:0": {
+              "r": 0.8784,
+              "g": 0.8784,
+              "b": 0.9412,
+              "a": 0.3
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        },
+        {
+          "id": "VariableID:1784:26114",
+          "name": "按钮内容",
+          "key": "41dd0001e672b47b2bcc57743da3a4c67f1ec88a",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "577:0": "String value"
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:577:19248"
+        }
+      ]
+    },
+    {
+      "id": "VariableCollectionId:587:20510",
+      "name": "属性",
+      "defaultModeId": "587:1",
+      "modes": [
+        {
+          "name": "phone",
+          "modeId": "587:1"
+        },
+        {
+          "name": "pad",
+          "modeId": "587:2"
+        }
+      ],
+      "variables": [
+        {
+          "id": "VariableID:595:19655",
+          "name": "间距/固定容器/顶部-横屏搜索最大值",
+          "key": "747860623fc5d0ecdb682a101514698d14f08fbd",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 896,
+            "587:2": 896
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20514",
+          "name": "文字/字体/文本",
+          "key": "5130174bcd35899da07e3d86ce91fd7222f841f3",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19699"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19699"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20517",
+          "name": "文字/字体/数字",
+          "key": "35eda2fd0248c00fb1bae26933b5ae993d274b63",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19700"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19700"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20513",
+          "name": "文字/字号/标题/1级标题20 30",
+          "key": "6f6aba40707c6a2b3a5dad863b8494ce6f313080",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1437:2809",
+          "name": "文字/字号/标题/特大标题26 30",
+          "key": "b6be4fef756699f4367a984d4695a01fdc78721d",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:798:1983"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20522",
+          "name": "文字/字号/标题/2级标题18 24",
+          "key": "5f8f6034bb777ad05aaf9887b21c8853bd6db541",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20525",
+          "name": "文字/字号/标题/3级标题16 24",
+          "key": "655df07036b9d5eb27d81e143dc13f27594f6052",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1424:27934",
+          "name": "文字/字号/标题/4级标题16 20",
+          "key": "27b07b9d19eb78fdec0169063ad59678243183d1",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20528",
+          "name": "文字/字号/正文/1级正文14 18",
+          "key": "fa393ae742e37cc187ec58ff357127f34f159acc",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20531",
+          "name": "文字/字号/正文/2级正文12 16",
+          "key": "45b3c77ab7628f1bc7f1c682ac01696c2ad188b1",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19715"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20534",
+          "name": "文字/字号/正文/3级正文11 12",
+          "key": "173e103c5e5507d34c647c4ad4160f92f7a3298d",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19718"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19715"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20537",
+          "name": "文字/字号/标签/1级标签9 11",
+          "key": "0fa6df4334a8d93dee1befdaa14dafb51c380d6b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19721"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19718"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:643:15966",
+          "name": "文字/字号/其他/评分30 45",
+          "key": "601af3f3243376b09300ae0b462c04bc786f0a9f",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            },
+            "587:2": 45
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1123:62624",
+          "name": "文字/字号/其他/底部导航11 14",
+          "key": "16adf3c68d6701e69d93ce81f8a2218a4b4b5cfd",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19718"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:19820",
+          "name": "文字/字重/常规",
+          "key": "a617a8b6ae9fd95d100d0a7a9697de1ee9390976",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:588:19819"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:588:19819"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:19824",
+          "name": "文字/字重/加粗",
+          "key": "c54a44658f8fb60e83683004602cafb2d1c54c61",
+          "resolvedType": "STRING",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:588:19815"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:588:19815"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20567",
+          "name": "圆角/应用/默认16 18",
+          "key": "1f38c3408a4a4497c2fa47b68753c24ef8443139",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1419:22203",
+          "name": "圆角/应用/装机必备12 18",
+          "key": "849ad5ee26be5c6dfb672fec26fb49b868fcc123",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19715"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:919:21766",
+          "name": "圆角/卡片/1级16 24",
+          "key": "90d82fc1ab153f45227080516e87631838b5b455",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20556",
+          "name": "圆角/卡片/2级8 16",
+          "key": "060864c02742f197584cdbcc5257aeca53d97ab2",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20446"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20552",
+          "name": "圆角/卡片/3级4 6",
+          "key": "e613f1201ef91bec36274f424e4f7056899b5fa5",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20561"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20557"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20573",
+          "name": "大小/应用图标/常规60 80",
+          "key": "682ef41ed38adf9baf53019531f55a6331ddf1f6",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20582"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20605",
+          "name": "大小/应用图标/列表54 72",
+          "key": "18fda66be48b621d72acb8732be2f534286a37c8",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20587"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20596"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20577",
+          "name": "大小/应用图标/搜索54 80",
+          "key": "bc8416e1cdc61789cb34f8b9dcdd748ed8a9e64f",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20587"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20582"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20569",
+          "name": "大小/应用图标/详情70 90",
+          "key": "16247456d7a51098bd6e98df085415077515b4fc",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20583"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20600"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1030:2317",
+          "name": "大小/应用图标/榜单40 60",
+          "key": "3587308f658dd3c7905b8b6014d6196c922b0879",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20767"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:37026",
+          "name": "大小/应用图标/装机必备48 72",
+          "key": "5d28a9ed49828162a95a477d7941099e534ad8a6",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20596"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:592:18942",
+          "name": "间距/主框体/通用-左右16 30",
+          "key": "64e52f07b379d0f26accfdbfc3f544fc4be0b4c2",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20766",
+          "name": "间距/主框体/通用-模块之间30 40",
+          "key": "4f224f7bca3d51d03c1517fe49acf39d803f14ff",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20767"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:597:23168",
+          "name": "按钮/常规按钮/大宽60 80",
+          "key": "73fe6518220b9410d56b5dd0d4d873df1c7d3b90",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20582"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:597:23172",
+          "name": "按钮/常规按钮/大高26 34",
+          "key": "d4e15173ae42bbd01cdb7ab70f1d113971cb71e8",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:798:1983"
+            },
+            "587:2": 34
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1420:22645",
+          "name": "按钮/常规按钮/小宽50 70",
+          "key": "2d7666bdd4e5c5ef34e8eaacc72c64d1bf562d1f",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:592:18938"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20583"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1420:22641",
+          "name": "按钮/常规按钮/小高22 32",
+          "key": "54d21a80a102fa02db3956908e7f749f07a636c1",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 22,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:16274",
+          "name": "按钮/常规按钮/特大高40 50",
+          "key": "3acab30cb6261e95c4835c074a0c5769f033491b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20767"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:592:18938"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:941:9977",
+          "name": "按钮/常规按钮/文本44 48",
+          "key": "4ef0b2ce348da1f9d350bb018bd7c4161b237057",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:798:1979"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:598:15274",
+          "name": "按钮/tab/宽60 90",
+          "key": "6b7d8b559850cf6cd6aa99740ffc7302e099f948",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20600"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:598:15278",
+          "name": "按钮/tab/高24 36",
+          "key": "19f85d7fe6a36ef3b83ebc0f71b79d2a939a8fab",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:599:15821"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:599:15813",
+          "name": "按钮/标签/宽2 4",
+          "key": "d8bb2b72696689ff4a4e38effce5980d9229e1f0",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:599:15817"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20561"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:599:15809",
+          "name": "按钮/标签/高18 24",
+          "key": "089c5dc6224f3d8778de4a1f529adf3d8f148e90",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:600:16344",
+          "name": "按钮/标签/热搜 宽85 176",
+          "key": "1982085adc8755f2e2e6dd292c93b2eea0adadcb",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 85,
+            "587:2": 176
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:599:15924",
+          "name": "按钮/标签/大牌 宽35 45",
+          "key": "d2f9dab1ce2a5f2c2baa874e8bdba561ef65549e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 35,
+            "587:2": 45
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:600:19172",
+          "name": "按钮/更新内容展开30",
+          "key": "e9a7750da49ca4ae039c1b77889dcfbccf8acaf6",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1017:24050",
+          "name": "按钮/小游戏/长卡 高22 32",
+          "key": "42d821d10cf4dc4e962b451ec1fa46c6449fdfc9",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 22,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1017:24054",
+          "name": "按钮/小游戏/长卡 宽18 24",
+          "key": "69a5622a27ed48beffaecd6716a65d162733e307",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:798:1979"
+            },
+            "587:2": 64
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1024:2402",
+          "name": "按钮/小游戏/文本 高10 14",
+          "key": "cbe9eddff2e8b1d4ec1281683da1d874e7649b36",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:21003",
+          "name": "卡片/卡片内元素模块10 16",
+          "key": "dfefc92adba104547e6a7fca0988c0863e8ae052",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:20265",
+          "name": "卡片/1级卡片-宽312 352",
+          "key": "599667f12670abf520d1cd0911c9d636de9db214",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 352
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:21597",
+          "name": "卡片/1级卡片-高152 176",
+          "key": "d1a3ce4de57e09dfbf276420872766407a0fd900",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 198
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:21593",
+          "name": "卡片/2级卡片-高95 108",
+          "key": "3578073ab5272f0df10e1d617e433de5c5096f58",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 95,
+            "587:2": 108
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:20274",
+          "name": "卡片/3级卡片-宽152 230",
+          "key": "cd907f554fa90ca18bfbbba8db60df68860540c2",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 152,
+            "587:2": 230
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:619:26570",
+          "name": "卡片/小游戏-高270 409",
+          "key": "f69e92fba7d8e1176aafd843ff334f3a00cfb59e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 270,
+            "587:2": 409
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:20270",
+          "name": "卡片/banner-宽328 360",
+          "key": "b0c241520d0ea8d47ee43da4bbd4826da4e8a33a",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:36938"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:35763"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:21851",
+          "name": "卡片/banner-高144 160",
+          "key": "ac9b0a8bff50f060b8ed2e3d8955ff6a3d59d818",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 144,
+            "587:2": 160
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:20813",
+          "name": "卡片/卡片内间距-10 16",
+          "key": "ecf5cedf300633aa99149a165cf7702f17f42b0c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:16709",
+          "name": "卡片/壁纸滚动图-宽92 188",
+          "key": "f38925fb18d328a7f78fd63f29cd98df9d3d47e9",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 92,
+            "587:2": 188
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:16713",
+          "name": "卡片/壁纸滚动图-高120 118",
+          "key": "a8a1a08da6c7b3dece89d9ced4b29a42bd4e9cb8",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 120,
+            "587:2": 118
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:17252",
+          "name": "卡片/壁纸卡片-宽332 372",
+          "key": "082e2e3b8f0d95e9447ad1ece6fff1cdd61adbde",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 332,
+            "587:2": 372
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1159:3899",
+          "name": "卡片/9：16/大卡/高 270 409",
+          "key": "0518443331eb420f8aed63f1a9011a6c820ff337",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 270,
+            "587:2": 409
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1159:3898",
+          "name": "卡片/9：16/大卡/宽 152 230",
+          "key": "6f94b8efb190a088af48824bca60ba24c29827d1",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 152,
+            "587:2": 230
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:722:20519",
+          "name": "卡片/9：16/中卡/高 176 298",
+          "key": "94c1cd318430f9bfd5abc8d0faa9f7bee401424a",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 298
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:722:20522",
+          "name": "卡片/9：16/中卡/宽 99 168",
+          "key": "4eb2c9a583df83871bf100b1ec5402a835b99479",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 99,
+            "587:2": 168
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1378:22524",
+          "name": "卡片/9：16/小图/高176 245",
+          "key": "84cd0b9b77e52cfa5532971efb4e121d07562be9",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 245
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1378:22525",
+          "name": "卡片/9：16/小图/宽99 134",
+          "key": "1bbb19aac9de9939e569704fc98247f99eceb8b6",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 99,
+            "587:2": 134
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1159:3892",
+          "name": "卡片/9：16/搜索_截图-高 176 312",
+          "key": "f8b5ca942c6e487338aac7d3ebc4dd69daebcc9a",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 298
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1159:3891",
+          "name": "卡片/9：16/搜索_截图-宽 99 176",
+          "key": "2af4c73c046ada37ad9b2d01401b318dd4a52004",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 99,
+            "587:2": 168
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:722:20515",
+          "name": "卡片/16：9/大卡/1类_宽 312 555",
+          "key": "1ffdc8d6893a9d178fc6903de10c09ff0cbea8ee",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 552
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:722:20514",
+          "name": "卡片/16：9/大卡/1类_高 176 311",
+          "key": "a617cf5a7ad4df220f224c4236d17e9c731b4d4c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 311
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:37040",
+          "name": "卡片/16：9/大卡/2类_宽312 530",
+          "key": "3c956d42d0f68464c8848f2e1cfde44fec5fb135",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 530
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:37059",
+          "name": "卡片/16：9/大卡/2类_高 176 298",
+          "key": "412feb5d01500c7c9a7784ae0b06e53cadc3973b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 298
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1159:3881",
+          "name": "卡片/16：9/大卡/3类_宽 312 457",
+          "key": "7f94faf0ba2bf3b27fdd8a6ebc6f7fe8e74a063d",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 457
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1159:3885",
+          "name": "卡片/16：9/大卡/3类_高 176 258",
+          "key": "ad46c2c7365e2f3032afd7b2d6b98498eb7132cc",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 258
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:728:29061",
+          "name": "卡片/16：9/小卡/宽152 352",
+          "key": "d9410c36debe8f2d37c3e46a3423d6d30c120737",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 152,
+            "587:2": 352
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1380:20854",
+          "name": "卡片/16：9/中卡/宽312 434",
+          "key": "ae3f158633cb97798dfc624cff2975abfc963f89",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 434
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1380:20858",
+          "name": "卡片/16：9/中卡/高176 245",
+          "key": "95da77c6988a3b12ef3d7f53599e1a451b8a7791",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 176,
+            "587:2": 245
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:728:29065",
+          "name": "卡片/16：9/小卡/高86 198",
+          "key": "634f6113ce88a0086278689a5958dcb6a0c07187",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 86,
+            "587:2": 198
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:610:13537",
+          "name": "卡片/ADX弹窗/卡片-宽344 772",
+          "key": "26d9adce90b6a32e1f1d02a2956075eea142b3f9",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 344,
+            "587:2": 772
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:898:8440",
+          "name": "卡片/ADX弹窗/卡片-高72 112",
+          "key": "9dae2f4ae3e67faa610ef8c3ea7a1b8d55c58443",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20596"
+            },
+            "587:2": 112
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:655:2729",
+          "name": "卡片/ADX弹窗/详情-宽328 466",
+          "key": "fe325ca11c9a647a75614060b2a1fa86a66a2c7b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 328,
+            "587:2": 466
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:655:2994",
+          "name": "卡片/ADX弹窗/详情-高184 262",
+          "key": "4b3ec187e42da900c8b80f94e931ac813deaccb4",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 184,
+            "587:2": 262
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:655:3002",
+          "name": "卡片/ADX弹窗/容器-宽360 526",
+          "key": "4437652e94388f0b8dc50795d1628b6ea335d272",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 360,
+            "587:2": 526
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:661:17479",
+          "name": "卡片/ADX弹窗/容器-高480 633",
+          "key": "91555cdd3431455bf647cb053ac75c8a9f74ba91",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 480,
+            "587:2": 633
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:665:17484",
+          "name": "卡片/ADX弹窗/按钮-宽99 168",
+          "key": "c333b4aafe97bc423eaa063bdcb5bde1be0bc1b4",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 99,
+            "587:2": 168
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:672:1676",
+          "name": "卡片/ADX弹窗/数据信息高度37 47",
+          "key": "f1038e78603fbdcf3a7512f171fa6e8c61267155",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 37,
+            "587:2": 47
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1073:19693",
+          "name": "卡片/小游戏素材/专题素材-宽 312 352",
+          "key": "611e7d7f92504241b449f2b8d869ba2ccd7dfe10",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 352
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1073:19697",
+          "name": "卡片/小游戏素材/专题素材-高 136 154",
+          "key": "7b4f44e6a3db6b2d9b748424f21154dfecf96ba2",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 136,
+            "587:2": 154
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20677",
+          "name": "间距/1级元素模块16 24",
+          "key": "efcd8f2fb461afec51902defa64dfcc328a4d6cb",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:19718",
+          "name": "间距/2级元素模块8 16",
+          "key": "55f7ac3120f8add457fd59b94d3662649f819663",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20446"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:20479",
+          "name": "间距/3级元素模块4 8",
+          "key": "d11c45c2f6dd259f1fef71ddb01c3a8aa335f3bc",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20561"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20446"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:18782",
+          "name": "间距/1级文字列表8 10",
+          "key": "693bda46021891b5bed1443e4ba5751b70aa0dc0",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20446"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:18786",
+          "name": "间距/2级文字列表4 6",
+          "key": "fb26916333a7db5dba7c4140d3d6d2644edbf9de",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20561"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20557"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:18790",
+          "name": "间距/3级文字列表2 4",
+          "key": "0a8032d35e133247dc1b5ce66e391ba9fe4470dd",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:599:15817"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20561"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1162:10246",
+          "name": "间距/4级文字列表1 2",
+          "key": "c31afa1a8beeb97f53eab59b3f38af637211dfb1",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 1,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:599:15817"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:19702",
+          "name": "间距/竖-应用集16 40",
+          "key": "50ed8966edc248f3d16c52245cdf1a649b35abfb",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20767"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:609:13181",
+          "name": "间距/搜索结果-应用集32 48",
+          "key": "3193945dba303471e37d229f11b034afd1cef884",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:19779",
+          "name": "间距/弹窗/标题16 18",
+          "key": "7732fb9522169aae6ab1587117d376b4d0d70a7c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:19783",
+          "name": "间距/弹窗/文本14 16",
+          "key": "04df30b9a9b43b2aa3eee03b3658fbead2fae16d",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:19838",
+          "name": "间距/弹窗/次按钮12 14",
+          "key": "a09e500aa3b40a94c739007052674abc9ba52e5e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19715"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:19863",
+          "name": "间距/弹窗/文本间距20 30",
+          "key": "9b00cfdcfd5e5eca482dc31ec120173b10023867",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:20051",
+          "name": "间距/弹窗/容器大小300 420",
+          "key": "2f3f0bbab5da9b9f78d938c0a4a43439ba345f8e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 300,
+            "587:2": 420
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:605:20055",
+          "name": "间距/弹窗/顶部间距30 36",
+          "key": "07c45ace3327cc37507ebb98f7ccb988d903cdf2",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 30,
+            "587:2": 36
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:606:15508",
+          "name": "间距/弹窗/左右间距60 120",
+          "key": "b1da09a3e67a56765584951a954bf39f1b4066c5",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 60,
+            "587:2": 120
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:607:16038",
+          "name": "间距/弹窗/CAT弹窗312 561",
+          "key": "9645a7333f124a06122279213bebb924420f0f2a",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 312,
+            "587:2": 561
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:608:16322",
+          "name": "间距/弹窗/CAT弹窗-选择18 28",
+          "key": "ada411f2ea72d74ae2eb08d5dc6efa7e1e197d24",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 18,
+            "587:2": 28
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:728:29138",
+          "name": "间距/文字/2行文本-高40 48",
+          "key": "137e70a8bb49427a39ba640f061ffc5e35c2145c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20767"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:20967",
+          "name": "大小/应用图标/四级54 60",
+          "key": "057b7d403d93b0b016fef82cdb9dd8508de835dd",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20587"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20610",
+          "name": "大小/icon/1级icon24 36",
+          "key": "839e4bd4f9c19c4050b9f50ec850665378a62642",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:599:15821"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1129:14334",
+          "name": "大小/底部bar/活动/安全区64 80",
+          "key": "f4bf1aeffca50ae8d8d72770b4ab10f32a244904",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 64,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20582"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1129:14338",
+          "name": "大小/底部bar/活动/安全区_选中64 80",
+          "key": "e015637f9fb9d86451e2956ce07c9675df31cc41",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 64,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20582"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1129:14342",
+          "name": "大小/底部bar/活动/安全区_默认56 72",
+          "key": "cf8adb8349c2f063b3a8c9ab628c2fe7ce431d3c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 56,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20596"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1033:2325",
+          "name": "大小/底部bar/运营/安全区32 48",
+          "key": "a83f5078e04b45009e376d7444e0899bcb4d55b6",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1129:14330",
+          "name": "大小/底部bar/运营/安全区_选中32 48",
+          "key": "b35b2e464dda36f260ed6da038b857627eeb171e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1034:2329",
+          "name": "大小/底部bar/运营/安全区_默认28 42",
+          "key": "61ad6e7630e7d6bf92f6ba678e00b0d5bb83c56f",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1129:15941"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1129:15945"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1129:14436",
+          "name": "大小/底部bar/常规24 32",
+          "key": "b5ddcd1ed87e6ceb0ea666d2984d0ac6b0b3d950",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20498"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20618",
+          "name": "大小/icon/2级icon20 30",
+          "key": "73069569f35188e9df6942d4c584e918225952af",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20614",
+          "name": "大小/icon/3级icon16 20",
+          "key": "4e1d308f4daf1cb1993f67795459d3d741c663fa",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20622",
+          "name": "大小/icon/4级icon12 16",
+          "key": "fc1008198183bf849700640834eb2b191f74e11c",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19715"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:599:15828",
+          "name": "大小/icon/5级icon10 12",
+          "key": "ae14b30568f8e81fad162e077049132261f94aae",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19715"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:599:16238",
+          "name": "大小/其他/角标18 26",
+          "key": "0ff5e4389a352ed40f9f2ad39766f8da89677510",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:798:1983"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:587:20606",
+          "name": "大小/其他/金刚区32 48",
+          "key": "9d43c516d320b7ff176c3839d5d0a2f352caa3a8",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:16963",
+          "name": "大小/其他/播放器50 60",
+          "key": "e721f286b1ae45e5de0f5c228df3f1525914ae9b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:592:18938"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:643:14716",
+          "name": "大小/其他/星星评分10 16",
+          "key": "151d2cd640c4d82cdead126ca9181f861c6853f0",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:35770",
+          "name": "间距/主框体/异形-外框360 800",
+          "key": "1ee71c80a2744753a5260c5276e666e97f500dad",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:35763"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:35769"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1162:7651",
+          "name": "大小/其他/提示点8 10",
+          "key": "8e1c1885d1212276a5cb1b14f9917b25027d91e6",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20446"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:18794",
+          "name": "大小/其他/顶部状态条10 18",
+          "key": "521576a078323140475c208f86bffba395ce28f3",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1162:7670",
+          "name": "大小/其他/提示点12 18",
+          "key": "2d3be91ddc63ea27cf41c85654ced2a20fda37cf",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:36942",
+          "name": "间距/主框体/异形-内容328 740",
+          "key": "7d95c60fa9f70e498942c1652996362e429a1d5b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:36938"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:36935"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:36167",
+          "name": "间距/主框体/780-1280",
+          "key": "f02274e81b878f4c599f851d3ff67fc9c2dc561e",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:36171"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:35766"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:593:35774",
+          "name": "间距/主框体/同端-外框800 1280",
+          "key": "4a801362dbd566747318ccb17975cb12770704ab",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:35769"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:593:35766"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:600:16358",
+          "name": "间距/主框体/toast215 325",
+          "key": "26892fd29b69fe266812d819c4290d61fb5eec52",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 215,
+            "587:2": 325
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:611:26173",
+          "name": "间距/主框体/金刚区高度55 83",
+          "key": "76d841ac281628edfbe3b79d98f178171f0327f7",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 55,
+            "587:2": 83
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:21434",
+          "name": "间距/固定容器/顶部-状态条高20 36",
+          "key": "9515c5e0352ef0d97fd61b6806a392626cb27bda",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:599:15821"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:592:18946",
+          "name": "间距/固定容器/顶部-容器高48 74",
+          "key": "9704747b0a52f330725e36ad350fcef8bf504076",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20591"
+            },
+            "587:2": 74
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:592:18930",
+          "name": "间距/固定容器/顶部-搜索框高32 50",
+          "key": "dc9332d5d0ca9613f89629f339e064bd0afc8163",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20601"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:592:18938"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:588:21383",
+          "name": "间距/固定容器/底部-导航高64 80",
+          "key": "2cb2783ddca71d0f214f78388230ebcc91506eb7",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 64,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20582"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:600:23112",
+          "name": "间距/固定容器/底部-导航上下10 8",
+          "key": "e2779f7821a82bd380bd996d79c2a2ba7a635117",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20446"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1437:2799",
+          "name": "间距/固定容器/底部-装机必备高10 20",
+          "key": "5476fdb23368fa4113e2efc9b90ef1643fed378b",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20504"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:601:14270",
+          "name": "间距/固定容器/底部-导航左右72 160",
+          "key": "2d6e1f243d1e54f0ce464295c9598ade2e279a4f",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20596"
+            },
+            "587:2": 160
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:1437:2771",
+          "name": "间距/固定容器/底部-装机必备左右16 160",
+          "key": "4231af1e0abc75250aa9725c4873d4705afe2d57",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19709"
+            },
+            "587:2": 104
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:600:16320",
+          "name": "圆角/角标/小程序上15 18",
+          "key": "5e80d2ab271ae981540c2552a7a268dbbc346203",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": 15,
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19705"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:600:16324",
+          "name": "圆角/角标/小程序下10 14",
+          "key": "158282ad9f977438f263ca76ba2575b9b84646c7",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20508"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19712"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:810:20519",
+          "name": "间距/固定容器/TAB导航-宽60 90",
+          "key": "34a2f74ff4916466ce3d9f8e662e5d14485a2bfd",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20578"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:20600"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        },
+        {
+          "id": "VariableID:810:20524",
+          "name": "间距/固定容器/TAB导航-高30 44",
+          "key": "3d7101aa3820d8be4f928cb7757f2e01eab4d167",
+          "resolvedType": "FLOAT",
+          "valuesByMode": {
+            "587:1": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:587:19703"
+            },
+            "587:2": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:798:1979"
+            }
+          },
+          "codeSyntax": {},
+          "variableCollectionId": "VariableCollectionId:587:20510"
+        }
+      ]
+    }
+  ],
+  "fileName": "android-variables-full.json"
+}

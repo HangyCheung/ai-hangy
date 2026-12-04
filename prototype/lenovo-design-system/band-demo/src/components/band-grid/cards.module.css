@@ -1,0 +1,1063 @@
+.card {
+  width: 100%;
+  height: 100%;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.05) 100%),
+    var(--color-card-bg, #ffffff);
+  box-shadow: var(--effect-shadow-card);
+  border-radius: var(--band-card-radius, 16px);
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  transition:
+    background 0.2s,
+    box-shadow 0.2s,
+    border-radius 0.2s;
+}
+
+.cardInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-element-3, 4px);
+  text-align: center;
+  padding: var(--spacing-element-2, 8px);
+  width: 100%;
+  height: 100%;
+}
+
+.orderIndex {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-1, #191919);
+  letter-spacing: 0.02em;
+  user-select: none;
+  pointer-events: none;
+  font-family: var(--font-number, monospace);
+  line-height: 1;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-3, #999);
+  letter-spacing: 0.5px;
+  user-select: none;
+  pointer-events: none;
+  font-family: var(--font-number, monospace);
+}
+
+/* ─── 按钮 ─────────────────────────────────────────────────────────────────
+   统一走站点组件 Button（站点 styles.css 的 .ds-button-specimen），M 规格 + 两个变体：
+     v02 默认（安装 / 安装中 / 安装完成 / 继续 / 预览，含榜单的安装）
+              → 底 fill-element-2，字 functional-green-6
+     v04 蓝色（秒玩 / 秒开）→ 同底，字 functional-blue-6
+   M 规格 = min-width mw-button-m3 / min-height h-m2 / 内距横 size-12 /
+   字号 size-button-14 / 字重 400 / 圆角 r-full；
+   hover 与 pressed 底色升一档（fill-element-3），与站点 Button 同源。
+   ─────────────────────────────────────────────────────────────────────── */
+.actionBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: var(--android-mw-button-m3);
+  min-height: var(--android-h-m2);
+  padding: 0 var(--android-size-12);
+  border: 0;
+  border-radius: var(--android-r-full);
+  font-family: var(--font-body);
+  font-size: var(--android-size-button-14);
+  font-weight: var(--android-style-type-button2-regular-font-weight);
+  white-space: nowrap;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.12s linear;
+}
+
+.actionBtnLabel {
+  position: relative;
+  z-index: 2;
+}
+
+.actionBtnProgressFill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  height: 100%;
+  /* 进度填充比按钮底色深一档，深浅两种主题下都读得出来 */
+  background: var(--color-ui-basic-fill-element-3);
+  z-index: 1;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+/* v02 默认：底 fill-element-2 + 字 functional-green-6 */
+.actionBtnInstall,
+.actionBtnInstallCycle,
+.actionBtnInstalling,
+.actionBtnOpen,
+.actionBtnResume,
+.actionBtnPreview,
+.actionBtnInstallInverse {
+  background: var(--color-ui-basic-fill-element-2);
+  color: var(--color-functional-green-6);
+}
+
+/* v04 蓝色：同底 + 字 functional-blue-6 */
+.actionBtnQuickPlay,
+.actionBtnQuickOpen,
+.actionBtnQuickOpenInverse {
+  background: var(--color-ui-basic-fill-element-2);
+  color: var(--color-functional-blue-6);
+}
+
+/* hover / pressed：底色升一档 */
+.actionBtnInstall:hover,
+.actionBtnInstallCycle:hover,
+.actionBtnInstalling:hover,
+.actionBtnOpen:hover,
+.actionBtnResume:hover,
+.actionBtnPreview:hover,
+.actionBtnInstallInverse:hover,
+.actionBtnQuickPlay:hover,
+.actionBtnQuickOpen:hover,
+.actionBtnQuickOpenInverse:hover,
+.actionBtnInstall:active,
+.actionBtnInstallCycle:active,
+.actionBtnInstalling:active,
+.actionBtnOpen:active,
+.actionBtnResume:active,
+.actionBtnPreview:active,
+.actionBtnInstallInverse:active,
+.actionBtnQuickPlay:active,
+.actionBtnQuickOpen:active,
+.actionBtnQuickOpenInverse:active {
+  background: var(--color-ui-basic-fill-element-3);
+}
+
+.actionBtnInstallCycle {
+  cursor: pointer;
+}
+
+/* v07 白色：图片 / 渐变沉浸卡专用，数值与站点 Button appearance="white" 同源。
+   放在 v02 / v04 之后，覆盖同一元素上的默认底色与绿色 / 蓝色文字。 */
+.actionBtnWhite {
+  background: var(--color-ui-basic-fill-button-white-1);
+  color: var(--color-on-accent-default);
+}
+
+.actionBtnWhite:hover,
+.actionBtnWhite:active {
+  background: var(--color-ui-basic-fill-button-white-2);
+}
+
+/* 安装进度填充同步走白色第二档，避免深色进度层压住白色按钮 */
+.actionBtnWhite .actionBtnProgressFill {
+  background: var(--color-ui-basic-fill-button-white-2);
+}
+
+.heroImage,
+.iconImage,
+.wallpaperTopicTile,
+.topicStandardIcon,
+.topicFeaturedIcon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.storeCompactTitle,
+.storeCompactSubtitle,
+.storeMediaTitle,
+.storeMediaMeta,
+.wallpaperTitle,
+.wallpaperMeta,
+.topicEyebrow,
+.topicTitle,
+.rankingEyebrow,
+.rankingTitle,
+.rankingItemTitle,
+.rankingItemSubtitle {
+  margin: 0;
+  font-family: var(--font-body);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ─── AppIcon ──────────────────────────────────────────────────────────────
+   描边统一按 Accessory Image 组件规格：0.6dp ui-basic/line/1
+   （与 Android lenovo_accessory_image_appicon_bg.xml 同源）。
+   描边画成覆盖层，不占用图标尺寸，也不随封面内容换成白色渐变。
+   40×40：圆角 12；50×50：圆角 14；80×80：圆角 20。
+   ─────────────────────────────────────────────────────────────────────── */
+.iconShell {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  overflow: visible;
+  box-sizing: border-box;
+  z-index: 1;
+  box-shadow: var(--effect-shadow-card);
+}
+
+.iconShell::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--android-stroke-width) var(--color-ui-basic-line-1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* 榜单卡 icon 不应用阴影（描边同 0.6dp line/1） */
+.iconShellPlain {
+  box-shadow: none;
+  z-index: 1;
+}
+
+.iconShellPlain .iconImage {
+  border-radius: inherit;
+}
+
+.iconShellPlain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--android-stroke-width) var(--color-ui-basic-line-1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.iconShell40 {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+.iconShell50 {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+}
+
+.iconShell80 {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+}
+
+.iconImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.quickCornerBadge {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  width: 18px;
+  height: 18px;
+  z-index: 3;
+}
+
+.quickCornerBadgeLarge {
+  width: 18px;
+  height: 18px;
+}
+
+/* 小游戏 icon：圆形（仅榜单中的小游戏 list 项） */
+.iconShellRound,
+.iconShellRound .iconImage {
+  border-radius: 100px !important;
+}
+
+.iconShellRound {
+  overflow: visible;
+}
+
+.iconShellRound .iconImage {
+  overflow: hidden;
+}
+
+.iconShellRound .quickCornerBadge {
+  display: block;
+}
+
+/* ─── S 卡（高度由容器决定） ──────────────────────────────────── */
+.storeCompactCard {
+  background: var(--color-neutral-6);
+  color: var(--color-on-accent-default);
+}
+
+/* S 卡全高渐变遮罩 */
+/* S 卡素材网格层：5列，90×160，圆角 10，间距 12，倾斜 45°，灰度混合，错落滚动 */
+.storeCompactAssetLayer {
+  position: absolute;
+  inset: -50%;
+  z-index: 0;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  transform: rotate(45deg);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.storeCompactAssetCol {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 90px;
+  flex: none;
+}
+
+.storeCompactAssetColForward {
+  animation: asset-scroll-forward 30s linear infinite;
+}
+
+.storeCompactAssetColReverse {
+  animation: asset-scroll-reverse 36s linear infinite;
+}
+
+.storeCompactAssetTile {
+  width: 90px;
+  height: 160px;
+  border-radius: 10px;
+  flex: none;
+  object-fit: cover;
+  filter: grayscale(100%);
+  mix-blend-mode: luminosity;
+}
+
+@keyframes asset-scroll-forward {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-50%); }
+}
+
+@keyframes asset-scroll-reverse {
+  from { transform: translateY(-50%); }
+  to   { transform: translateY(0); }
+}
+
+.storeCompactBottomShade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.4) 100%),
+    linear-gradient(180deg, rgba(var(--card-accent-rgb, 153, 153, 153), 0) 0%, rgba(var(--card-accent-rgb, 153, 153, 153), 0.9) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.storeCompactContent {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.storeCompactIconRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+}
+
+.storeCompactIconRowL {
+  min-height: auto;
+  height: 328px;
+}
+
+.storeCompactBottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.storeCompactTitle {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  font-family: var(--font-body);
+}
+
+.storeCompactSubtitle {
+  margin-top: 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--color-on-accent-secondary);
+  font-family: var(--font-body);
+}
+
+.storeCompactBtn {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2;
+}
+
+/* ─── L 卡（高度由容器决定） ──────────────────────────────────────────── */
+.storeMediaCard,
+.wallpaperCard,
+.topicCardFeatured {
+  color: var(--color-on-accent-default);
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 100%),
+    rgb(var(--card-accent-rgb, var(--card-accent-fallback-rgb)));
+}
+
+/* 图片区域 */
+.mediaStage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 230px;
+  padding: 16px 0;
+  box-sizing: border-box;
+}
+
+/* 应用 L 卡：图片区域 328px，无上下 padding */
+.storeMediaCard .mediaStage {
+  height: 328px;
+  padding: 0;
+}
+
+/* 壁纸卡：图片填充满卡片 */
+.wallpaperCard .mediaStage {
+  top: 0;
+  bottom: 0;
+  height: auto;
+  padding: 0;
+}
+
+/* 壁纸卡：遮罩 130px 底对齐，黑+主色双层 */
+.wallpaperCard .mediaShade {
+  top: auto;
+  bottom: 0;
+  height: 130px;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%),
+    linear-gradient(180deg, rgba(var(--card-accent-rgb, var(--card-accent-fallback-rgb)), 0) 0%, rgba(var(--card-accent-rgb, var(--card-accent-fallback-rgb)), 1) 100%);
+}
+
+.wallpaperTitle {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  font-family: var(--font-body);
+  color: var(--color-on-accent-default);
+}
+
+.wallpaperBottomRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wallpaperTitleGroup {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wallpaperEyebrowText {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--color-on-accent-secondary);
+  font-family: var(--font-body);
+  margin: 0;
+}
+
+.heroImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.storeMediaFallback {
+  width: 100%;
+  height: 328px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(255, 255, 255, 0.22), transparent 30%),
+    linear-gradient(
+      180deg,
+      rgba(var(--card-accent-rgb), 0.9) 0%,
+      rgba(var(--card-accent-rgb), 0.82) 60%,
+      rgba(var(--card-accent-rgb), 0.7) 100%
+    );
+}
+
+.storeMediaGhostIcon {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 102px;
+  height: 102px;
+  object-fit: contain;
+  opacity: 0.72;
+}
+
+/* 应用 L 卡：遮罩 130px 底对齐，黑+主色双层 */
+.storeMediaCard .mediaShade {
+  top: auto;
+  bottom: 0;
+  height: 130px;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%),
+    linear-gradient(180deg, rgba(var(--card-accent-rgb, var(--card-accent-fallback-rgb)), 0) 0%, rgba(var(--card-accent-rgb, var(--card-accent-fallback-rgb)), 1) 100%);
+}
+
+.mediaShade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+  pointer-events: none;
+}
+
+.storeMediaFooter {
+  position: absolute;
+  top: 190px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.storeMediaInfoRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.storeMediaText {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.storeMediaTitle {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  font-family: var(--font-body);
+}
+
+.storeMediaMeta {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--color-on-accent-secondary);
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.storeMediaActionRow {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* 应用 L 卡中部分隔线：向左右各出 16px，贯通到卡片边缘，整条一次画完，
+   避免分段拼接或截断在两端留下 1px 缺口。
+   色值与专题卡 .topicFeaturedFooter::before 同一档白色 10%。 */
+.storeMediaActionRow::before {
+  content: '';
+  position: absolute;
+  left: -16px;
+  right: -16px;
+  top: -9px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+/* ─── 壁纸 ──────────────────────────────────────────────────────────────── */
+
+.wallpaperBadge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-on-accent-default);
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 4px;
+  width: 32px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 16px;
+}
+
+
+/* ─── 壁纸专题 ──────────────────────────────────────────────────────────── */
+
+.wallpaperTopicCard {
+  background-size: cover;
+  background-position: center;
+  background-color: #2d3a51;
+  color: var(--color-on-accent-default);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.wallpaperTopicViewport {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 226px;
+  overflow: hidden;
+  gap: 10px;
+  padding: 0;
+  margin-left: -16px;
+  margin-right: -16px;
+}
+
+.wallpaperTopicFooter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding-top: 12px;
+}
+
+.wallpaperTopicEyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--color-on-accent-secondary);
+  font-family: var(--font-body);
+  margin: 0;
+}
+
+.wallpaperTopicTitle {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  font-family: var(--font-body);
+  color: var(--color-on-accent-default);
+  margin: 0;
+}
+
+.wallpaperTopicMoreBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  width: 28px;
+  height: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  border-radius: 100px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.wallpaperTopicMoreBg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wallpaperTopicMoreIcon {
+  width: 12px;
+  height: 12px;
+  display: block;
+}
+
+.wallpaperTrack {
+  display: flex;
+  gap: 0;
+  width: max-content;
+  will-change: transform;
+}
+
+.wallpaperTopicTile {
+  width: 88px;
+  height: 108px;
+  border-radius: 8px;
+  flex: none;
+  object-fit: cover;
+  margin-right: 8px;
+}
+
+.wallpaperTrackForward {
+  animation: marquee-left 120s linear infinite;
+}
+
+.wallpaperTrackReverse {
+  animation: marquee-right 144s linear infinite;
+  margin-left: -40px;
+}
+
+
+.topicStandardViewport {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.topicEyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.topicTitle {
+  margin-top: 4px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--color-on-accent-default);
+  font-family: var(--font-body);
+}
+
+/* ─── 图文专题 ────────────────────────────────────────────────────────────── */
+
+.topicFeaturedStage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 304px;
+}
+
+.topicHeroShade {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%),
+    linear-gradient(180deg, rgba(var(--card-accent-rgb, var(--card-accent-fallback-rgb)), 0) 0%, rgba(var(--card-accent-rgb, var(--card-accent-fallback-rgb)), 1) 100%);
+  pointer-events: none;
+}
+
+.topicFeaturedText {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0 16px 16px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.topicFeaturedText .storeCompactSubtitle {
+  mix-blend-mode: overlay;
+}
+
+.topicFeaturedText .topicTitle {
+  margin-top: 0;
+}
+
+.topicFeaturedDesc {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--color-on-accent-secondary);
+  font-family: var(--font-body);
+  margin: 0;
+}
+
+.topicFeaturedFooter {
+  position: absolute;
+  top: 304px;
+  left: 0;
+  right: 0;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.topicFeaturedFooter::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.topicFeaturedIcons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+  width: 100%;
+}
+
+.topicIconCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: none;
+}
+
+.topicIconCellSmall {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  box-shadow: var(--effect-shadow-card);
+  box-sizing: border-box;
+}
+
+.topicIconCellSmall::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--android-stroke-width) var(--color-ui-basic-line-1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.topicFeaturedIcon {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+/* ─── 榜单卡 ─────────────────────────────────────────────────────────────── */
+.rankingCard {
+  background: var(--color-ui-advanced-fill-list-item-card, #ffffff);
+  /* 榜单卡面：0.6dp 内描边，颜色取 ui-basic/line-4。 */
+  box-shadow: inset 0 0 0 var(--android-stroke-width) var(--color-ui-basic-line-4);
+  /* 主题切换时底色直接落到 token，不参与 .card 的 background 过渡，
+     避免深色下先闪一帧浅色再变深。 */
+  transition: box-shadow 0.2s, border-radius 0.2s;
+  padding: 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.rankingHeader {
+  position: relative;
+  z-index: 1;
+}
+
+.rankingEyebrow {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.16;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ui-basic-text-2);
+}
+
+.rankingTitle {
+  margin-top: 4px;
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--color-ui-basic-text-1);
+}
+
+.rankingList {
+  flex: 1;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rankingListItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.rankingListItem + .rankingListItem {
+  margin-top: 4px;
+}
+
+.rankingListText {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rankingItemTextGroup {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.rankingItemTitle {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.16;
+  color: var(--color-ui-basic-text-1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rankingItemSubtitle {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ui-basic-text-2);
+  margin-top: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rankingItemButtonRow {
+  flex: none;
+  margin-left: auto;
+}
+
+/* ─── 专题走马灯 ────────────────────────────────────────────────────────── */
+.topicCardStandard {
+  background: linear-gradient(
+    180deg,
+    var(--topic-standard-start, #909ba4) 0%,
+    var(--topic-standard-end, #596a76) 100%
+  );
+  padding: 16px 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.topicStandardTrackForward {
+  animation: marquee-left 120s linear infinite;
+}
+
+.topicStandardTrackReverse {
+  animation: marquee-right 144s linear infinite;
+}
+
+.topicStandardIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  flex: none;
+  position: relative;
+  box-shadow: var(--effect-shadow-card);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.topicStandardIcon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--android-stroke-width) var(--color-ui-basic-line-1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.topicStandardIcon img {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  display: block;
+}
+
+.topicStandardFooter {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  padding: 0 16px;
+}
+
+.topicCardStandard .topicEyebrow {
+  color: var(--color-on-light-surface-2);
+}
+
+.topicCardStandard .topicTitle {
+  color: var(--color-on-light-surface-1);
+}
+
+.topicStandardTrack {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  will-change: transform;
+}
+
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}

@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spec id="topic-detail-body" version="1.0.0"
+  description="专题卡 Layer B 详情页完整规范 — 前言/内容/底部三模块结构"
+  contentKind="topic"
+  appliesTo="topic-featured-m, topic cards with detailContent">
+
+  <!-- ===================================================================== -->
+  <!--  SOURCE REFERENCES                                                    -->
+  <!-- ===================================================================== -->
+  <sourceFiles>
+    <file path="src/components/band-grid/TopicDetailBody.tsx" lines="1-193" role="detail-body-component"/>
+    <file path="src/components/band-grid/TopicDetailBody.module.css" lines="1-497" role="detail-body-styles"/>
+    <file path="src/types/card-content.ts" lines="104-149" role="data-model-types"/>
+    <file path="src/utils/cardContentFixtures.ts" lines="405-457" role="fixture-data"/>
+    <file path="src/components/band-grid/cards.tsx" lines="450-484" role="RankingItem-component"/>
+    <file path="src/components/band-grid/cards.module.css" lines="938-1008" role="ranking-item-styles"/>
+    <file path="src/tokens/index.ts" lines="1-333" role="design-tokens"/>
+    <file path="src/styles/global.css" lines="56-66" role="CSS-variables"/>
+    <file path="src/components/band-grid/TopicCardExpandSlide.tsx" lines="47-56,618-687" role="shell-structure"/>
+    <file path="src/components/band-grid/TopicCardExpandSlide.module.css" lines="21-36" role="shell-container"/>
+  </sourceFiles>
+
+  <!-- ===================================================================== -->
+  <!--  1. OVERALL PAGE STRUCTURE                                              -->
+  <!-- ===================================================================== -->
+  <pageStructure>
+    <description>
+      Layer B 渲染于 Shell 容器的 ScrollArea 内（flex:1, overflow-y:auto）。
+      Shell 为 position:fixed 的 flex column 容器，overflow:hidden 裁剪圆角。
+      BottomBar 与 FloatingAppCard 在 Shell 内独立于滚动区。
+    </description>
+
+    <shellContainer>
+      <css>
+        <prop name="position" value="fixed"/>
+        <prop name="display" value="flex"/>
+        <prop name="flex-direction" value="column"/>
+        <prop name="overflow" value="hidden"/>
+        <prop name="background" value="#ffffff" darkValue="#222433"/>
+        <prop name="border-radius" value="0 (fullscreen) | 16px (floating)"/>
+        <prop name="box-shadow" value="0 24px 60px 0 rgba(0,0,0,0.18) (fullscreen) | 0 8px 48px rgba(0,0,0,0.25) (floating)"/>
+      </css>
+      <structure>
+        <layer name="CloseBtn" type="overlay" position="sticky" top="0" z="10"/>
+        <layer name="ScrollArea" type="scroll-container" flex="1" overflow="y:auto">
+          <child name="LayerA.Hero" type="absolute→relative"/>
+          <child name="LayerB.TopicDetailBody" type="block"/>
+        </layer>
+        <layer name="FloatingAppCard" type="absolute" bottom="84px" z="5"/>
+        <layer name="BottomBar" type="flex-child" flexShrink="0" height="64px"/>
+      </structure>
+    </shellContainer>
+  </pageStructure>
+
+  <!-- ===================================================================== -->
+  <!--  2. THREE MODULE LAYOUT                                                -->
+  <!-- ===================================================================== -->
+  <modules>
+    <description>
+      前言模块与内容模块由 1px 分割线分隔，分割线左右 margin 16px。
+      推荐模块已隐藏。底部独立应用模块紧跟内容模块。
+      BottomBar 随 Shell 固定在底部。
+    </description>
+
+    <visualLayout>
+      ```
+      ┌─ Shell ──────────────────────────────┐
+      │  ✕ 关闭按钮 (overlay)                 │
+      ├─ ScrollArea ─────────────────────────┤
+      │  ┌─ 前言模块 ────────────────────┐   │
+      │  │  Tags (gap:8, 至少1个)         │   │
+      │  │  ↓ 12px                        │   │
+      │  │  prefaceText (≤100字)          │   │
+      │  ├─ 分割线 (1px, margin:0 16) ───┤   │
+      │  ├─ 内容模块 ────────────────────┤   │
+      │  │  .section (内部 gap: 12px)     │   │
+      │  │  ↓ 20px between sections       │   │
+      │  │  .section ...                  │   │
+      │  ├─ 底部独立应用 ────────────────┤   │
+      │  │  80×80 icon + 标题+描述+安装   │   │
+      │  └────────────────────────────────┘   │
+      │                                       │
+      │  180px 底部留白（padding-bottom）      │
+      ├─ FloatingAppCard (absolute, 84px) ───┤
+      ├─ BottomBar (64px) ───────────────────┤
+      └──────────────────────────────────────┘
+      ```
+    </visualLayout>
+  </modules>
+
+  <!-- ===================================================================== -->
+  <!--  3. MARKDOWN TEXT SPECIFICATION (ALL TOPIC CARDS)                      -->
+  <!-- ===================================================================== -->
+  <markdownSpec>
+    <headingStyles>
+      <style name="h1" htmlTag="h2" class="h1">
+        <prop name="font-size" value="20px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="1.3"/>
+        <prop name="color" value="#191919" darkValue="#e0e0f0"/>
+        <prop name="margin" value="0"/>
+        <prop name="font-family" value="var(--font-body)"/>
+      </style>
+
+      <style name="h2" htmlTag="h2" class="h2">
+        <prop name="font-size" value="18px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="1.3"/>
+        <prop name="color" value="#191919" darkValue="#e0e0f0"/>
+        <prop name="margin" value="0"/>
+        <prop name="font-family" value="var(--font-body)"/>
+      </style>
+    </headingStyles>
+
+    <bodyStyles>
+      <style name="paragraph" htmlTag="p" class="paragraph">
+        <prop name="font-size" value="14px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="1.6"/>
+        <prop name="color" value="#666666" darkValue="rgba(224,224,240,0.6)"/>
+        <prop name="margin" value="0"/>
+        <prop name="font-family" value="var(--font-body)"/>
+      </style>
+
+      <style name="bold" htmlTag="strong" class="bold">
+        <prop name="font-weight" value="600"/>
+      </style>
+
+      <style name="prefaceText" htmlTag="p" class="prefaceText">
+        <prop name="font-size" value="14px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="1.6"/>
+        <prop name="color" value="#666666" darkValue="rgba(224,224,240,0.6)"/>
+        <prop name="font-family" value="var(--font-body)"/>
+      </style>
+    </bodyStyles>
+
+    <listStyles>
+      <style name="unorderedList" htmlTag="ul" class="unorderedList">
+        <prop name="display" value="flex"/>
+        <prop name="flex-direction" value="column"/>
+        <prop name="gap" value="4px"/>
+        <prop name="list-style" value="none"/>
+        <prop name="padding" value="0"/>
+        <prop name="margin" value="0"/>
+      </style>
+
+      <style name="unorderedItem" htmlTag="li" class="unorderedItem">
+        <prop name="display" value="flex"/>
+        <prop name="align-items" value="flex-start"/>
+        <prop name="gap" value="8px"/>
+        <prop name="padding-left" value="22px"/>
+        <prop name="font-size" value="14px"/>
+        <prop name="font-weight" value="600"/>
+        <prop name="line-height" value="1.6"/>
+        <prop name="color" value="#666666" darkValue="rgba(224,224,240,0.6)"/>
+        <prop name="font-family" value="var(--font-body)"/>
+      </style>
+
+      <style name="bulletDot" htmlTag="span" class="bulletDot">
+        <prop name="display" value="block"/>
+        <prop name="width" value="4px"/>
+        <prop name="height" value="4px"/>
+        <prop name="border-radius" value="50%"/>
+        <prop name="background" value="#666666" darkValue="rgba(224,224,240,0.6)"/>
+      </style>
+    </listStyles>
+
+    <spacingRules>
+      <rule name="paragraph-gap" value="12px" appliesTo="p + p"/>
+      <rule name="paragraph-to-list" value="12px" appliesTo=".section gap"/>
+      <rule name="list-item-gap" value="4px" appliesTo=".unorderedList gap"/>
+      <rule name="list-indent" value="22px" appliesTo="padding-left"/>
+      <rule name="section-to-section" value="20px" appliesTo=".content gap"/>
+      <rule name="heading-to-body" value="12px" appliesTo=".section gap"/>
+    </spacingRules>
+  </markdownSpec>
+
+  <!-- ===================================================================== -->
+  <!--  4. BASIC ELEMENTS                                                     -->
+  <!-- ===================================================================== -->
+
+  <!-- 4.1 Tag 标签 -->
+  <element id="tag" name="标签" kind="tag" position="前言模块置顶">
+    <description>标签在内容模块中作为第一个区块元素，最少1个，水平排列 gap 8px。</description>
+    <css>
+      <prop name="font-family" value="var(--font-body)"/>
+      <prop name="font-size" value="14px"/>
+      <prop name="font-weight" value="600"/>
+      <prop name="line-height" value="normal"/>
+      <prop name="color" value="#999" darkValue="rgba(224,224,240,0.6)"/>
+      <prop name="text-align" value="center"/>
+      <prop name="white-space" value="nowrap"/>
+      <prop name="background" value="rgba(0,0,0,0.05)" darkValue="rgba(255,255,255,0.06)"/>
+      <prop name="border" value="0.5px solid rgba(0,0,0,0.05)" darkValue="0.5px solid rgba(255,255,255,0.06)"/>
+      <prop name="border-radius" value="8px"/>
+      <prop name="padding" value="3px 6px"/>
+    </css>
+    <html>
+      <![CDATA[<span class="tag">小编精选</span>]]>
+    </html>
+    <containerCSS name="tags">
+      <prop name="display" value="flex"/>
+      <prop name="gap" value="8px"/>
+      <prop name="flex-wrap" value="wrap"/>
+    </containerCSS>
+  </element>
+
+  <!-- 4.2 16:9 Image 配图 -->
+  <element id="detailImage" name="16:9配图" kind="image" position="内容区随机穿插">
+    <description>16:9 比例配图，border-radius 20px, 等比缩放。</description>
+    <css name="detailImage">
+      <prop name="width" value="100%"/>
+      <prop name="aspect-ratio" value="16 / 9"/>
+      <prop name="border-radius" value="20px"/>
+      <prop name="border" value="1px solid rgba(0,0,0,0.05)" darkValue="1px solid rgba(255,255,255,0.05)"/>
+      <prop name="overflow" value="hidden"/>
+    </css>
+    <css name="detailImage img">
+      <prop name="display" value="block"/>
+      <prop name="width" value="100%"/>
+      <prop name="height" value="100%"/>
+      <prop name="object-fit" value="cover"/>
+    </css>
+    <html>
+      <![CDATA[<div class="detailImage"><img src="..." alt="..." /></div>]]>
+    </html>
+  </element>
+
+  <!-- 4.3 Single App List 单应用 -->
+  <element id="singleApp" name="单应用list" kind="singleApp" position="内容区随机穿插">
+    <description>复用 RankingItem 组件，外层包裹 #f5f7fb 背景容器。</description>
+    <wrapperCSS name="appListContainer">
+      <prop name="background" value="#f5f7fb" darkValue="#2a2b3d"/>
+      <prop name="border-radius" value="20px"/>
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+    </wrapperCSS>
+    <wrapperCSS name="singleAppWrap">
+      <prop name="padding" value="8px 12px"/>
+    </wrapperCSS>
+    <innerComponent href="RankingItem" source="cards.tsx:450-484">
+      <rankingItemCSS source="cards.module.css:938-1008">
+        <prop name="display" value="flex" selector=".rankingListItem"/>
+        <prop name="align-items" value="center" selector=".rankingListItem"/>
+        <prop name="gap" value="12px" selector=".rankingListItem"/>
+        <prop name="padding" value="4px 0" selector=".rankingListItem"/>
+        <prop name="rankingListItem + rankingListItem" value="margin-top: 4px"/>
+        <icon name="IconBadge" size="50" plain="true"/>
+        <title font="var(--font-body)" size="16px" weight="600"/>
+        <subtitle font="var(--font-body)" size="12px" weight="600" color="#666666"/>
+        <button variant="installInverse" compact="true"/>
+      </rankingItemCSS>
+    </innerComponent>
+    <html>
+      <![CDATA[
+<div class="appListContainer singleAppWrap">
+  <div class="rankingListItem">
+    <div class="iconBadge"><img src="..." alt="..." width="50" height="50" /></div>
+    <div class="rankingListText">
+      <h4 class="rankingItemTitle">应用名称</h4>
+      <p class="rankingItemSubtitle">一句话描述</p>
+      <button class="actionButton">安装</button>
+    </div>
+  </div>
+</div>
+      ]]>
+    </html>
+  </element>
+
+  <!-- 4.4 Multi App List 多应用 -->
+  <element id="multiApp" name="多应用list" kind="multiApp" position="内容区随机穿插">
+    <description>复用 RankingItem 组件 × N（≤5），纵向排列，无背景容器，gap 4px。</description>
+    <wrapperCSS name="multiAppList">
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+      <prop name="gap" value="4px"/>
+    </wrapperCSS>
+    <innerComponent href="RankingItem" source="cards.tsx:450-484"/>
+    <html>
+      <![CDATA[
+<div class="multiAppList">
+  <div class="rankingListItem">...</div>
+  <div class="rankingListItem">...</div>
+  <div class="rankingListItem">...</div>
+  <div class="rankingListItem">...</div>
+  <div class="rankingListItem">...</div>
+</div>
+      ]]>
+    </html>
+  </element>
+
+  <!-- 4.5 Bottom App Card 底部独立应用 -->
+  <element id="bottomApp" name="底部独立应用卡片" kind="bottomApp" position="内容模块之后，BottomBar之前">
+    <description>固定在内容区底部的独立应用卡片，包含大图标、名称、描述和安装按钮。</description>
+    <wrapperCSS name="bottomAppWrap">
+      <prop name="padding" value="20px 16px"/>
+    </wrapperCSS>
+    <cardCSS name="bottomAppCard">
+      <prop name="background" value="#f5f7fb" darkValue="#2a2b3d"/>
+      <prop name="border-radius" value="20px"/>
+      <prop name="padding" value="20px 0"/>
+      <prop name="display" value="flex"/>
+      <prop name="flex-direction" value="column"/>
+      <prop name="align-items" value="center"/>
+      <prop name="gap" value="18px"/>
+    </cardCSS>
+    <iconCSS name="bottomAppIcon">
+      <prop name="width" value="80px"/>
+      <prop name="height" value="80px"/>
+      <prop name="border-radius" value="20px"/>
+      <prop name="border" value="1px solid rgba(0,0,0,0.05)" darkValue="1px solid rgba(255,255,255,0.05)"/>
+    </iconCSS>
+    <infoCSS>
+      <title font="var(--font-body)" size="18px" weight="600" color="rgba(0,0,0,0.85)" darkColor="#e0e0f0"/>
+      <desc font="var(--font-body)" size="12px" weight="600" color="rgba(0,0,0,0.45)" darkColor="rgba(224,224,240,0.45)"/>
+      <gap value="4px" between="title-desc"/>
+    </infoCSS>
+    <buttonCSS name="bottomAppButton">
+      <prop name="width" value="100%"/>
+      <prop name="height" value="48px"/>
+      <prop name="border-radius" value="24px"/>
+      <prop name="background" value="#19cb81"/>
+      <prop name="font-size" value="16px"/>
+      <prop name="font-weight" value="600"/>
+      <prop name="color" value="#ffffff"/>
+      <prop name="border" value="none"/>
+      <prop name="cursor" value="pointer"/>
+    </buttonCSS>
+  </element>
+
+  <!-- 4.6 Floating App Card 浮层应用卡片 -->
+  <element id="floatingApp" name="浮层应用卡片" kind="floatingApp" position="Shell内 ScrollArea之外, absolute bottom:84px">
+    <description>
+      当 Layer A (hero) 滚动出视野时浮现，底部独立应用安装按钮可见时消失。
+      过渡动画：transform 0.3s ease, opacity 0.3s ease。
+      出现：translateY(0), opacity:1。隐藏：translateY(120px), opacity:0。
+    </description>
+    <behavior>
+      <trigger name="show" condition="scrollTop > heroHeight + 20px AND bottomAppBtn not visible"/>
+      <trigger name="hide" condition="bottomAppBtn.getBoundingClientRect().top < shellRect.bottom - 64"/>
+      <animation name="in" duration="0.3s" easing="ease" transform="translateY(0)" opacity="1"/>
+      <animation name="out" duration="0.3s" easing="ease" transform="translateY(120px)" opacity="0"/>
+    </behavior>
+    <css name="floatingAppCard">
+      <prop name="position" value="absolute"/>
+      <prop name="bottom" value="84px"/>
+      <prop name="left" value="16px"/>
+      <prop name="right" value="16px"/>
+      <prop name="height" value="74px"/>
+      <prop name="padding" value="12px"/>
+      <prop name="border-radius" value="20px"/>
+      <prop name="background" value="rgba(255,255,255,0.8)" darkValue="rgba(34,36,51,0.8)"/>
+      <prop name="backdrop-filter" value="blur(25px)"/>
+      <prop name="-webkit-backdrop-filter" value="blur(25px)"/>
+      <prop name="box-shadow" value="0 4px 17px 0 rgba(0,0,0,0.25)"/>
+      <prop name="transition" value="transform 0.3s ease, opacity 0.3s ease"/>
+      <prop name="z-index" value="5"/>
+    </css>
+    <innerStructure>
+      <row name="floatingAppContent" display="flex" align="center" justify="space-between">
+        <left name="floatingAppLeft" display="flex" gap="12px" align="center">
+          <icon size="50×50" radius="14px"/>
+          <info>
+            <title size="16px" weight="600" color="#191919"/>
+            <desc size="12px" weight="600" color="#666"/>
+          </info>
+        </left>
+        <button width="60px" height="26px" radius="100px" bg="#19cb81" color="white"/>
+      </row>
+    </innerStructure>
+  </element>
+
+  <!-- 4.7 Bottom Bar 底部导航栏 -->
+  <element id="bottomBar" name="底部固定导航栏" kind="bottomBar" position="Shell底部 flex-shrink:0">
+    <css name="bottomBar">
+      <prop name="height" value="64px"/>
+      <prop name="display" value="grid"/>
+      <prop name="grid-template-columns" value="repeat(3, 1fr)"/>
+      <prop name="padding" value="24px 16px"/>
+      <prop name="background" value="#ffffff" darkValue="#222433"/>
+      <prop name="box-sizing" value="border-box"/>
+      <prop name="flex-shrink" value="0"/>
+    </css>
+    <css name="bottomBarItem">
+      <prop name="display" value="flex"/>
+      <prop name="gap" value="6px"/>
+      <prop name="align-items" value="center"/>
+      <prop name="justify-content" value="center"/>
+      <prop name="opacity" value="0.6"/>
+    </css>
+    <css name="bottomBarItem img">
+      <prop name="width" value="16px"/>
+      <prop name="height" value="16px"/>
+    </css>
+    <css name="bottomBarLabel">
+      <prop name="font-family" value="var(--font-body)"/>
+      <prop name="font-size" value="12px"/>
+      <prop name="font-weight" value="600"/>
+      <prop name="color" value="#191919" darkValue="#e0e0f0"/>
+    </css>
+    <icons source="src/assets/system/">
+      <file name="bottom-bar-share.svg" alt="分享"/>
+      <file name="bottom-bar-favorite.svg" alt="收藏"/>
+      <file name="bottom-bar-like.svg" alt="点赞"/>
+    </icons>
+  </element>
+
+  <!-- ===================================================================== -->
+  <!--  5. SPACING SYSTEM                                                     -->
+  <!-- ===================================================================== -->
+  <spacingSystem>
+    <moduleSpacing>
+      <rule name="preface-top-bottom" value="20px"/>
+      <rule name="preface-left-right" value="16px"/>
+      <rule name="content-top-bottom" value="20px"/>
+      <rule name="content-left-right" value="16px"/>
+      <rule name="bottomApp-top-bottom" value="20px"/>
+      <rule name="bottomApp-left-right" value="16px"/>
+    </moduleSpacing>
+
+    <internalSpacing>
+      <rule name="tags-gap" value="8px"/>
+      <rule name="tags-to-text" value="12px"/>
+      <rule name="section-gap" value="20px" appliesTo=".content"/>
+      <rule name="section-inner-gap" value="12px" appliesTo=".section"/>
+      <rule name="paragraph-gap" value="12px"/>
+      <rule name="list-item-gap" value="4px"/>
+      <rule name="list-indent" value="22px"/>
+      <rule name="bottomApp-title-desc" value="4px"/>
+      <rule name="bottomApp-desc-button" value="18px"/>
+    </internalSpacing>
+
+    <separator>
+      <rule name="line-thickness" value="1px"/>
+      <rule name="line-color" value="rgba(0,0,0,0.05)" darkValue="rgba(255,255,255,0.05)"/>
+      <rule name="horizontal-margin" value="0 16px"/>
+    </separator>
+
+    <bottomPadding>
+      <rule name="scroll-reserve" value="180px" appliesTo="padding-bottom on .body"/>
+    </bottomPadding>
+  </spacingSystem>
+
+  <!-- ===================================================================== -->
+  <!--  6. DESIGN TOKEN MAPPINGS                                              -->
+  <!-- ===================================================================== -->
+  <designTokens source="src/tokens/index.ts">
+    <tokenMap>
+      <map specValue="#191919" token="colors.text.primary"/>
+      <map specValue="#666666" token="colors.text.secondary"/>
+      <map specValue="#999" token="colors.text.tertiary"/>
+      <map specValue="#f5f7fb" token="colors.bg.onboarding100"/>
+      <map specValue="#ffffff" token="colors.bg.default"/>
+      <map specValue="#19cb81" token="colors.brand.bottomNav"/>
+      <map specValue="rgba(0,0,0,0.05)" token="colors.button.tap"/>
+      <map specValue="#222433" darkShellBg="Shell dark background"/>
+      <map specValue="#2a2b3d" darkAppListBg="App list dark background"/>
+    </tokenMap>
+  </designTokens>
+
+  <!-- ===================================================================== -->
+  <!--  7. DATA MODEL                                                         -->
+  <!-- ===================================================================== -->
+  <dataModel>
+    <type name="TopicDetailContent" desc="Layer B 顶层数据结构">
+      <field name="tags" type="string[]" desc="标签列表, 至少1个, 前言模块第一行"/>
+      <field name="prefaceText" type="string | InlineText[]" optional="true" desc="前言正文, 标签下方, ≤100字"/>
+      <field name="blocks" type="DetailBlock[]" desc="内容区元素列表, 随机自由组合"/>
+      <field name="recommends" type="DetailRecommendItem[]" optional="true" desc="推荐模块 (当前隐藏)"/>
+      <field name="bottomApp" type="BottomAppCard" optional="true" desc="底部独立应用卡片"/>
+    </type>
+
+    <type name="DetailBlock" desc="内容区元素块">
+      <field name="kind" type="DetailBlockKind" desc="元素类型"/>
+      <field name="text" type="string | InlineText[]" desc="文本内容 (支持加粗内联)"/>
+      <field name="items" type="string[]" desc="无序列表项 (kind=unorderedList)"/>
+      <field name="src" type="string" desc="图片地址 (kind=image)"/>
+      <field name="alt" type="string" desc="图片替代文本 (kind=image)"/>
+      <field name="appItem" type="CardListItem" desc="单个应用数据 (kind=singleApp)"/>
+      <field name="appItems" type="CardListItem[]" desc="多个应用数据 (kind=multiApp)"/>
+    </type>
+
+    <type name="DetailBlockKind" desc="元素类型枚举">
+      <value name="h1" desc="一级标题 20sp/700"/>
+      <value name="h2" desc="二级标题 18sp/700"/>
+      <value name="paragraph" desc="正文 14sp/500"/>
+      <value name="unorderedList" desc="无序列表"/>
+      <value name="image" desc="16:9 配图"/>
+      <value name="singleApp" desc="单应用卡片"/>
+      <value name="multiApp" desc="多应用列表"/>
+    </type>
+
+    <type name="InlineText" desc="内联文本格式">
+      <field name="text" type="string"/>
+      <field name="bold" type="boolean" optional="true"/>
+    </type>
+
+    <type name="BottomAppCard" desc="底部独立应用数据">
+      <field name="iconSrc" type="string"/>
+      <field name="iconAlt" type="string" optional="true"/>
+      <field name="title" type="string"/>
+      <field name="description" type="string"/>
+      <field name="ctaLabel" type="string"/>
+    </type>
+
+    <type name="CardListItem" desc="应用列表项 (复用 RankingItem 组件)">
+      <field name="id" type="string"/>
+      <field name="title" type="string"/>
+      <field name="subtitle" type="string" optional="true"/>
+      <field name="iconSrc" type="string"/>
+      <field name="iconAlt" type="string"/>
+      <field name="ctaLabel" type="string" optional="true"/>
+      <field name="ctaTone" type="CardActionTone" optional="true"/>
+    </type>
+
+    <type name="DetailRecommendItem" desc="推荐卡片 (预留)">
+      <field name="imageSrc" type="string"/>
+      <field name="imageAlt" type="string"/>
+      <field name="title" type="string"/>
+      <field name="subtitle" type="string"/>
+    </type>
+  </dataModel>
+
+  <!-- ===================================================================== -->
+  <!--  8. CONTENT BLOCK ROUTING RULES                                        -->
+  <!-- ===================================================================== -->
+  <contentRouting>
+    <description>
+      内容区的 DetailBlock[] 按以下规则自动分组为 sections:
+      - 遇到 h1, h2, multiApp 的 block 时，开启新的 section
+      - paragraph, unorderedList, image, singleApp 归入当前 section
+      - section 内部 gap = 12px
+      - section 之间 gap = 20px
+    </description>
+
+    <example>
+      <blocks>
+        <b kind="h2">求知应用精选</b>          <!-- → section[0] 开始 -->
+        <b kind="paragraph">..."</b>           <!-- → section[0] 内 -->
+        <b kind="h2">知识社区</b>              <!-- → section[1] 开始 -->
+        <b kind="paragraph">...</b>            <!-- → section[1] 内 -->
+        <b kind="unorderedList" items="3"/>     <!-- → section[1] 内 -->
+        <b kind="singleApp"/>                  <!-- → section[1] 内 -->
+        <b kind="multiApp" items="5"/>         <!-- → section[2] 开始 -->
+        <b kind="paragraph">...</b>            <!-- → section[2] 内 -->
+      </blocks>
+    </example>
+  </contentRouting>
+
+  <!-- ===================================================================== -->
+  <!--  9. DARK MODE                                                          -->
+  <!-- ===================================================================== -->
+  <darkMode selector="[data-theme='dark']">
+    <token name="body-bg" value="#222433"/>
+    <token name="body-text" value="rgba(224,224,240,0.6)"/>
+    <token name="heading-color" value="#e0e0f0"/>
+    <token name="tag-bg" value="rgba(255,255,255,0.06)"/>
+    <token name="tag-border" value="rgba(255,255,255,0.06)"/>
+    <token name="tag-color" value="rgba(224,224,240,0.6)"/>
+    <token name="separator-color" value="rgba(255,255,255,0.05)"/>
+    <token name="image-border" value="rgba(255,255,255,0.05)"/>
+    <token name="appList-bg" value="#2a2b3d"/>
+    <token name="bottomAppCard-bg" value="#2a2b3d"/>
+    <token name="bottomAppTitle-color" value="#e0e0f0"/>
+    <token name="bottomAppDesc-color" value="rgba(224,224,240,0.45)"/>
+    <token name="bottomAppIcon-border" value="rgba(255,255,255,0.05)"/>
+    <token name="bottomBar-bg" value="#222433"/>
+    <token name="bottomBarLabel-color" value="#e0e0f0"/>
+    <token name="floatingAppCard-bg" value="rgba(34,36,51,0.8)"/>
+    <token name="floatingAppTitle-color" value="#e0e0f0"/>
+    <token name="floatingAppSubtitle-color" value="rgba(224,224,240,0.6)"/>
+    <token name="floatingAppIcon-border" value="rgba(255,255,255,0.05)"/>
+  </darkMode>
+
+  <!-- ===================================================================== -->
+  <!--  10. INTERACTION BEHAVIORS                                             -->
+  <!-- ===================================================================== -->
+  <interactions>
+    <interaction name="tag-click" type="noop" desc="标签仅展示，无交互"/>
+    <interaction name="app-item-click" type="openAppDetail" desc="点击 RankingItem 触发应用详情"/>
+    <interaction name="bottomApp-install" type="install" desc="点击安装按钮触发下载/安装流程"/>
+    <interaction name="bottomBar-share" type="share" desc="点击分享触发系统分享面板"/>
+    <interaction name="bottomBar-favorite" type="favorite" desc="点击收藏切换收藏状态"/>
+    <interaction name="bottomBar-like" type="like" desc="点击点赞切换点赞状态"/>
+    <interaction name="floatingApp-show" type="scroll" desc="滚动超过hero高度+20px时浮现"/>
+    <interaction name="floatingApp-hide" type="scroll" desc="底部应用安装按钮可见时消失"/>
+    <interaction name="floatingApp-animation" type="transition" desc="transform 0.3s ease + opacity 0.3s ease"/>
+  </interactions>
+
+  <!-- ===================================================================== -->
+  <!--  ASSET REFERENCES                                                     -->
+  <!-- ===================================================================== -->
+  <assets>
+    <pool name="appIconPool" path="src/assets/cards/应用icon/"/>
+    <pool name="wallpaperPool" path="src/assets/cards/壁纸/"/>
+    <pool name="topicDetailPool" path="src/assets/xiangqing/专题详情/"/>
+    <system name="bottom-bar-share" path="src/assets/system/bottom-bar-share.svg"/>
+    <system name="bottom-bar-favorite" path="src/assets/system/bottom-bar-favorite.svg"/>
+    <system name="bottom-bar-like" path="src/assets/system/bottom-bar-like.svg"/>
+    <font name="HYQiHei" weight="400" path="src/assets/fonts/HYQiHei-55S-7.otf"/>
+    <font name="HYQiHei" weight="600" path="src/assets/fonts/HYQiHei-70S-10.otf"/>
+  </assets>
+
+</spec>

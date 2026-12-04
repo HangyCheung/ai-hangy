@@ -1,0 +1,22 @@
+{
+  "sourceNode": "4343:27231",
+  "sourceFile": "JakQ1Sd8r5p7GmDxsX2CyR",
+  "note": "小游戏占位数据：名称与图标取自 Figma 4343:27231（同一行 14 个秒玩入口），分类为占位分组。",
+  "iconDir": "/icons/figma/minigames/",
+  "records": [
+    { "name": "斗地主", "slug": "01-doudizhu", "group": "棋牌", "description": "经典斗地主，秒玩即开" },
+    { "name": "QQ农场", "slug": "02-qq-farm", "group": "模拟经营", "description": "种菜偷菜，经营你的农场" },
+    { "name": "天天象棋", "slug": "03-tiantian-xiangqi", "group": "棋牌", "description": "经典象棋对战" },
+    { "name": "塔防精灵", "slug": "04-tower-defense-elf", "group": "策略塔防", "description": "布阵塔防，抵御进攻" },
+    { "name": "口袋奇兵", "slug": "05-pocket-warriors", "group": "策略塔防", "description": "合成部队，策略对战" },
+    { "name": "大掌柜", "slug": "06-dazhanggui", "group": "模拟经营", "description": "经营商铺，做大掌柜" },
+    { "name": "冰河时代", "slug": "07-ice-age", "group": "休闲益智", "description": "冰河题材休闲闯关" },
+    { "name": "浪漫餐厅", "slug": "08-romantic-restaurant", "group": "模拟经营", "description": "经营餐厅，解锁美食" },
+    { "name": "渔力全开", "slug": "09-fishing", "group": "休闲益智", "description": "轻松钓鱼，收集鱼种" },
+    { "name": "人生无限", "slug": "10-life-infinite", "group": "模拟经营", "description": "模拟人生，自由发展" },
+    { "name": "甄嬛传", "slug": "11-zhenhuan", "group": "角色扮演", "description": "宫廷剧情角色扮演" },
+    { "name": "上个了车", "slug": "12-shanggeleche", "group": "休闲益智", "description": "休闲挪车解谜" },
+    { "name": "消消水果", "slug": "13-fruit-crush", "group": "休闲益智", "description": "水果消除小游戏" },
+    { "name": "空格之境", "slug": "14-empty-space-realm", "group": "角色扮演", "description": "放置冒险角色扮演" }
+  ]
+}

@@ -1,0 +1,906 @@
+/* 小编推荐 · 二级详情（页面内卡片）
+ *
+ * 只做版式与容器：内容元素全部复用站点组件（ListItemAppSpecimen / 原生文本与图片）。
+ * 颜色 / 间距 / 圆角 / 字体一律引用 generated/tokens.css 的变量；
+ * 70% × 90% 是版式比例，不是设计值。
+ *
+ * 容器规则（与二期浮窗同源）：
+ *   标题 / 文本 / 图片 / 底部独立应用卡：上下 p_list_item_2，左右 screen_margin
+ *   单应用组 / 多应用组：上下 p_list_item_1，左右 app_grid_padding
+ *   滚动悬浮单应用卡：四边 screen_margin
+ *   内容区整体上下：responsive/list_item_padding（Phone 8 / Pad 16）
+ */
+
+.editor-detail {
+  --editor-screen-margin: var(--android-spacing-screen-margin-phone);
+  --editor-app-grid-padding: var(--android-spacing-app-grid-padding-phone);
+  --editor-list-item-padding: var(--android-spacing-list-item-padding-phone);
+
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  align-items: stretch;
+  justify-content: center;
+  /* 卡片外的整页底色 */
+  background: var(--color-ui-basic-bg-base-1);
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-system);
+}
+
+.editor-detail[data-frame-kind^="pad"] {
+  --editor-screen-margin: var(--android-spacing-screen-margin-pad);
+  --editor-app-grid-padding: var(--android-spacing-app-grid-padding-pad);
+  --editor-list-item-padding: var(--android-spacing-list-item-padding-pad);
+}
+
+/* Phone 铺满；Pad 浮层仍按竖屏 70% × 90%、横屏 50% × 90% 居中。 */
+.editor-detail-card {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  /* 内容卡面：与探索频道榜单二级页同一口径。
+     fill_list_item_card 是半透明填充，先垫不透明页面底色再叠 token：
+     浅色 = 不透明白，深色 = 12% 白叠页面底。 */
+  background-color: var(--color-ui-basic-bg-base-1);
+  background-image: linear-gradient(
+    var(--color-ui-advanced-fill-list-item-card),
+    var(--color-ui-advanced-fill-list-item-card)
+  );
+}
+
+.editor-detail[data-presentation="float"][data-frame-kind^="pad"] .editor-detail-card {
+  width: 70%;
+  height: min(calc(var(--dp-frame-height, 100%) * 0.9), 100%);
+  align-self: center;
+  border-radius: var(--android-r-l1);
+}
+
+.editor-detail[data-presentation="float"][data-frame-kind="pad-landscape"] .editor-detail-card {
+  width: 50%;
+}
+
+/* Pad 独立二级页：整页平铺，不再使用居中浮窗卡片。 */
+.editor-detail[data-layout="split"] {
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.editor-detail[data-layout="split"] .editor-detail-card {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background: var(--color-ui-basic-bg-base-1);
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-card {
+  flex-direction: row;
+}
+
+/* Pad 横屏左侧背景图四边铺满；仅内容层左右与底部内缩 30dp。 */
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-hero-pane {
+  padding: 0;
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] :is(
+  .editor-detail-hero[data-editor-scheme="editor-single"] .editor-detail-hero-image,
+  .editor-detail-hero[data-editor-scheme="editor-multi"] .editor-detail-hero-image
+) {
+  height: 100%;
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-hero-copy {
+  right: var(--android-spacing-screen-margin-pad);
+  bottom: calc(var(--android-spacing-screen-margin-pad) + var(--android-h-xl));
+  left: var(--android-spacing-screen-margin-pad);
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-hero-icons {
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: calc(var(--android-spacing-screen-margin-pad) + var(--android-h-xl));
+  padding: 0 var(--android-spacing-screen-margin-pad) var(--android-spacing-screen-margin-pad);
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-hero-app-row {
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: calc(var(--android-spacing-screen-margin-pad) + var(--android-h-xl));
+  padding: 0 var(--android-spacing-screen-margin-pad) var(--android-spacing-screen-margin-pad);
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-hero-app-row::before {
+  right: calc(var(--android-spacing-screen-margin-pad) + var(--android-size-12));
+  left: calc(var(--android-spacing-screen-margin-pad) + var(--android-size-12));
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] :is(
+  .card-group-editor-gradient.is-single,
+  .card-group-editor-gradient.is-multi
+) {
+  bottom: calc(var(--android-spacing-screen-margin-pad) + var(--android-h-xl));
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-card {
+  flex-direction: column;
+}
+
+.editor-detail[data-layout="split"] .editor-detail-hero-pane {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  flex: 0 0 var(--editor-hero-share, 50%);
+  overflow: hidden;
+}
+
+.editor-detail[data-layout="split"] .editor-detail-hero-pane .editor-detail-hero {
+  width: 100%;
+  height: 100%;
+}
+
+.editor-detail[data-layout="split"] .editor-detail-content-pane {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0;
+  overflow: hidden;
+}
+
+.editor-detail[data-layout="split"] .editor-detail-content-pane > .editor-detail-scroll {
+  width: 100%;
+  max-width: var(--editor-content-max-width);
+  margin-inline: auto;
+}
+
+/* Pad 竖屏头图：背景继续通栏，标题与信息组收进和正文一致的 560dp 居中轨道。 */
+/* Pad 竖屏整页只有一个滚动容器：头图先占首屏 40%，随后正文向上滚走。 */
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-card > .editor-detail-scroll {
+  display: flex;
+  width: 100%;
+  max-width: none;
+  flex-direction: column;
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-portrait-hero {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  flex: 0 0 40%;
+  overflow: hidden;
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-portrait-hero .editor-detail-hero {
+  height: 100%;
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-portrait-content {
+  width: 100%;
+  max-width: var(--editor-content-max-width);
+  min-height: 60%;
+  flex: 1 0 auto;
+  margin-inline: auto;
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-hero-copy {
+  right: auto;
+  left: 50%;
+  width: 100%;
+  max-width: var(--editor-content-max-width);
+  transform: translateX(-50%);
+}
+
+/* 底部色带继续通栏，图标轨道收进与正文一致的 560dp。 */
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-hero-icons {
+  padding-inline: max(
+    var(--android-size-12),
+    calc((100% - var(--editor-content-max-width)) / 2)
+  );
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-hero-app-row .list-item-app-specimen.is-page.is-dark {
+  width: 100% !important;
+  max-width: var(--editor-content-max-width) !important;
+  margin-inline: auto;
+}
+
+/* Pad 横屏右栏：顶部操作浮窗与正文同宽，正文紧接其下。 */
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-titlebar-float {
+  position: absolute;
+  top: var(--android-spacing-screen-margin-pad);
+  left: 50%;
+  z-index: 5;
+  width: 100%;
+  max-width: var(--editor-content-max-width);
+  height: var(--android-size-56);
+  transform: translateX(-50%);
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-titlebar-float .titlebar-demo-row {
+  height: 100%;
+  padding-inline: 0;
+}
+
+/* 右栏滚动区铺满整个内容栏：初始内容从 Title Bar 下方开始，滚动后进入
+   Title Bar / ScrollOverlay 下方，并在画板边缘被裁切。 */
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-content-pane > .editor-detail-scroll {
+  position: absolute;
+  inset: 0;
+  padding-block-start: calc(
+    var(--android-spacing-screen-margin-pad) + var(--android-size-56)
+  );
+}
+
+.editor-detail[data-frame-kind="pad-landscape"][data-layout="split"] .editor-detail-body {
+  padding-block: var(--android-size-8) var(--editor-list-item-padding);
+}
+
+/* 横屏正文滚动后，只在右侧 50% 内容栏内显示从画板顶边开始的 S 档 96dp 渐变。 */
+.editor-detail-scroll-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 3;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dp-motion-overlay, 80ms) linear;
+}
+
+.editor-detail-scroll-overlay[data-visible="true"] {
+  opacity: 1;
+}
+
+.editor-detail[data-layout="split"] .editor-detail-content-pane > .editor-detail-bottom-overlay,
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-card > .editor-detail-bottom-overlay {
+  right: auto;
+  left: 50%;
+  width: 100%;
+  max-width: var(--editor-content-max-width);
+  transform: translateX(-50%);
+}
+
+/* Pad 没有壳层 Title Bar：V05 专题栏组件浮在卡片顶部，动作组距上 / 右各 30dp。 */
+.editor-detail-close-layer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.editor-detail-close-layer .titlebar-demo-row {
+  height: auto;
+  min-height: 0;
+  padding: var(--android-spacing-screen-margin-pad) var(--android-spacing-screen-margin-pad) 0;
+  /* 专题栏在 Pad 上只有右侧动作组，别被 .pad 的 space-between 推到左边。 */
+  justify-content: flex-end;
+}
+
+.editor-detail-close-layer .titlebar-demo-actions {
+  pointer-events: auto;
+}
+
+/* Pad 竖屏固定 Title Bar：状态栏下固定 56dp，动作组随容器垂直居中。 */
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-close-layer {
+  top: var(--android-spacing-screen-margin-pad);
+  height: var(--android-size-56);
+}
+
+.editor-detail[data-frame-kind="pad-portrait"][data-layout="split"] .editor-detail-close-layer .titlebar-demo-row {
+  height: 100%;
+  padding: 0 var(--android-spacing-screen-margin-pad);
+}
+
+/* 竖屏整页滚动时，遮罩固定在画板顶部。 */
+.editor-detail-scroll-overlay-portrait {
+  z-index: 3;
+}
+
+/* 内容区滚动：不显示滚动条，滚动能力保留 */
+.editor-detail-scroll {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  /* 与真机内容区同一收尾规则：滚到底时末条内容与卡片底边留 h/l1。 */
+  padding-block-end: var(--android-h-l1);
+}
+
+.editor-detail-scroll::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+.editor-detail-body {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  /* 内容区整体上下 padding 取 responsive/list_item_padding（Phone 8 / Pad 16）。 */
+  padding-block: var(--editor-list-item-padding);
+  /* 卡面已由 .editor-detail-card 铺好合成色，内容区不再叠第二层。 */
+  background: transparent;
+}
+
+/* ─── 头图区（与探索频道卡片头部同构）───────────────────────────────
+ * 高度固定：单应用 / 多应用统一 392dp（Figma 5133:234444 / 585:273790），
+ * 不随卡片宽度缩放；图片通栏，底部压暗保证标题可读。 */
+.editor-detail-hero-pane.is-card-preview,
+.editor-detail-portrait-hero.is-card-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--editor-screen-margin);
+  background: var(--color-ui-basic-bg-base-1);
+}
+
+.editor-detail[data-layout="split"] .editor-detail-hero-pane.is-card-preview > .editor-detail-hero[data-card-preview="true"] {
+  width: min(100%, var(--editor-card-preview-width));
+  height: auto;
+  aspect-ratio: var(--editor-card-preview-ratio);
+  border-radius: var(--android-r-l1);
+  box-shadow: var(--effect-shadow-card);
+}
+
+.editor-detail-card-preview.is-standard {
+  display: flex;
+  flex-direction: column;
+  padding: var(--android-p-list-item-4) 0;
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    var(--editor-card-preview-start) 0%,
+    var(--editor-card-preview-end) 100%
+  );
+}
+
+.editor-detail-card-preview-tracks {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--android-g-list-item-4);
+  overflow: hidden;
+}
+
+.editor-detail-card-preview-track {
+  display: flex;
+  width: max-content;
+  gap: var(--android-g-list-item-5);
+  will-change: transform;
+}
+
+.editor-detail-card-preview-track.is-forward {
+  animation: editor-card-marquee-left 120s linear infinite;
+}
+
+.editor-detail-card-preview-track.is-reverse {
+  animation: editor-card-marquee-right 144s linear infinite;
+}
+
+.editor-detail-card-preview-icon {
+  position: relative;
+  width: var(--android-h-xl);
+  height: var(--android-h-xl);
+  overflow: hidden;
+  border-radius: var(--android-r-l1);
+  box-shadow: var(--effect-shadow-card);
+  flex: none;
+}
+
+.editor-detail-card-preview-icon::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--android-stroke-width) var(--color-ui-basic-line-1);
+  content: "";
+  pointer-events: none;
+}
+
+.editor-detail-card-preview-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.editor-detail-card-preview-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--android-g-list-item-1);
+  padding: 0 var(--android-p-list-item-4);
+}
+
+.editor-detail-card-preview-copy span {
+  color: var(--color-on-light-surface-2);
+  font-size: var(--android-style-type-subtitle2-regular-font-size);
+  font-weight: var(--android-style-type-subtitle2-regular-font-weight);
+  line-height: 1.33;
+}
+
+.editor-detail-card-preview-copy strong {
+  color: var(--color-on-light-surface-1);
+  font-family: var(--font-system);
+  font-size: var(--android-style-type-title3-bold-font-size);
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+  line-height: 1.2;
+}
+
+@keyframes editor-card-marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes editor-card-marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .editor-detail-card-preview-track {
+    animation-play-state: paused;
+  }
+}
+
+.editor-detail-hero {
+  position: relative;
+  width: 100%;
+  flex: 0 0 auto;
+  overflow: hidden;
+  background: var(--color-ui-basic-fill-element-2);
+  color: var(--color-on-accent-default);
+  /* 与小编推荐卡同一套压暗口径 */
+  --card-scrim-50: rgba(0, 0, 0, .5);
+  /* 取色完成前的兜底，避免 var() 未定义把整条 background 判为无效 */
+  --card-gradient-single-rgb: 0 0 0;
+  --card-gradient-multi-rgb: 0 0 0;
+}
+
+.editor-detail-hero[data-editor-scheme="editor-single"] {
+  height: 392px;
+}
+
+.editor-detail-hero[data-editor-scheme="editor-multi"] {
+  height: 392px;
+}
+
+.editor-detail-hero-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 多应用：图片只铺到图标行上沿（74dp），下方图标行取封面主色 + 50% 压暗。 */
+.editor-detail-hero[data-editor-scheme="editor-multi"] .editor-detail-hero-image {
+  height: calc(100% - 80px);
+}
+
+/* 单应用详情头部复用小编推荐·单应用卡：
+   封面铺到单应用行上沿，文案带 69dp，单应用行 80dp 吸附底部。 */
+.editor-detail-hero[data-editor-scheme="editor-single"] .editor-detail-hero-image {
+  height: calc(100% - 80px);
+}
+
+.editor-detail-hero-copy {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  height: 65px;
+  align-items: center;
+  padding: 0 var(--android-size-12);
+}
+
+/* 多应用：文案行压在图标的上一行，与封面一致 */
+.editor-detail-hero[data-editor-scheme="editor-multi"] .editor-detail-hero-copy {
+  bottom: 80px;
+  height: 69px;
+  padding: 0 14px;
+}
+
+.editor-detail-hero[data-editor-scheme="editor-single"] .editor-detail-hero-copy {
+  bottom: 80px;
+  height: 69px;
+  padding: 0 14px;
+}
+
+.editor-detail-hero-copy-inner {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: var(--android-g-list-item-1);
+  padding: 0 var(--android-g-list-item-1);
+}
+
+.editor-detail-hero-copy strong {
+  overflow: hidden;
+  color: var(--color-on-accent-default);
+  font-family: var(--android-style-type-title2-bold-font-family, var(--font-system));
+  font-size: var(--android-style-type-title2-bold-font-size);
+  font-weight: var(--android-style-type-title2-bold-font-weight);
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.editor-detail-hero-copy small {
+  overflow: hidden;
+  color: var(--color-on-accent-default);
+  font-family: var(--android-style-type-subtitle2-regular-font-family, var(--font-system));
+  font-size: var(--android-style-type-subtitle2-regular-font-size);
+  font-weight: var(--android-style-type-subtitle2-regular-font-weight);
+  line-height: 1.33;
+  opacity: 0.8;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 4 列图标行：360 宽时列宽 82，图标 16 / 98 / 180 / 262，与 Figma 一致 */
+.editor-detail-hero-icons {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: grid;
+  height: 80px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  padding: 0 var(--android-size-12);
+  border-top: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  /* 与封面图标行一致：封面主色 + 50% 压暗 */
+  background-color: rgb(var(--card-gradient-multi-rgb, 0 0 0));
+  background-image: linear-gradient(var(--card-scrim-50), var(--card-scrim-50));
+}
+
+.editor-detail-hero-icon {
+  width: var(--android-size-50);
+  height: var(--android-size-50);
+  overflow: hidden;
+  border-radius: var(--android-r-m2);
+  flex-shrink: 0;
+}
+
+.editor-detail-hero-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.editor-detail-hero-icon.is-game { border-radius: 999px; }
+
+/* 单应用详情头部的单应用行：与卡片底部应用行同源。 */
+.editor-detail-hero-app-row {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 80px;
+  padding-inline: 0;
+  background-color: rgb(var(--card-gradient-multi-rgb, 0 0 0));
+  background-image: linear-gradient(var(--card-scrim-50), var(--card-scrim-50));
+}
+
+.editor-detail-hero-app-row::before {
+  position: absolute;
+  top: -.3px;
+  right: 12px;
+  left: 12px;
+  height: var(--android-stroke-width, 0.6px);
+  background: var(--color-ui-basic-line-1);
+  content: "";
+}
+
+.editor-detail-hero-app-row .list-item-app-specimen.is-page.is-dark {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: 80px !important;
+  min-height: 80px !important;
+  /* 左右内距交给 ListItemAppPage Element 自身（12dp），这里不重复叠加。 */
+  padding: 0 var(--android-size-12) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.editor-detail-hero-app-row .list-item-app-copy strong {
+  color: var(--color-on-accent-default) !important;
+}
+
+.editor-detail-hero-app-row .list-item-app-copy small {
+  color: var(--color-on-accent-default) !important;
+  opacity: .8;
+}
+
+/* ─── 标题 / 文本 / 图片 ────────────────────────────────────────────── */
+.editor-detail-block {
+  padding: var(--android-p-list-item-2) var(--editor-screen-margin);
+}
+
+/* 标题 · Title 3-bold */
+.editor-detail-title {
+  margin: 0;
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--android-style-type-title3-bold-font-family, var(--font-system));
+  font-size: var(--android-style-type-title3-bold-font-size);
+  font-weight: var(--android-style-type-title3-bold-font-weight);
+  line-height: normal;
+  overflow-wrap: break-word;
+}
+
+/* 文本 · Body 1-regular */
+.editor-detail-text {
+  margin: 0;
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--android-style-type-body1-regular-font-family, var(--font-system));
+  font-size: var(--android-style-type-body1-regular-font-size);
+  font-weight: var(--android-style-type-body1-regular-font-weight);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+/* 图片 · 16:9 · r_m3 */
+.editor-detail-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-m3);
+  background: var(--color-ui-basic-fill-element-2);
+}
+
+.editor-detail-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ─── 单应用组 / 多应用组 ───────────────────────────────────────────── */
+.editor-detail-app-group {
+  /* 应用组左右取 app_grid_padding（Phone 4 / Pad 18），行内 12dp 由组件自己给。 */
+  padding: var(--android-p-list-item-1) var(--editor-app-grid-padding);
+}
+
+/* 多应用组元素之间间距 0，分隔线归元素自身（组内统一隐藏，避免间距叠加） */
+.editor-detail-app-group.is-multi {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ListItemAppPage Element：清掉组件页的卡片外壳，只保留行本体 */
+.editor-detail .list-item-app-specimen.is-page {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: var(--android-h-xl) !important;
+  min-height: var(--android-h-xl) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  /* 左右 12dp 用 ListItemAppPage Element 自身的行内距，外层容器不再补。 */
+  padding: 0 var(--android-size-12) !important;
+  outline: none !important;
+}
+
+.editor-detail .list-item-app-specimen.is-page::after {
+  /* 分隔线归 ListItemAppPage Element 自身；右端与按钮同宽收进 12dp。 */
+  right: var(--android-size-12) !important;
+  background: var(--color-ui-basic-line-1) !important;
+}
+
+.editor-detail .list-item-app-specimen.is-page:hover,
+.editor-detail .list-item-app-specimen.is-page:focus-visible {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.editor-detail .list-item-app-specimen.is-page .list-item-app-content {
+  height: var(--android-h-xl) !important;
+  min-height: var(--android-h-xl) !important;
+  grid-template-columns: var(--android-size-56) minmax(0, 1fr) auto !important;
+  gap: var(--android-size-12) !important;
+  align-items: center !important;
+  padding: 0 !important;
+}
+
+.editor-detail .list-item-app-specimen.is-page .list-item-app-icon {
+  width: var(--android-size-56) !important;
+  height: var(--android-size-56) !important;
+  overflow: hidden !important;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-m3) !important;
+  background: var(--color-ui-basic-fill-element-2);
+}
+/* 秒玩 / 小游戏：详情列表里的 APP icon 与卡片内一致，使用 999 圆角。 */
+.editor-detail .list-item-app-specimen.is-page.is-game .list-item-app-icon,
+.editor-detail .list-item-app-specimen.is-card.is-game .list-item-app-icon {
+  border-radius: var(--android-r-full) !important;
+}
+
+.editor-detail .list-item-app-specimen.is-page .list-item-app-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editor-detail .list-item-app-specimen.is-page .list-item-app-copy {
+  min-width: 0 !important;
+  gap: var(--android-g-list-item-1) !important;
+  padding: 0;
+}
+
+.editor-detail .list-item-app-specimen.is-page .list-item-app-copy strong {
+  color: var(--color-ui-basic-text-1);
+}
+
+.editor-detail .list-item-app-specimen.is-page .list-item-app-copy small {
+  color: var(--color-ui-basic-text-2);
+}
+
+/* 按压：整行 80% + 内容层缩到 96%（由组件自带的 is-pressed 驱动） */
+.editor-detail .list-item-app-specimen.is-page {
+  transition: opacity var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1));
+}
+.editor-detail .list-item-app-specimen.is-page.is-pressed {
+  opacity: 0.8 !important;
+}
+
+.editor-detail .list-item-app-specimen.is-page > .list-item-app-content {
+  transition: transform var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1));
+}
+.editor-detail .list-item-app-specimen.is-page.is-pressed > .list-item-app-content {
+  transform: scale(0.96) !important;
+  transform-origin: center center;
+}
+
+/* ─── 滚动悬浮单应用卡 ─────────────────────────────────────────────── */
+.editor-detail-floating {
+  padding: var(--editor-screen-margin);
+}
+
+.editor-detail-floating-surface {
+  height: var(--android-h-xl);
+  overflow: hidden;
+  border-radius: var(--android-r-l1);
+  /* 滚动悬浮单应用卡：底色固定 bg/base/3，阴影固定 shadow-card。 */
+  background-color: var(--color-ui-basic-bg-base-3) !important;
+  box-shadow: var(--effect-shadow-card) !important;
+}
+
+/* ─── 底部独立应用卡（覆盖层）───────────────────────────────────────── */
+.editor-detail-bottom-anchor {
+  height: 0;
+  overflow: hidden;
+}
+
+.editor-detail-bottom-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 4;
+  padding: var(--editor-screen-margin);
+  pointer-events: none;
+}
+
+.editor-detail-bottom-layer {
+  transform: translateY(100%);
+  opacity: 0;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease-out;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+/* 卡片完整露出后才接收点击，淡入 / 淡出途中不拦截正文操作 */
+.editor-detail-bottom-layer[data-visible="true"] {
+  pointer-events: auto;
+}
+
+.editor-detail-bottom-card {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--android-p-list-item-5);
+  padding: var(--android-size-20) 0;
+  border-radius: var(--android-r-l1);
+  background: var(--color-ui-basic-fill-element-1);
+}
+
+.editor-detail-bottom-icon {
+  width: var(--android-h-xl);
+  height: var(--android-h-xl);
+  overflow: hidden;
+  border: var(--android-stroke-width) solid var(--color-ui-basic-line-1);
+  border-radius: var(--android-r-l2);
+  flex-shrink: 0;
+}
+
+.editor-detail-bottom-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.editor-detail-bottom-icon.is-game { border-radius: 999px; }
+
+.editor-detail-bottom-copy {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--android-g-list-item-1);
+  padding: 0 var(--android-g-list-item-5);
+  text-align: center;
+}
+
+.editor-detail-bottom-copy strong {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--font-system);
+  font-size: var(--android-size-title-18);
+  font-weight: var(--android-style-type-title2-bold-font-weight);
+  line-height: normal;
+}
+
+.editor-detail-bottom-copy small {
+  color: var(--color-ui-basic-text-1);
+  font-family: var(--android-style-type-subtitle2-bold-font-family, var(--font-system));
+  font-size: var(--android-style-type-subtitle2-bold-font-size);
+  font-weight: var(--android-style-type-subtitle2-bold-font-weight);
+  line-height: normal;
+  overflow-wrap: break-word;
+}
+
+.editor-detail-bottom-action {
+  display: flex;
+  width: var(--android-mw-button-l);
+  height: var(--android-h-l1);
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--android-r-full);
+  background: var(--color-functional-green-6);
+  color: var(--color-on-accent-default);
+  font-family: var(--font-system);
+  font-size: var(--android-style-type-button3-bold-font-size);
+  font-weight: var(--android-style-type-button3-bold-font-weight);
+  line-height: var(--android-style-type-button3-bold-line-height);
+  cursor: pointer;
+  transition: opacity var(--dp-motion-press, 250ms) var(--dp-ease-press, cubic-bezier(.2, 0, 0, 1));
+}
+
+.editor-detail-bottom-action:active {
+  opacity: 0.8;
+}
+.editor-detail-bottom-action.is-game {
+  background: var(--color-ui-basic-fill-element-2);
+  color: var(--color-functional-blue-6);
+}

@@ -1,0 +1,98 @@
+<!--
+  底部独立应用卡片 (BottomApp) Spec
+  ─────────────────────────────────
+  位置：内容模块之后，BottomBar 之前
+  80×80 icon + 18px标题 + 12px描述 + 48px绿色安装按钮
+-->
+<element id="bottomApp" name="底部独立应用卡片" version="1.0">
+  <description>
+    固定在内容区底部的独立应用卡片。
+    大图标 + 名称 + 描述 + 安装按钮，按钮带有 data-bottom-app-btn 属性供浮层卡片检测。
+  </description>
+
+  <wrapper css-class="bottomAppWrap">
+    <prop name="padding" value="20px 16px"/>
+  </wrapper>
+
+  <card css-class="bottomAppCard">
+    <prop name="background" value="#f5f7fb"/>
+    <prop name="dark:background" value="#2a2b3d"/>
+    <prop name="border-radius" value="20px"/>
+    <prop name="padding" value="20px 0"/>
+    <prop name="display" value="flex"/>
+    <prop name="flex-direction" value="column"/>
+    <prop name="align-items" value="center"/>
+    <prop name="gap" value="18px"/>
+  </card>
+
+  <icon css-class="bottomAppIcon">
+    <prop name="width" value="80px"/>
+    <prop name="height" value="80px"/>
+    <prop name="border-radius" value="20px"/>
+    <prop name="border" value="1px solid rgba(0,0,0,0.05)"/>
+    <prop name="dark:border" value="1px solid rgba(255,255,255,0.05)"/>
+    <prop name="overflow" value="hidden"/>
+  </icon>
+
+  <info css-class="bottomAppInfo">
+    <prop name="display" value="flex"/>
+    <prop name="flex-direction" value="column"/>
+    <prop name="gap" value="4px"/>
+    <prop name="align-items" value="center"/>
+    <prop name="text-align" value="center"/>
+    <prop name="width" value="100%"/>
+
+    <title css-class="bottomAppTitle">
+      <prop name="font-size" value="18px"/>
+      <prop name="font-weight" value="600"/>
+      <prop name="line-height" value="normal"/>
+      <prop name="color" value="rgba(0,0,0,0.85)"/>
+      <prop name="dark:color" value="#e0e0f0"/>
+    </title>
+
+    <desc css-class="bottomAppDesc">
+      <prop name="font-size" value="12px"/>
+      <prop name="font-weight" value="600"/>
+      <prop name="line-height" value="normal"/>
+      <prop name="color" value="rgba(0,0,0,0.45)"/>
+      <prop name="dark:color" value="rgba(224,224,240,0.45)"/>
+    </desc>
+  </info>
+
+  <actions css-class="bottomAppActions">
+    <prop name="padding" value="0 20px"/>
+    <prop name="width" value="100%"/>
+  </actions>
+
+  <button css-class="bottomAppButton" data-attr="data-bottom-app-btn">
+    <prop name="display" value="flex"/>
+    <prop name="align-items" value="center"/>
+    <prop name="justify-content" value="center"/>
+    <prop name="width" value="100%"/>
+    <prop name="height" value="48px"/>
+    <prop name="border" value="none"/>
+    <prop name="border-radius" value="24px"/>
+    <prop name="background" value="#19cb81"/>
+    <prop name="font-size" value="16px"/>
+    <prop name="font-weight" value="600"/>
+    <prop name="color" value="#ffffff"/>
+    <prop name="cursor" value="pointer"/>
+  </button>
+
+  <html>
+    <![CDATA[
+<div class="bottomAppWrap">
+  <div class="bottomAppCard">
+    <div class="bottomAppIcon"><img src="[icon-url]" alt="[app-name]" /></div>
+    <div class="bottomAppInfo">
+      <span class="bottomAppTitle">汽车之家</span>
+      <span class="bottomAppDesc">买车查价不踩坑</span>
+    </div>
+    <div class="bottomAppActions">
+      <button class="bottomAppButton" data-bottom-app-btn>安装</button>
+    </div>
+  </div>
+</div>
+    ]]>
+  </html>
+</element>

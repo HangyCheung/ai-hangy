@@ -1,0 +1,462 @@
+{
+  "typography": {
+    "display-2": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 40
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 50
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 40
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 50
+        }
+      }
+    },
+    "display-1": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 32
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 32
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "title-4": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 24
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 24
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "title-3": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 20
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 20
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "title-2": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 18
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 18
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "title-1": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 22
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 22
+        }
+      }
+    },
+    "subtitle-3": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "subtitle-2": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 12
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 12
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "subtitle-1": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 10
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "120%"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 10
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "120%"
+        }
+      }
+    },
+    "button-2": {
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 22
+        }
+      }
+    },
+    "button-1": {
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "auto"
+        }
+      }
+    },
+    "body-2": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "150%"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "150%"
+        }
+      }
+    },
+    "body-1": {
+      "bold": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "70S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "150%"
+        }
+      },
+      "regular": {
+        "font-family": {
+          "$type": "string",
+          "$value": "HYQiHei"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "60S"
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14
+        },
+        "line-height": {
+          "$type": "string",
+          "$value": "150%"
+        }
+      }
+    }
+  }
+}

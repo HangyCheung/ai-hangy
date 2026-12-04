@@ -1,0 +1,67 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="35.9967" height="35.9977" viewBox="0 0 35.9967 35.9977" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 2090052241">
+<g id="Group 681">
+<g id="Vector">
+<use xlink:href="#stroke0_0_119" fill="url(#paint0_linear_0_119)"/>
+<mask id="stroke1_0_119" fill="white">
+<use xlink:href="#stroke0_0_119"/>
+</mask>
+<path d="M35.9967 17.9995C35.9967 27.9396 27.9386 35.9977 17.9984 35.9977C8.05814 35.9977 0 27.9396 0 17.9995C0 8.05939 8.05814 0.00133601 17.9984 0.00133601C27.9386 0.00133601 35.9967 8.05939 35.9967 17.9995Z" stroke-width="1.59985" stroke="url(#paint1_linear_0_119)" mask="url(#stroke1_0_119)"/>
+</g>
+<g id="Mask group">
+<mask id="mask0_0_119" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+<g id="Vector_2">
+<use xlink:href="#stroke2_0_119" fill="url(#paint2_linear_0_119)"/>
+<mask id="stroke3_0_119" fill="white">
+<use xlink:href="#stroke2_0_119"/>
+</mask>
+<path d="M35.9967 17.9982C35.9967 27.9383 27.9386 35.9963 17.9984 35.9963C8.05814 35.9963 0 27.9383 0 17.9982C0 8.05805 8.05814 0 17.9984 0C27.9386 0 35.9967 8.05805 35.9967 17.9982Z" stroke-width="1.59985" stroke="url(#paint3_linear_0_119)" mask="url(#stroke3_0_119)"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_119)">
+<g id="Ellipse 2268" filter="url(#filter0_f_0_119)">
+<ellipse cx="8.00234" cy="19.4979" rx="3.99983" ry="3.99979" fill="#EF2727"/>
+</g>
+<g id="Ellipse 2269" filter="url(#filter1_f_0_119)">
+<ellipse cx="28.0008" cy="19.4979" rx="3.99983" ry="3.99979" fill="#EF2727"/>
+</g>
+</g>
+</g>
+</g>
+<path id="Line 317" d="M13.4981 23.6226H22.4977" stroke-width="2.02479" stroke-linecap="round" stroke="#551B00"/>
+<circle id="Ellipse 14562" cx="24.7479" cy="13.4988" r="4.49976" fill="white"/>
+<circle id="Ellipse 14563" cx="11.2497" cy="13.4988" r="4.49976" fill="white"/>
+<circle id="Ellipse 14561" cx="24.748" cy="13.4989" r="2.24988" fill="#551B00"/>
+<circle id="Ellipse 14560" cx="11.2498" cy="13.4989" r="2.24988" fill="#551B00"/>
+</g>
+<defs>
+<filter id="filter0_f_0_119" x="-3.99672" y="7.49886" width="23.9981" height="23.998" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.99961" result="effect1_foregroundBlur_0_119"/>
+</filter>
+<filter id="filter1_f_0_119" x="16.0018" y="7.49886" width="23.9981" height="23.998" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.99961" result="effect1_foregroundBlur_0_119"/>
+</filter>
+<linearGradient id="paint0_linear_0_119" x1="17.9984" y1="7.00062" x2="17.9984" y2="36.0014" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FED45E"/>
+<stop offset="1" stop-color="#FF840F"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_119" x1="17.9984" y1="0.00133601" x2="17.9984" y2="35.9977" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#D22727"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_119" x1="17.9984" y1="6.99928" x2="17.9984" y2="36.0001" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FED45E"/>
+<stop offset="1" stop-color="#FF840F"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_119" x1="17.9984" y1="0" x2="17.9984" y2="35.9963" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#D22727"/>
+</linearGradient>
+<path id="stroke0_0_119" d="M17.9984 35.9977C27.9386 35.9977 35.9967 27.9396 35.9967 17.9995C35.9967 8.05939 27.9386 0.00133601 17.9984 0.00133601C8.05814 0.00133601 0 8.05939 0 17.9995C0 27.9396 8.05814 35.9977 17.9984 35.9977Z"/>
+<path id="stroke2_0_119" d="M17.9984 35.9963C27.9386 35.9963 35.9967 27.9383 35.9967 17.9982C35.9967 8.05805 27.9386 0 17.9984 0C8.05814 0 0 8.05805 0 17.9982C0 27.9383 8.05814 35.9963 17.9984 35.9963Z"/>
+</defs>
+</svg>

@@ -1,0 +1,39 @@
+<style>
+.livelink-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}
+.livelink-scroll:after{content:"";display:block;height:100%}
+.livelink-tabs{display:flex;gap:16px;padding:8px var(--heading-margin)}
+.livelink-tabs button{background:transparent;border:0;border-bottom:2px solid transparent;color:inherit;padding:8px 12px;cursor:pointer;font:inherit}
+.livelink-tabs button[aria-selected=true]{border-color:var(--color-functional-green-6)}
+.livelink-slot{padding:8px var(--heading-margin)}
+.livelink{display:flex;align-items:center;height:70px;overflow:hidden;border-radius:16px;background:#15205e;color:#fff}
+.livelink-art{flex:0 0 90px;width:90px;height:70px}
+.livelink-copy{display:-webkit-box;flex:1;min-width:0;margin-inline:8px;overflow:hidden;font:600 14px/18px Delivery,sans-serif;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.livelink-arrow{display:grid;flex:none;place-items:center;width:24px;height:24px;margin-inline:8px 16px;border-radius:50%;background:rgb(255 255 255 / 20%)}
+</style>
+<script>
+function liveLink(board){
+  const scroll=el('div','livelink-scroll',board);
+  const tabs=el('div','livelink-tabs',scroll);
+  tabs.setAttribute('role','tablist');
+  const panel=el('div','livelink-slot',scroll);
+  const items=['详情','评论','推荐'].map((label,i)=>{
+    const b=button(label,()=>{detailTab=i;syncLiveLink();});
+    b.setAttribute('role','tab');tabs.append(b);return b;
+  });
+  board.update=()=>{
+    items.forEach((b,i)=>b.setAttribute('aria-selected',detailTab===i));
+    panel.replaceChildren();
+    panel.hidden=!showLiveLink||detailTab!==0;
+    if(panel.hidden)return;
+    const banner=el('div','livelink',panel);
+    img(banner,config.art,'livelink-art',90,70);
+    el('span','livelink-copy',banner,config.copy);
+    img(el('span','livelink-arrow',banner),config.arrow,'',16,16);
+  };
+  board.update();
+}
+function syncLiveLink(){
+  states.forEach((b,i)=>b.setAttribute('aria-pressed',Boolean(i)===showLiveLink));
+  main.querySelectorAll('.board').forEach(b=>b.update());
+}
+</script>

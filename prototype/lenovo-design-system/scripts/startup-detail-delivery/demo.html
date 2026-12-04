@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE@@ · 离线 Demo</title>
+<style>
+@@TOKENS@@
+@@FONTS@@
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-ui-basic-bg-base-1);color:var(--color-ui-basic-text-1);font:14px Delivery, sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--color-ui-basic-bg-base-3);padding:12px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--color-ui-basic-line-4)}
+header button{padding:6px 12px;color:inherit;background:var(--color-ui-basic-fill-element-2);border:0;border-radius:var(--android-r-full);cursor:pointer;font:inherit}
+header button[aria-pressed=true]{background:var(--color-functional-green-6);color:var(--color-on-accent-default)}
+#status{min-height:24px;margin:0;padding:4px 16px}
+main{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;padding:0 16px 16px}
+figure{margin:0;max-width:100%}
+figcaption{margin:0 0 8px}
+.viewport{position:relative;overflow:hidden;outline:1px solid var(--color-ui-basic-line-4)}
+.board{position:relative;transform-origin:top left;width:var(--w);height:var(--h);overflow:hidden;isolation:isolate;background:var(--color-ui-basic-bg-base-1)}
+.scroll{position:absolute;inset:0;overflow:auto;padding-block-end:calc(72px + var(--android-h-l1));scrollbar-width:none}
+.hero{position:relative;height:152px;overflow:hidden;isolation:isolate;background:linear-gradient(var(--angle),var(--color-functional-blue-6) 21.006%,var(--color-functional-blue-1) 89.768%)}
+.hero:after{content:"";position:absolute;inset:103px 0 0;background:linear-gradient(var(--color-ui-advanced-gradient-scroll-overlay-s1),var(--color-ui-advanced-gradient-scroll-overlay-s3))}
+.hero img{position:absolute}
+.light{inset:0 auto auto 0;width:360px;height:152px;mix-blend-mode:screen}
+.art{right:var(--art-right);top:var(--art-top)}
+.shadow{top:119.5px;right:calc(var(--art-right) - 69.5px);width:128.5px;height:66px}
+.hero-copy{position:absolute;z-index:1;left:var(--copy-x);top:var(--copy-y);display:grid;gap:var(--android-p-list-item-1)}
+.hero-copy strong{font-size:var(--android-style-type-title4-bold-font-size);font-weight:var(--android-style-type-title4-bold-font-weight)}
+.hero-copy small{font-size:var(--android-style-type-subtitle3-regular-font-size);color:var(--color-ui-basic-text-2)}
+.group{margin-inline:var(--group-margin)}
+.group h2{height:40px;display:flex;align-items:center;margin:0;padding-inline:var(--android-size-12);font-size:var(--android-style-type-button3-medium-font-size);font-weight:var(--android-style-type-title1-bold-font-weight)}
+.group.returning{padding-block:var(--group-gap);border:1px solid var(--color-ui-basic-line-4);border-radius:var(--android-r-l1);background:var(--color-ui-advanced-fill-list-item-card)}
+.group+.group{margin-top:var(--group-gap)}
+.group.welcome{margin:0;padding-top:var(--group-gap)}
+.group.welcome+.group.welcome{margin-top:0}
+.welcome h2{padding-inline:var(--heading-margin)}
+.welcome .grid{gap:var(--grid-gap);padding-inline:var(--grid-padding)}
+.welcome .app{padding-block:var(--android-p-list-item-2)}
+.welcome .app strong{font-weight:500;line-height:16px}
+.app-install{height:32px;margin-top:4px;min-width:66px;padding:0 4px;border:0;border-radius:var(--android-r-full);font:inherit;color:var(--color-functional-green-6);background:var(--color-ui-basic-fill-element-2);cursor:pointer}
+.app-install:is(:hover,:active){background:var(--color-ui-basic-fill-element-3)}
+.returning .icon>img{border-radius:var(--android-r-m2)}
+.grid{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));row-gap:var(--android-g-list-item-3);padding-inline:var(--android-size-12)}
+.app{min-width:0;padding-block:var(--android-p-list-item-2);display:grid;justify-items:center;gap:var(--android-g-list-item-3)}
+.app strong{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:var(--android-style-type-subtitle2-bold-font-size);font-weight:var(--android-style-type-subtitle2-bold-font-weight)}
+.icon{position:relative;display:block}
+.icon>img{display:block;border-radius:var(--android-r-m3)}
+.check{position:absolute;right:-1px;top:-2px;width:var(--android-size-18);height:var(--android-size-18);display:grid;place-items:center;border:2px solid var(--color-on-accent-default);border-radius:var(--android-r-full);background:color-mix(in srgb,var(--color-on-lightcolor) 20%,var(--color-on-accent-default))}
+.check.on{border:0;background:var(--color-functional-green-6)}
+.check img{width:var(--android-size-12);height:var(--android-size-12)}
+.footer{position:absolute;isolation:isolate;bottom:0;left:0;right:0;height:72px;display:flex;justify-content:center;align-items:flex-end;padding-bottom:var(--android-p-list-item-1);gap:var(--android-g-list-item-4);pointer-events:none}
+.footer:before{content:"";position:absolute;z-index:-1;bottom:0;left:0;right:0;height:calc(2 * var(--android-h-l1));background:linear-gradient(to top,var(--color-ui-advanced-gradient-scroll-overlay-s3) 0%,var(--color-ui-advanced-gradient-scroll-overlay-s2) 31.795%,var(--color-ui-advanced-gradient-scroll-overlay-s1) 67.788%)}
+.footer button{pointer-events:auto;border:0;border-radius:var(--android-r-full);height:var(--android-h-l1);font:inherit;font-size:var(--android-size-button-16);font-weight:var(--android-style-type-title1-bold-font-weight);cursor:pointer}
+.green{background:var(--color-functional-green-6);color:var(--color-on-accent-default)}
+.green:hover,.green:active{background:var(--color-functional-green-7)}
+.home{width:99px;color:var(--color-ui-basic-text-1);--fill:var(--color-ui-basic-fill-element-2);background:linear-gradient(var(--fill),var(--fill)),var(--color-ui-basic-bg-base-1)}
+.home:is(:hover,:active){--fill:var(--color-ui-basic-fill-element-3)}
+.green{width:209px}
+.more{position:absolute;right:var(--group-margin);top:16px;width:40px;height:40px;border:0;border-radius:var(--android-r-full);background:var(--color-ui-basic-fill-element-2);color:inherit;cursor:pointer}
+.more svg{width:22px;height:22px;vertical-align:middle;fill:currentColor}
+.overlay{position:absolute;inset:0;background:radial-gradient(circle at var(--cx) var(--cy),transparent var(--radius),var(--scrim) var(--radius));z-index:1;--scrim:color-mix(in srgb,var(--color-on-lightcolor) 20%,transparent)}
+[data-theme=dark] .overlay{--scrim:rgb(from var(--color-ui-advanced-scrim-dialog-alert) r g b / 70%)}
+.line{position:absolute;left:var(--cx);top:calc(var(--bottom) + 5px);transform:translateX(-50%)}
+.notice{position:absolute;top:calc(var(--bottom) + 28px);right:var(--right);width:min(258px,calc(100% - var(--right) - var(--android-g-list-item-3)));padding:var(--android-p-list-item-4);border-radius:var(--android-r-l1);background:var(--color-ui-basic-bg-base-3);color:var(--color-ui-basic-text-1)}
+.notice-copy{display:grid;gap:var(--android-p-list-item-1);padding:var(--android-g-list-item-3);font-size:var(--android-style-type-body1-regular-font-size);line-height:1.5}
+.notice-copy strong{font-size:var(--android-style-type-title3-bold-font-size);line-height:var(--android-size-24)}
+.actions{display:flex;justify-content:flex-end;padding-top:var(--android-g-list-item-3)}
+.confirm{width:66px;height:32px;border:0;border-radius:var(--android-r-full);font:inherit;font-size:var(--android-style-type-body1-regular-font-size);cursor:pointer;background:var(--color-functional-green-6);color:var(--color-on-accent-default)}
+.confirm:is(:hover,:active){background:var(--color-functional-green-7)}
+</style>
+<header aria-label="Demo 控件">
+<strong>@@TITLE@@</strong>
+<span id="devices"></span>
+<button id="theme" type="button" aria-pressed="false">深色模式</button>
+<span id="states"></span>
+</header>
+<p id="status" role="status"></p>
+<main></main>
+@@LIVELINK@@
+<script>
+const config=@@DATA@@;
+const frames=[['Phone',360,800,171.671,14,8],['Pad 竖屏',800,1280,176.231,30,16],['Pad 横屏',1280,800,177.642,30,16]];
+const main=document.querySelector('main'), status=document.querySelector('#status');
+let device=-1, notice=false, showLiveLink=false, detailTab=0;
+const button=(text,onclick)=>Object.assign(document.createElement('button'),{textContent:text,type:'button',onclick});
+const devices=['三屏平铺',...frames.map(f=>f[0])].map((label,i)=>{
+  const b=button(label,()=>{device=i-1;render();});
+  document.querySelector('#devices').append(b);return b;
+});
+const states=config.states?['默认状态',config.states].map((label,i)=>{
+  const b=button(label,()=>{if(config.notice)setNotice(Boolean(i));else{showLiveLink=Boolean(i);syncLiveLink();}});
+  document.querySelector('#states').append(b);return b;
+}):[];
+document.querySelector('#theme').onclick=e=>{
+  const dark=document.documentElement.dataset.theme==='light';
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  e.currentTarget.setAttribute('aria-pressed',dark);
+  e.currentTarget.textContent=dark?'浅色模式':'深色模式';
+};
+function el(tag,cls,parent,txt){
+  const e=document.createElement(tag); if(cls)e.className=cls;if(txt)e.textContent=txt;if(parent)parent.append(e);return e;
+}
+function img(parent,src,cls,w,h){
+  const e=el('img',cls,parent);e.src=src;e.alt='';if(w)e.width=w;if(h)e.height=h;return e;
+}
+function startup(board,index){
+  const c=config, returning=c.returning;
+  const scroll=el('div','scroll',board), hero=el('div','hero',scroll);
+  img(hero,c.light,'light');
+  if(returning)img(hero,c.shadow,'shadow');
+  img(hero,c.art,'art',returning?84:159,returning?142:87);
+  const copy=el('div','hero-copy',hero);
+  el('strong','',copy,c.title);el('small','',copy,c.subtitle);
+  const groups=returning?[c.apps,c.apps]:index===0?[c.apps.slice(0,12),c.apps.slice(12)]:[c.apps];
+  groups.forEach((apps,i)=>{
+    const group=el('section',returning?'group returning':'group welcome',scroll);
+    el('h2','',group,returning?'榜单卡多行应用集':i===0?'热门应用推荐':'生活常用精选');
+    const grid=el('div','grid',group);
+    apps.forEach(([name,src],j)=>{
+      const app=el('div','app',grid), icon=el('span','icon',app);
+      img(icon,src,'',returning?50:56,returning?50:56);
+      if(returning){
+        const check=el('span',j<4?'check on':'check',icon);
+        check.setAttribute('aria-hidden','true');
+        if(j<4)img(check,c.check);
+      }
+      el('strong','',app,name);
+      if(!returning){
+        const install=button('安装',()=>{
+          if(install.textContent==='打开'){status.textContent='已触发「打开 '+name+'」回调。';return;}
+          install.disabled=true;install.textContent='安装中';
+          setTimeout(()=>{install.textContent='打开';install.setAttribute('aria-label','打开 '+name);install.disabled=false;},700);
+        });
+        install.className='app-install';install.setAttribute('aria-label','安装 '+name);app.append(install);
+      }
+    });
+  });
+  const footer=el('div','footer',board);
+  const home=button('进入首页',()=>{status.textContent='已触发「进入首页」回调。';});
+  const install=button('一键安装（12个）',()=>{status.textContent='已触发「一键安装」回调。';});
+  home.className='home';install.className='green';footer.append(home,install);
+}
+function fixture(board){
+  const more=button('',()=>{status.textContent='已触发「更多」锚点回调。';});
+  more.className='more';more.setAttribute('aria-label','更多');
+  more.innerHTML='<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="5" r="1.5"/><circle cx="11" cy="11" r="1.5"/><circle cx="11" cy="17" r="1.5"/></svg>';
+  board.append(more);
+}
+function align(board){
+  const overlay=board.querySelector('.overlay');if(!overlay)return;
+  const a=board.querySelector('.more').getBoundingClientRect(), b=board.getBoundingClientRect();
+  const s=b.width/board.offsetWidth;
+  Object.entries({cx:(a.left+a.width/2-b.left)/s,cy:(a.top+a.height/2-b.top)/s,radius:Math.max(a.width,a.height)/2/s,bottom:(a.bottom-b.top)/s,right:(b.right-a.right)/s}).forEach(([k,v])=>overlay.style.setProperty('--'+k,v+'px'));
+}
+function setNotice(value,focus=true){
+  notice=value;
+  states.forEach((b,i)=>b.setAttribute('aria-pressed',Boolean(i)===value));
+  main.querySelectorAll('.board').forEach(board=>{
+    board.querySelector('.overlay')?.remove();
+    board.querySelector('.more').inert=value;
+    if(!value)return;
+    const overlay=el('div','overlay',board);img(overlay,config.line,'line',2,18);
+    const card=el('div','notice',overlay);card.setAttribute('role','dialog');card.setAttribute('aria-label','搬家了');
+    const copy=el('div','notice-copy',card);el('strong','',copy,'搬家了');el('span','',copy,'收藏、分享、意见反馈搬到这里了');
+    const actions=el('div','actions',card), b=button('知道了',()=>setNotice(false));b.className='confirm';actions.append(b);
+    align(board);
+  });
+  if(focus)(value?main.querySelector('.confirm'):states[1])?.focus();
+}
+function resize(){
+  main.querySelectorAll('figure').forEach(figure=>{
+    const board=figure.querySelector('.board'), viewport=figure.querySelector('.viewport');
+    const s=Math.min(1,(innerWidth-34)/board.offsetWidth,device<0?0.5:1);
+    board.style.transform='scale('+s+')';viewport.style.width=(s*board.offsetWidth)+'px';viewport.style.height=(s*board.offsetHeight)+'px';
+    if(config.notice)align(board);
+  });
+}
+function render(){
+  devices.forEach((b,i)=>b.setAttribute('aria-pressed',i===device+1));
+  main.replaceChildren();
+  frames.forEach(([label,w,h,angle,margin,gap],i)=>{
+    if(device!==-1&&device!==i)return;
+    const fig=el('figure','',main);
+    el('figcaption','',fig,label+' · '+w+' × '+h);
+    const board=el('div','board',el('div','viewport',fig));
+    Object.entries({w:w+'px',h:h+'px',angle:angle+'deg','group-margin':margin+'px','heading-margin':i===0?'16px':'30px','grid-padding':i===0?'4px':'18px','grid-gap':i===0?'8px':'14px','group-gap':gap+'px',columns:config.returning?[4,6,12][i]:[4,6,6][i],'art-top':config.returning?'10px':'38px','art-right':config.returning?[35,55.5,55][i]+'px':'12px','copy-x':i===0?'24px':'40px','copy-y':i===0||(config.returning&&i===2)?'60px':'56px'}).forEach(([k,v])=>board.style.setProperty('--'+k,v));
+    if(config.notice)fixture(board);else if(config.live)liveLink(board);else startup(board,i);
+  });
+  resize();if(config.notice)setNotice(notice,false);if(config.live)syncLiveLink();
+}
+window.addEventListener('resize',resize);
+document.addEventListener('keydown',e=>{if(config.notice&&notice&&e.key==='Escape'){e.preventDefault();setNotice(false);}});
+render();
+</script>
+</html>

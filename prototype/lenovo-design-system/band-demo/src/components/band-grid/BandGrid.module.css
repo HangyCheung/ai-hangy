@@ -1,0 +1,55 @@
+/* ─── 外层容器 ───────────────────────────────────────────────────────────── */
+.wrapper {
+  width: 100%;
+  background: var(--color-bg-secondary);
+  transition: background 0.2s;
+}
+
+/* ─── 行容器 ────────────────────────────────────────────────────────────── */
+.bandGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--band-row-gap, 20px);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* ─── 单行 ───────────────────────────────────────────────────────────────── */
+.row {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+/* ─── 单个 cell ───────────────────────────────────────────────────────────── */
+.cell {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  will-change: transform, opacity;
+  animation: cell-enter 0.42s cubic-bezier(0.22, 0.8, 0.2, 1) both;
+  animation-delay: calc(var(--stagger-index, 0) * 22ms);
+}
+
+.cell > * {
+  flex: 1;
+  min-height: 0;
+}
+
+/* ─── 无限滚动哨兵 ────────────────────────────────────────────────────────── */
+.sentinel {
+  height: 1px;
+  width: 100%;
+}
+
+@keyframes cell-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--spacing-element-1, 16px));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,44 @@
+/* ---- 深浅模式切换：颜色逐帧渐显 ----
+ *
+ * 与 src/theme-transition.js 配套：切换主题时给「真正发生变化的那一层」挂 .theme-fade
+ * （主站是 html，真机预览是 .dpv-device，组件卡是 iframe 的 html），颜色类属性在
+ * MOTION.base（250ms / cubic-bezier(.2,0,0,1)）内插值，不整屏硬切。
+ *
+ * 浮动 / 滚动遮罩用的是 linear-gradient，background-image 本身不可插值；
+ * 这里把两条渐变的语义色注册成 <color>，token 值变化时由浏览器逐帧插值，
+ * 渐变两端跟着走，整块渐变也能一起渐显。只登记插值类型，不改变任何 token 取值。
+ */
+@property --color-ui-advanced-gradient-floating-overlay-s1 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --color-ui-advanced-gradient-floating-overlay-s2 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --color-ui-advanced-gradient-scroll-overlay-s1 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --color-ui-advanced-gradient-scroll-overlay-s2 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --color-ui-advanced-gradient-scroll-overlay-s3 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+
+.theme-fade,
+.theme-fade *,
+.theme-fade *::before,
+.theme-fade *::after {
+  transition-property: color, background-color, border-color, outline-color, box-shadow, fill, stroke, text-decoration-color, caret-color;
+  transition-duration: var(--dp-motion-base, 250ms);
+  transition-timing-function: var(--dp-ease-standard, cubic-bezier(0.2, 0, 0, 1));
+  transition-delay: 0s;
+}
+/* 渐变 token 只在值真正变化的那个节点上插值（子级继承插值后的颜色，不再各自动画）。 */
+.theme-fade {
+  transition-property: color, background-color, border-color, outline-color, box-shadow, fill, stroke, text-decoration-color, caret-color,
+    --color-ui-advanced-gradient-floating-overlay-s1,
+    --color-ui-advanced-gradient-floating-overlay-s2,
+    --color-ui-advanced-gradient-scroll-overlay-s1,
+    --color-ui-advanced-gradient-scroll-overlay-s2,
+    --color-ui-advanced-gradient-scroll-overlay-s3;
+}
+/* 系统开启「减少动态效果」时不插值，直接换色。 */
+@media (prefers-reduced-motion: reduce) {
+  .theme-fade,
+  .theme-fade *,
+  .theme-fade *::before,
+  .theme-fade *::after {
+    transition-duration: 0s;
+    transition-delay: 0s;
+  }
+}

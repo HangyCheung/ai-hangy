@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="r_tag">4dp</dimen>
+    <dimen name="r_s">8dp</dimen>
+    <dimen name="r_s1">10dp</dimen>
+    <dimen name="r_m1">12dp</dimen>
+    <dimen name="r_m2">14dp</dimen>
+    <dimen name="r_m3">16dp</dimen>
+    <dimen name="r_l1">20dp</dimen>
+    <dimen name="r_l2">24dp</dimen>
+    <dimen name="r_full">999dp</dimen>
+
+    <dimen name="h_s1">16dp</dimen>
+    <dimen name="h_m1">26dp</dimen>
+    <dimen name="h_m2">32dp</dimen>
+    <dimen name="h_m3">40dp</dimen>
+    <dimen name="h_l1">48dp</dimen>
+    <dimen name="h_l2">50dp</dimen>
+    <dimen name="h_l3">56dp</dimen>
+    <dimen name="h_xl">80dp</dimen>
+</resources>

@@ -1,0 +1,242 @@
+{
+  "sizing/height/m1": {
+    "$type": "number",
+    "$value": 32
+  },
+  "sizing/height/m2": {
+    "$type": "number",
+    "$value": 40
+  },
+  "sizing/height/title-bar/modal": {
+    "$type": "number",
+    "$value": 56
+  },
+  "sizing/height/title-bar/window": {
+    "$type": "number",
+    "$value": 56
+  },
+  "radius/scale/s1": {
+    "$type": "number",
+    "$value": 4
+  },
+  "radius/scale/s2": {
+    "$type": "number",
+    "$value": 5
+  },
+  "radius/scale/s3": {
+    "$type": "number",
+    "$value": 6
+  },
+  "radius/scale/m1": {
+    "$type": "number",
+    "$value": 8
+  },
+  "radius/scale/m2": {
+    "$type": "number",
+    "$value": 10
+  },
+  "radius/scale/l1": {
+    "$type": "number",
+    "$value": 12
+  },
+  "radius/scale/l2": {
+    "$type": "number",
+    "$value": 14
+  },
+  "radius/scale/l3": {
+    "$type": "number",
+    "$value": 16
+  },
+  "radius/scale/xl3": {
+    "$type": "number",
+    "$value": 24
+  },
+  "radius/rect/m1": {
+    "$type": "number",
+    "$value": 8
+  },
+  "radius/rect/m2": {
+    "$type": "number",
+    "$value": 10
+  },
+  "radius/rect/l1": {
+    "$type": "number",
+    "$value": 12
+  },
+  "radius/rect/l2": {
+    "$type": "number",
+    "$value": 14
+  },
+  "radius/rect/l3": {
+    "$type": "number",
+    "$value": 16
+  },
+  "radius/component/menu": {
+    "$type": "number",
+    "$value": 16
+  },
+  "radius/component/sheet": {
+    "$type": "number",
+    "$value": 20
+  },
+  "radius/component/list-item/menu": {
+    "$type": "number",
+    "$value": 10
+  },
+  "radius/component/list-item/sidenav": {
+    "$type": "number",
+    "$value": 10
+  },
+  "radius/component/list-item/settings": {
+    "$type": "number",
+    "$value": 14
+  },
+  "spacing/padding/button/m1": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacing/padding/button/m2": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/padding/button/icon/m1": {
+    "$type": "number",
+    "$value": 6
+  },
+  "spacing/padding/button/icon/m2": {
+    "$type": "number",
+    "$value": 10
+  },
+  "spacing/padding/button/icon-transparent/m1": {
+    "$type": "number",
+    "$value": 6
+  },
+  "spacing/padding/button/icon-transparent/m2": {
+    "$type": "number",
+    "$value": 10
+  },
+  "spacing/padding/button/icon-uds/s": {
+    "$type": "number",
+    "$value": 2
+  },
+  "spacing/padding/button/icon-uds/default": {
+    "$type": "number",
+    "$value": 2
+  },
+  "spacing/padding/form-item/label": {
+    "$type": "number",
+    "$value": 0
+  },
+  "spacing/padding/list-item/1": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/padding/list-item/2": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/padding/list-item/3": {
+    "$type": "number",
+    "$value": 16
+  },
+  "spacing/padding/container/tiny-1": {
+    "$type": "number",
+    "$value": 4
+  },
+  "spacing/padding/container/tiny-2": {
+    "$type": "number",
+    "$value": 6
+  },
+  "spacing/padding/container/1": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/padding/container/2": {
+    "$type": "number",
+    "$value": 16
+  },
+  "spacing/padding/container/3": {
+    "$type": "number",
+    "$value": 20
+  },
+  "spacing/padding/container/large-1": {
+    "$type": "number",
+    "$value": 24
+  },
+  "spacing/padding/container/large-2": {
+    "$type": "number",
+    "$value": 32
+  },
+  "spacing/padding/page/top": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacing/padding/title-bar/default": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/padding/sheet/default": {
+    "$type": "number",
+    "$value": 16
+  },
+  "spacing/padding/dialog/default": {
+    "$type": "number",
+    "$value": 16
+  },
+  "spacing/gap/list-item/1": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacing/gap/list-item/2": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacing/gap/list-item/3": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/gap/button/horizontal/m1": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacing/gap/button/horizontal/m2": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacing/gap/button/horizontal/l1": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/gap/button/vertical/l1": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/gap/list-item/vertical/menu": {
+    "$type": "number",
+    "$value": 0
+  },
+  "spacing/gap/list-item/vertical/card": {
+    "$type": "number",
+    "$value": 4
+  },
+  "spacing/gap/list-item/vertical/settings": {
+    "$type": "number",
+    "$value": 4
+  },
+  "spacing/gap/section/vertical/1-s": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacing/gap/section/vertical/2-m": {
+    "$type": "number",
+    "$value": 20
+  },
+  "spacing/gap/section/vertical/3-l": {
+    "$type": "number",
+    "$value": 32
+  },
+  "spacing/gap/section/vertical/4-xl": {
+    "$type": "number",
+    "$value": 40
+  }
+}
